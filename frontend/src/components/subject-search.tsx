@@ -2,6 +2,7 @@
 
 import { Search, X } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
+import { categoryOf } from "@/lib/library";
 import { searchSubject, type SearchHit } from "@/lib/storage";
 import type { DocumentMeta } from "@/lib/types";
 
@@ -25,6 +26,14 @@ type Props = {
 
 /** Results shown at first, and how many more each "Vis flere" adds */
 const PAGE = 15;
+
+/** What kind of document a result is from, shown first in the result */
+const KIND_LABEL: Record<string, string> = {
+  leksjon: "Leksjon",
+  forelesning: "Forelesning",
+  oppgave: "Oppgave",
+  annet: "Annet",
+};
 /** Passages fetched at first; each chapter often has a few, so this fills a page */
 const FIRST_LIMIT = 40;
 /** The most the server fetches in one search */
@@ -77,6 +86,7 @@ export function SubjectSearch({ subjectId, subjectName, documents, onOpen }: Pro
   }, [active, words, subjectId, limit]);
 
   const titles = useMemo(() => new Map(documents.map((d) => [d.id, d.title])), [documents]);
+  const kinds = useMemo(() => new Map(documents.map((d) => [d.id, KIND_LABEL[categoryOf(d)]])), [documents]);
   const terms = useMemo(() => searchTerms(query), [query]);
 
   // One result per chapter, the best passage first
@@ -156,6 +166,9 @@ export function SubjectSearch({ subjectId, subjectName, documents, onOpen }: Pro
                     className="flex w-full flex-col gap-1 px-4 py-3 text-left transition hover:bg-muted/50 focus-visible:bg-muted/50 focus-visible:outline-none"
                   >
                     <span className="text-xs text-muted-foreground">
+                      <span className="mr-1.5 rounded-sm bg-muted px-1.5 py-0.5 font-medium text-foreground/80">
+                        {kinds.get(hit.documentKey)}
+                      </span>
                       {titles.get(hit.documentKey)}
                       {" · "}
                       {/^\d/.test(hit.chapterTitle) ? hit.chapterTitle : `${hit.chapter + 1}. ${hit.chapterTitle}`}
