@@ -116,9 +116,11 @@ export default defineSchema({
     chapter: v.number(),
     chapterTitle: v.string(),
     text: v.string(),
+    /** From a lesson, so search can show those first; missing on rows from before */
+    lesson: v.optional(v.boolean()),
   })
     .index("by_document", ["documentKey"])
-    .searchIndex("search_text", { searchField: "text", filterFields: ["subjectKey"] }),
+    .searchIndex("search_text", { searchField: "text", filterFields: ["subjectKey", "lesson"] }),
 
   studySets: defineTable({
     documentKey: v.string(),

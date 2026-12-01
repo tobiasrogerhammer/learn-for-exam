@@ -1,4 +1,5 @@
 import { api } from "../../convex/_generated/api";
+import { categoryOf as sharedCategoryOf, guessCategory } from "../../convex/lib/category";
 import { convex } from "./convex";
 import { content, save } from "./storage";
 import type { DocCategory, DocumentMeta, ExtractedDocument, LibraryItem } from "./types";
@@ -28,17 +29,10 @@ export const CATEGORIES: { id: DocCategory; label: string }[] = [
   { id: "annet", label: "Annet" },
 ];
 
-/** Best guess from the file name, e.g. "ls03-balansen" or "Oppgaver forelesning" */
-export function guessCategory(title: string): DocCategory {
-  const t = title.toLowerCase();
-  if (/oppgave|øving|\bov\d|\bost\b|løsning|innlevering|eksamen/.test(t)) return "oppgave";
-  if (/forelesning|lysark|slides/.test(t)) return "forelesning";
-  if (/leksjon|\blek\b|\bls\d|kapittel|\bkap\b|lærebok|\bbok\b/.test(t)) return "leksjon";
-  return "annet";
-}
+export { guessCategory };
 
 export function categoryOf(item: DocumentMeta): DocCategory {
-  return item.category ?? guessCategory(item.title);
+  return sharedCategoryOf(item);
 }
 
 export function setDocumentCategory(id: string, category: DocCategory): void {

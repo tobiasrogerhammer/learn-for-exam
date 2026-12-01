@@ -190,8 +190,11 @@ export function signedIn(): boolean {
 
 export type SearchHit = { documentKey: string; chapter: number; chapterTitle: string; text: string };
 
-/** Passages in a subject's lessons that match the words, best first */
-export async function searchSubject(subjectId: string, text: string): Promise<SearchHit[]> {
+/**
+ * Passages in a subject that match the words, lessons first. As many hits as
+ * the limit means there may be more with a higher limit.
+ */
+export async function searchSubject(subjectId: string, text: string, limit: number): Promise<SearchHit[]> {
   if (!convex) return [];
-  return await convex.query(api.search.subject, { subjectKey: subjectId, text });
+  return await convex.query(api.search.subject, { subjectKey: subjectId, text, limit });
 }

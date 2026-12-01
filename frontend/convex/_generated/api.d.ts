@@ -13,6 +13,7 @@ import type * as auth from "../auth.js";
 import type * as content from "../content.js";
 import type * as http from "../http.js";
 import type * as ideas from "../ideas.js";
+import type * as lib_category from "../lib/category.js";
 import type * as lib_frontMatter from "../lib/frontMatter.js";
 import type * as lib_passages from "../lib/passages.js";
 import type * as practice from "../practice.js";
@@ -32,6 +33,7 @@ declare const fullApi: ApiFromModules<{
   content: typeof content;
   http: typeof http;
   ideas: typeof ideas;
+  "lib/category": typeof lib_category;
   "lib/frontMatter": typeof lib_frontMatter;
   "lib/passages": typeof lib_passages;
   practice: typeof practice;

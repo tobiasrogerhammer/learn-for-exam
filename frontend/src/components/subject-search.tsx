@@ -23,7 +23,12 @@ type Props = {
   onOpen: (jump: SearchJump) => void;
 };
 
-const MAX_RESULTS = 8;
+/** Results shown at first, and how many more each "Vis flere" adds */
+const PAGE = 15;
+/** Passages fetched at first; each chapter often has a few, so this fills a page */
+const FIRST_LIMIT = 40;
+/** The most the server fetches in one search */
+const MAX_LIMIT = 160;
 
 /** The words you typed, for marking them in results and in the text */
 export function searchTerms(query: string): string[] {
@@ -40,35 +45,42 @@ export function searchTerms(query: string): string[] {
 /** Search in every lesson of a subject, with results that open the chapter */
 export function SubjectSearch({ subjectId, subjectName, documents, onOpen }: Props) {
   const [query, setQuery] = useState("");
+  // How many results to show and passages to fetch, for the words they were asked for
+  const [paging, setPaging] = useState({ words: "", shown: PAGE, limit: FIRST_LIMIT });
   // Results belong to the words they were found for, so older ones are never shown
-  const [found, setFound] = useState<{ words: string; hits: SearchHit[] } | null>(null);
+  const [found, setFound] = useState<{ words: string; limit: number; hits: SearchHit[] } | null>(null);
   const words = query.trim();
   const active = words.length >= 2;
+  const page = paging.words === words ? paging : { words, shown: PAGE, limit: FIRST_LIMIT };
+  const limit = page.limit;
   const hits = active && found?.words === words ? found.hits : null;
   const loading = active && hits === null;
+  const loadingMore = active && hits !== null && found?.limit !== limit;
+  // As many passages as asked for means there may be more
+  const serverHasMore = !!found && found.words === words && found.hits.length >= found.limit && found.limit < MAX_LIMIT;
 
   // A search a moment after you stop typing, not on every key
   useEffect(() => {
     if (!active) return;
     let cancelled = false;
     const timer = window.setTimeout(() => {
-      searchSubject(subjectId, words)
+      searchSubject(subjectId, words, limit)
         .catch(() => [])
         .then((list) => {
-          if (!cancelled) setFound({ words, hits: list });
+          if (!cancelled) setFound({ words, limit, hits: list });
         });
-    }, 300);
+    }, limit === FIRST_LIMIT ? 300 : 0);
     return () => {
       cancelled = true;
       window.clearTimeout(timer);
     };
-  }, [active, words, subjectId]);
+  }, [active, words, subjectId, limit]);
 
   const titles = useMemo(() => new Map(documents.map((d) => [d.id, d.title])), [documents]);
   const terms = useMemo(() => searchTerms(query), [query]);
 
   // One result per chapter, the best passage first
-  const results = useMemo(() => {
+  const grouped = useMemo(() => {
     if (!hits) return [];
     const seen = new Set<string>();
     return hits
@@ -78,9 +90,17 @@ export function SubjectSearch({ subjectId, subjectName, documents, onOpen }: Pro
         if (seen.has(id)) return false;
         seen.add(id);
         return true;
-      })
-      .slice(0, MAX_RESULTS);
+      });
   }, [hits, titles]);
+  const results = grouped.slice(0, page.shown);
+  const canShowMore = grouped.length > page.shown || serverHasMore;
+
+  const showMore = () => {
+    const shown = page.shown + PAGE;
+    // Fetch more passages when those we have cannot fill the next page
+    const next = grouped.length < shown && serverHasMore ? Math.min(limit * 2, MAX_LIMIT) : limit;
+    setPaging({ words, shown, limit: next });
+  };
 
   const clear = () => setQuery("");
 
@@ -146,6 +166,18 @@ export function SubjectSearch({ subjectId, subjectName, documents, onOpen }: Pro
                   </button>
                 </li>
               ))}
+              {canShowMore ? (
+                <li>
+                  <button
+                    type="button"
+                    onClick={showMore}
+                    disabled={loadingMore}
+                    className="w-full px-4 py-2.5 text-sm font-medium text-primary transition hover:bg-muted/50 disabled:text-muted-foreground"
+                  >
+                    {loadingMore ? "Henter flere …" : "Vis flere"}
+                  </button>
+                </li>
+              ) : null}
             </ul>
           )}
         </div>

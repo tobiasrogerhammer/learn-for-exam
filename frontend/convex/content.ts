@@ -276,7 +276,10 @@ export const setCategory = mutation({
   handler: async (ctx, { key, category }) => {
     await requireAdmin(ctx);
     const doc = await documentByKey(ctx, key);
-    if (doc) await ctx.db.patch(doc._id, { category });
+    if (!doc) return;
+    await ctx.db.patch(doc._id, { category });
+    // Lessons come first in search
+    await refreshSearch(ctx, key);
   },
 });
 
@@ -297,6 +300,8 @@ export const renameDocument = mutation({
     for (const set of sets) {
       await ctx.db.patch(set._id, { data: { ...set.data, documentTitle: title } });
     }
+    // The title can change the category, and it heads the first passage of untitled chapters
+    await refreshSearch(ctx, key);
   },
 });
 
