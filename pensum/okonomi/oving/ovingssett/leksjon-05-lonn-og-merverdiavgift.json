@@ -5,7 +5,7 @@
     {"front": "Hva kalles skatt som trekkes ved lønnsutbetaling?", "back": "Forskuddstrekk. Arbeidsgiver henter skattekortopplysningene direkte fra Skatteetaten via Altinn.", "section": "Skattetrekk"},
     {"front": "Hvor skal arbeidsgiver sette forskuddstrekket?", "back": "På en egen konto for skattetrekk (1950 Bank skattetrekk) til det betales videre til skatteoppkreveren.", "section": "Skattetrekk"},
     {"front": "Hvor mange terminer i året betales skattetrekk og arbeidsgiveravgift?", "back": "Seks terminer. Arbeidsgiveravgift betales samtidig med forskuddstrekket.", "section": "Skattetrekk"},
-    {"front": "Hvordan er skattetrekket fordelt over et inntektsår?", "back": "Vanlig skattetrekk i 10 måneder, halvt skattetrekk i desember, og i ferie-måneden betales ferielønn uten skattetrekk.", "section": "Skattetrekk"},
+    {"front": "Hvordan er skattetrekket fordelt over et inntektsår?", "back": "Vanlig skattetrekk i 10 måneder, halvt skattetrekk i desember, og i feriemåneden betales ferielønn uten skattetrekk.", "section": "Skattetrekk"},
     {"front": "Er feriepenger skattepliktige?", "back": "Ja. Det trekkes ikke skatt når de utbetales, men de tas med som grunnlag når skatteprosenten beregnes.", "section": "Skattetrekk"},
     {"front": "Hva er restskatt, og hvordan unngår man renter på den?", "back": "Skatt man skylder når man har betalt for lite forskuddstrekk. Den kan betales på forskudd innen utgangen av mai for å slippe rentekostnader.", "section": "Skattetrekk"},
     {"front": "Hva er arbeidsgiveravgift?", "back": "En skatt for bruk av arbeidskraft som er en del av finansieringen av folketrygden. Den beregnes av bruttolønn, feriepenger og pensjon.", "section": "Arbeidsgiveravgift"},
