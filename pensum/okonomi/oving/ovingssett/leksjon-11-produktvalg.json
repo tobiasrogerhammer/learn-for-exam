@@ -1,0 +1,369 @@
+{
+  "summary": "Temaet er produktvalg når bedriften har en eller flere flaskehalser (knappe faktorer). Uten flaskehalser produserer en alt som gir positivt dekningsbidrag. Med en flaskehals prioriteres produktene som gir høyest dekningsbidrag per flaskehalsenhet, vist med Datadeler AS der PC 1 gir 1 400 kr per arbeidstime mot 900 kr for PC 2, og der det gir 250 000 kr bedre resultat å bare lage PC 1. Med flere flaskehalser og to produkter brukes et kapasitetsdiagram: kapasitetslinjene tegnes inn, mulighetsområdet avgrenses, og den mest lønnsomme produktmiksen ligger i et av hjørnene. En kan regne dekningsbidrag i hvert hjørne eller parallellforskyve en isobidragslinje til den så vidt berører mulighetsområdet. I eksempelet med PC A og PC B er optimum 750 PC A og 800 PC B med 7 797 500 kr i dekningsbidrag, der begge flaskehalsene utnyttes fullt ut. Til slutt nevnes årsaker til at metodene sjelden brukes i praksis.",
+  "flashcards": [
+    {
+      "front": "Når har en bedrift et produktprioriteringsproblem?",
+      "back": "Når den står overfor en eller flere flaskehalser (knappe faktorer) som begrenser produksjonen eller salget. Med ledig kapasitet i alle ledd produserer en alt som gir positivt dekningsbidrag.",
+      "section": "Innledning"
+    },
+    {
+      "front": "Hva er en flaskehals i produktvalgssammenheng?",
+      "back": "En knapp faktor som begrenser hvor mye bedriften kan produsere eller selge, for eksempel materialer, faglært arbeidskraft, areal, maskinkapasitet eller salg.",
+      "section": "Flaskehalser"
+    },
+    {
+      "front": "Nevn eksempler på flaskehalser.",
+      "back": "Tilgang på innsatsfaktorer (råvarer, materialer), faglært arbeidskraft, areal, kapasitet på maskiner og utstyr, og salg, som rammer flest bedrifter.",
+      "section": "Flaskehalser"
+    },
+    {
+      "front": "Hvordan kan en bedrift fjerne flaskehalser på lengre sikt?",
+      "back": "Vanligvis gjennom nyinvesteringer, som ofte gir økte faste kostnader. Det kan også være aktuelt å bruke underleverandører på kort eller lang sikt.",
+      "section": "Flaskehalser"
+    },
+    {
+      "front": "Hvorfor gir størst totalt dekningsbidrag størst overskudd ved produktvalg?",
+      "back": "Fordi de faste kostnadene forutsettes faste og upåvirket av produktmiksen. Da blir overskuddet størst når totalt dekningsbidrag maksimeres.",
+      "section": "Flaskehalser"
+    },
+    {
+      "front": "Hva er regelen for produktvalg med en flaskehals?",
+      "back": "Prioriter de produktene som gir høyest dekningsbidrag per flaskehalsenhet.",
+      "section": "Produktvalg med en flaskehals"
+    },
+    {
+      "front": "Hvordan kan bedriften styre kundene mot de mest lønnsomme produktene når det er en flaskehals?",
+      "back": "Ved å øke prisen på de dårlige produktene, eller gi rabatter og øke reklameinnsatsen for de mest lønnsomme. Konkurransesituasjonen avgjør hva som er mulig.",
+      "section": "Produktvalg med en flaskehals"
+    },
+    {
+      "front": "Datadeler AS: PC 1 har salgspris 15 000 og variable kostnader 8 000. Hva er dekningsbidraget per enhet?",
+      "back": "15 000 − 8 000 = 7 000 kr.",
+      "section": "Produktvalg med en flaskehals"
+    },
+    {
+      "front": "Datadeler AS: PC 1 gir DB 7 000 og bruker 5 arbeidstimer, PC 2 gir DB 9 000 og bruker 10 arbeidstimer. Hvilket produkt bør prioriteres når arbeidskraft er flaskehalsen?",
+      "back": "PC 1: 7 000 / 5 = 1 400 kr per time. PC 2: 9 000 / 10 = 900 kr per time. PC 1 bør prioriteres, selv om PC 2 har høyest DB per enhet.",
+      "section": "Produktvalg med en flaskehals"
+    },
+    {
+      "front": "Datadeler AS kutter ut PC 2 (50 stk à 10 timer). Hvor mange flere PC 1 (5 timer per stk) kan de lage?",
+      "back": "10 × 50 = 500 frigjorte timer, og 500 / 5 = 100 flere PC 1.",
+      "section": "Produktvalg med en flaskehals"
+    },
+    {
+      "front": "Hvor mye bedre blir resultatet for Datadeler AS ved bare å lage PC 1?",
+      "back": "Økt DB: 100 × 7 000 = 700 000. Tapt DB: 50 × 9 000 = 450 000. Resultatforbedring: 250 000 kr.",
+      "section": "Produktvalg med en flaskehals"
+    },
+    {
+      "front": "Hvorfor tas ikke de faste kostnadene per enhet med når en velger produkt ved en flaskehals?",
+      "back": "Totale faste kostnader antas upåvirket av endringer i produktsammensetningen, så det er bare dekningsbidraget som endrer resultatet.",
+      "section": "Produktvalg med en flaskehals"
+    },
+    {
+      "front": "Hva er et kapasitetsdiagram?",
+      "back": "Et diagram med antall enheter av hvert av to produkter på hver sin akse, der flaskehalsene tegnes inn som kapasitetslinjer for å vise hvilke produktkombinasjoner som er mulige.",
+      "section": "Produktvalg med flere flaskehalser"
+    },
+    {
+      "front": "Hvordan ser kapasitetslinjen ut for en flaskehals som er felles for to produkter?",
+      "back": "Den er fallende og går fra den ene aksen til den andre.",
+      "section": "Forskjellige typer flaskehalser"
+    },
+    {
+      "front": "Hvordan ser kapasitetslinjen ut for en flaskehals som bare gjelder det ene produktet?",
+      "back": "En rett horisontal eller vertikal linje, avhengig av hvilket produkt den gjelder for.",
+      "section": "Forskjellige typer flaskehalser"
+    },
+    {
+      "front": "Gi eksempler på flaskehalser som bare gjelder ett produkt.",
+      "back": "Råvarer, faglært arbeidskraft eller en spesiell maskin som bare brukes til det ene produktet, og salgsbegrensninger for det enkelte produktet.",
+      "section": "Forskjellige typer flaskehalser"
+    },
+    {
+      "front": "Hvordan finner du punktene for å tegne en kapasitetslinje?",
+      "back": "Regn ut hvor mye en kan produsere av hvert produkt om en bare lager det ene: kapasitet / forbruk per enhet. De to tallene er punktene på hver sin akse.",
+      "section": "Produktvalg med flere flaskehalser"
+    },
+    {
+      "front": "Hva er mulighetsområdet i et kapasitetsdiagram?",
+      "back": "Området innenfor alle kapasitetslinjene. Det viser alle produktkombinasjoner bedriften har kapasitet til å produsere.",
+      "section": "Produktvalg med flere flaskehalser"
+    },
+    {
+      "front": "Hvor i mulighetsområdet ligger den mest lønnsomme produktmiksen?",
+      "back": "I et av hjørnene av mulighetsområdet.",
+      "section": "Produktvalg med flere flaskehalser"
+    },
+    {
+      "front": "Hvorfor er origo (hjørne 1) aldri den beste produktmiksen?",
+      "back": "Fordi de andre hjørnene gir positivt dekningsbidrag på kort sikt, og da lønner det seg å produsere.",
+      "section": "Produktvalg med flere flaskehalser"
+    },
+    {
+      "front": "PC A og PC B: hvilken produktmiks er optimal, og hva blir dekningsbidraget?",
+      "back": "750 PC A og 800 PC B. DB: 750 × 4 050 = 3 037 500 og 800 × 5 950 = 4 760 000, til sammen 7 797 500 kr.",
+      "section": "Produktvalg med flere flaskehalser"
+    },
+    {
+      "front": "Hva heter den matematiske metoden for kompliserte produktvalgsproblemer med mange flaskehalser?",
+      "back": "Lineær programmering. I praksis kan slike problemer løses i Excel.",
+      "section": "Produktvalg med flere flaskehalser"
+    },
+    {
+      "front": "Hva er en isobidragslinje?",
+      "back": "En rett, fallende linje gjennom alle produktkombinasjoner som gir samme dekningsbidrag.",
+      "section": "Bruk av isobidragslinje"
+    },
+    {
+      "front": "Hvordan bruker du en isobidragslinje til å finne optimal produktmiks?",
+      "back": "Tegn en isobidragslinje og parallellforskyv den utover til den akkurat er i ferd med å forlate mulighetsområdet. Hjørnet den berører sist er optimum.",
+      "section": "Bruk av isobidragslinje"
+    },
+    {
+      "front": "Hvorfor skal isobidragslinjen skyves så langt ut som mulig?",
+      "back": "Hver ny linje lenger ut representerer et høyere dekningsbidrag, og dermed større overskudd når de faste kostnadene er upåvirket.",
+      "section": "Bruk av isobidragslinje"
+    },
+    {
+      "front": "Hva kjennetegner optimalhjørnet når to felles flaskehalser krysser hverandre?",
+      "back": "Kapasiteten i begge flaskehalsene utnyttes fullt ut. Derfor kan optimum finnes ved å løse de to kapasitetsligningene samtidig.",
+      "section": "Bruk av isobidragslinje"
+    },
+    {
+      "front": "Nevn årsaker til at metodene for optimalt produktvalg sjelden brukes i praksis.",
+      "back": "De fleste har ledig kapasitet eller kan fjerne flaskehalser rimelig, ofte er det bare én flaskehals, flaskehalser skyldes ofte forbigående stor etterspørsel, når salg er flaskehalsen ser en mer på lang sikt, en fjerner heller flaskehalser med nyinvesteringer, en øker heller prisene, og en kan mangle kompetanse.",
+      "section": "Metodene knyttet til optimalt produktvalg"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Hva skal prioriteres når en bedrift har bare én flaskehals?",
+      "options": [
+        "Produktet med høyest dekningsbidrag per enhet",
+        "Produktet med høyest fortjeneste per enhet",
+        "Produktet med høyest dekningsbidrag per flaskehalsenhet",
+        "Produktet med lavest variable kostnader"
+      ],
+      "answer_index": 2,
+      "explanation": "Med én flaskehals er det dekningsbidraget per enhet av den knappe faktoren som avgjør, ikke DB eller fortjeneste per produkt.",
+      "section": "Produktvalg med en flaskehals"
+    },
+    {
+      "question": "PC 1 har salgspris 15 000, variable kostnader 8 000 og bruker 5 arbeidstimer. Hva er dekningsbidraget per arbeidstime?",
+      "options": ["600 kr", "1 400 kr", "3 000 kr", "7 000 kr"],
+      "answer_index": 1,
+      "explanation": "DB per enhet = 15 000 − 8 000 = 7 000. Per time: 7 000 / 5 = 1 400 kr.",
+      "section": "Produktvalg med en flaskehals"
+    },
+    {
+      "question": "PC 1 gir 1 400 kr i DB per arbeidstime og PC 2 gir 900 kr, men PC 2 har høyest DB per enhet (9 000 mot 7 000). Arbeidskraft er flaskehalsen. Hva bør prioriteres?",
+      "options": [
+        "PC 2, fordi den har høyest DB per enhet",
+        "PC 1, fordi den gir mest DB per arbeidstime",
+        "PC 2, fordi den har høyest salgspris",
+        "Begge like mye, fordi de selges like mye av"
+      ],
+      "answer_index": 1,
+      "explanation": "Med arbeidskraft som flaskehals er det DB per arbeidstime som teller. PC 1 gir 1 400 kr mot 900 kr for PC 2.",
+      "section": "Produktvalg med en flaskehals"
+    },
+    {
+      "question": "Datadeler AS kutter ut 50 PC 2 som bruker 10 timer hver, og bruker timene på PC 1 som trenger 5 timer. Hvor mange flere PC 1 kan de lage?",
+      "options": ["50", "100", "150", "250"],
+      "answer_index": 1,
+      "explanation": "50 × 10 = 500 frigjorte timer, og 500 / 5 = 100 flere PC 1.",
+      "section": "Produktvalg med en flaskehals"
+    },
+    {
+      "question": "Datadeler AS lager 100 flere PC 1 (DB 7 000) og 50 færre PC 2 (DB 9 000). Hvor mye endres resultatet?",
+      "options": ["+250 000 kr", "+700 000 kr", "−450 000 kr", "+50 000 kr"],
+      "answer_index": 0,
+      "explanation": "Økt DB 100 × 7 000 = 700 000, tapt DB 50 × 9 000 = 450 000. Resultatet blir 250 000 kr bedre.",
+      "section": "Produktvalg med en flaskehals"
+    },
+    {
+      "question": "Hvorfor maksimerer en totalt dekningsbidrag, og ikke fortjeneste per enhet, ved produktvalg?",
+      "options": [
+        "Fordi fortjeneste per enhet ikke kan regnes ut",
+        "Fordi de faste kostnadene forutsettes upåvirket av produktmiksen",
+        "Fordi variable kostnader alltid er like for alle produkter",
+        "Fordi salgsprisen alltid er fast"
+      ],
+      "answer_index": 1,
+      "explanation": "Når de faste kostnadene er faste, endres resultatet bare gjennom dekningsbidraget. Fortjeneste per enhet inneholder fordelte faste kostnader som ikke endres.",
+      "section": "Flaskehalser"
+    },
+    {
+      "question": "En bedrift lager X (DB 600 kr, 3 maskintimer) og Y (DB 800 kr, 5 maskintimer). Maskintimer er eneste flaskehals. Hva bør prioriteres?",
+      "options": [
+        "Y, fordi DB per enhet er høyest",
+        "X, fordi DB per maskintime er 200 kr mot 160 kr for Y",
+        "Y, fordi DB per maskintime er 160 kr mot 200 kr for X",
+        "Det spiller ingen rolle"
+      ],
+      "answer_index": 1,
+      "explanation": "X: 600 / 3 = 200 kr per maskintime. Y: 800 / 5 = 160 kr per maskintime. X gir mest per flaskehalsenhet.",
+      "section": "Produktvalg med en flaskehals"
+    },
+    {
+      "question": "Hvordan ser kapasitetslinjen ut for en flaskehals som bare gjelder produktet på den horisontale aksen?",
+      "options": [
+        "En fallende linje",
+        "En horisontal linje",
+        "En vertikal linje",
+        "En stigende linje"
+      ],
+      "answer_index": 2,
+      "explanation": "Flaskehalsen begrenser bare produktet på den horisontale aksen, uansett mengde av det andre. Grensen blir derfor en vertikal linje.",
+      "section": "Forskjellige typer flaskehalser"
+    },
+    {
+      "question": "Det er 10 000 komponenter tilgjengelig, og PC A bruker 8 komponenter. Hvor mange PC A kan en lage hvis en bare lager PC A?",
+      "options": ["800", "1 250", "1 950", "2 000"],
+      "answer_index": 1,
+      "explanation": "10 000 / 8 = 1 250 PC A. Det er punktet der materiallinjen treffer A-aksen.",
+      "section": "Produktvalg med flere flaskehalser"
+    },
+    {
+      "question": "Det er 23 400 arbeidstimer tilgjengelig, og PC B bruker 18 timer. Hvor mange PC B kan en lage hvis en bare lager PC B?",
+      "options": ["1 300", "1 950", "2 000", "800"],
+      "answer_index": 0,
+      "explanation": "23 400 / 18 = 1 300 PC B. Det er punktet der timelinjen treffer B-aksen.",
+      "section": "Produktvalg med flere flaskehalser"
+    },
+    {
+      "question": "Hvor ligger den mest lønnsomme produktmiksen i et kapasitetsdiagram?",
+      "options": [
+        "Midt i mulighetsområdet",
+        "I et av hjørnene av mulighetsområdet",
+        "Alltid i origo",
+        "Utenfor mulighetsområdet"
+      ],
+      "answer_index": 1,
+      "explanation": "Optimum ligger alltid i et av hjørnene av mulighetsområdet, og origo er aldri best når produktene har positivt DB.",
+      "section": "Produktvalg med flere flaskehalser"
+    },
+    {
+      "question": "PC A har DB 4 050 og PC B har DB 5 950. Hva gir hjørnet med 750 PC A og 800 PC B i dekningsbidrag?",
+      "options": ["5 062 500 kr", "7 735 000 kr", "7 797 500 kr", "8 012 500 kr"],
+      "answer_index": 2,
+      "explanation": "750 × 4 050 = 3 037 500 og 800 × 5 950 = 4 760 000, til sammen 7 797 500 kr. Det er mer enn 5 062 500 (bare PC A) og 7 735 000 (bare PC B).",
+      "section": "Produktvalg med flere flaskehalser"
+    },
+    {
+      "question": "En isobidragslinje starter i 1 100 PC A (DB 4 050). Hvor mange PC B (DB 5 950) gir samme dekningsbidrag?",
+      "options": ["650", "749", "1 100", "1 300"],
+      "answer_index": 1,
+      "explanation": "1 100 × 4 050 = 4 455 000. 4 455 000 / 5 950 = 749 PC B.",
+      "section": "Bruk av isobidragslinje"
+    },
+    {
+      "question": "Hvordan finner en optimal produktmiks med en isobidragslinje?",
+      "options": [
+        "Ved å skyve linjen inn mot origo",
+        "Ved å parallellforskyve linjen utover til den akkurat er i ferd med å forlate mulighetsområdet",
+        "Ved å dreie linjen til den blir vertikal",
+        "Ved å legge linjen langs den laveste kapasitetslinjen"
+      ],
+      "answer_index": 1,
+      "explanation": "Hver linje lenger ut gir høyere DB. Den siste linjen som berører mulighetsområdet viser det optimale hjørnet.",
+      "section": "Bruk av isobidragslinje"
+    },
+    {
+      "question": "Hva kjennetegner optimalhjørnet i eksempelet med PC A og PC B?",
+      "options": [
+        "Bare materialene utnyttes fullt ut",
+        "Bare arbeidstimene utnyttes fullt ut",
+        "Kapasiteten i begge flaskehalsene utnyttes fullt ut",
+        "Ingen av flaskehalsene utnyttes fullt ut"
+      ],
+      "answer_index": 2,
+      "explanation": "Optimum ligger der kapasitetslinjene krysser hverandre: 8 × 750 + 5 × 800 = 10 000 komponenter og 12 × 750 + 18 × 800 = 23 400 timer.",
+      "section": "Bruk av isobidragslinje"
+    },
+    {
+      "question": "Hvilket av disse er IKKE en årsak leksjonen gir til at metodene for optimalt produktvalg sjelden brukes?",
+      "options": [
+        "De fleste bedrifter har ledig kapasitet",
+        "Flaskehalser skyldes ofte forbigående stor etterspørsel",
+        "Flaskehalser kan aldri fjernes, så det lønner seg ikke å analysere dem",
+        "Bedriftene kan mangle nødvendig kompetanse"
+      ],
+      "answer_index": 2,
+      "explanation": "Leksjonen sier tvert imot at flaskehalser ofte fjernes, gjerne gjennom nyinvesteringer. De andre alternativene er årsaker som nevnes.",
+      "section": "Metodene knyttet til optimalt produktvalg"
+    }
+  ],
+  "recall": [
+    {
+      "prompt": "Forklar hva et produktprioriteringsproblem er, og hva som skal maksimeres når en løser det.",
+      "key_points": [
+        "Oppstår når en eller flere flaskehalser begrenser produksjon eller salg",
+        "Uten flaskehals produseres alt med positivt dekningsbidrag",
+        "De knappe ressursene fordeles slik at overskuddet blir størst",
+        "Faste kostnader forutsettes faste, så totalt dekningsbidrag maksimeres"
+      ],
+      "section": "Flaskehalser"
+    },
+    {
+      "prompt": "Forklar regelen for produktvalg med én flaskehals, og vis den med Datadeler AS (PC 1 og PC 2).",
+      "key_points": [
+        "Prioriter høyest dekningsbidrag per flaskehalsenhet",
+        "PC 1: DB 7 000 / 5 timer = 1 400 kr per time",
+        "PC 2: DB 9 000 / 10 timer = 900 kr per time",
+        "PC 1 prioriteres selv om PC 2 har høyest DB per enhet",
+        "Å kutte PC 2 frigjør 500 timer, som gir 100 flere PC 1",
+        "Resultatet blir 700 000 − 450 000 = 250 000 kr bedre"
+      ],
+      "section": "Produktvalg med en flaskehals"
+    },
+    {
+      "prompt": "Forklar hvordan du lager et kapasitetsdiagram for to produkter og to flaskehalser, og hvordan du finner optimal produktmiks ved å regne på hjørnene.",
+      "key_points": [
+        "Ett produkt på hver akse",
+        "Kapasitetslinjene tegnes mellom maks produksjon av hvert produkt alene (kapasitet / forbruk per enhet)",
+        "Mulighetsområdet ligger innenfor alle kapasitetslinjene",
+        "Optimum ligger i et av hjørnene",
+        "Origo gir null DB og er aldri best",
+        "Regn ut totalt dekningsbidrag i hvert hjørne og velg det høyeste"
+      ],
+      "section": "Produktvalg med flere flaskehalser"
+    },
+    {
+      "prompt": "Forklar hva en isobidragslinje er, og hvordan du bruker den til å finne optimal produktmiks.",
+      "key_points": [
+        "Rett, fallende linje gjennom kombinasjoner med samme dekningsbidrag",
+        "Velg et punkt på den ene aksen, regn ut DB, og finn hvor mange av det andre produktet som gir samme DB",
+        "Parallellforskyv linjen utover til den akkurat forlater mulighetsområdet",
+        "Linjer lenger ut gir høyere dekningsbidrag",
+        "I optimalhjørnet utnyttes begge flaskehalsene fullt ut",
+        "I eksempelet: 750 PC A og 800 PC B med DB 7 797 500 kr"
+      ],
+      "section": "Bruk av isobidragslinje"
+    },
+    {
+      "prompt": "Hvilke typer flaskehalser finnes, og hvordan vises de i et kapasitetsdiagram?",
+      "key_points": [
+        "Felles flaskehals for begge produktene gir en fallende linje",
+        "Flaskehals for bare ett produkt gir en horisontal eller vertikal linje",
+        "Eksempler på ettproduktsflaskehalser: råvarer, faglært arbeidskraft, en spesiell maskin",
+        "Salgsbegrensninger gjelder ofte det enkelte produktet"
+      ],
+      "section": "Forskjellige typer flaskehalser"
+    },
+    {
+      "prompt": "Hvorfor brukes metodene for optimalt produktvalg lite i de fleste bedrifter?",
+      "key_points": [
+        "Mange har ledig kapasitet eller kan fjerne flaskehalser rimelig",
+        "Nær full kapasitet er det ofte bare én flaskehals",
+        "Flaskehalser kommer ofte av forbigående stor etterspørsel",
+        "Når salg er flaskehalsen, ser en mer på lønnsomhet på lang sikt",
+        "Bedrifter fjerner heller flaskehalser med nyinvesteringer eller øker prisene",
+        "Mangel på kompetanse"
+      ],
+      "section": "Metodene knyttet til optimalt produktvalg"
+    }
+  ]
+}
