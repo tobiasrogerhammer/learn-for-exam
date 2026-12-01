@@ -259,13 +259,19 @@ export default function HomePage() {
       <div className="pointer-events-none fixed inset-0 -z-10 opacity-[0.35] [background-image:linear-gradient(to_right,rgb(15_23_42/0.04)_1px,transparent_1px),linear-gradient(to_bottom,rgb(15_23_42/0.04)_1px,transparent_1px)] [background-size:28px_28px]" />
 
       <aside className={`border-b border-border/50 bg-background/70 px-4 py-4 backdrop-blur md:sticky md:top-0 md:flex md:h-screen md:w-72 md:flex-col md:shrink-0 md:overflow-y-auto md:border-r md:border-b-0 md:px-3 md:py-5 ${sidebarHidden ? "md:hidden" : ""}`}>
-        <div className="px-2">
-          <p className="font-[family-name:var(--font-brand)] text-2xl tracking-tight text-foreground">
-            Øv til eksamen
-          </p>
-          <p className="mt-0.5 text-sm text-muted-foreground">
-            Lytt, repeter og test deg selv
-          </p>
+        <div className="flex items-start justify-between gap-3 px-2">
+          <div className="min-w-0">
+            <p className="font-[family-name:var(--font-brand)] text-2xl tracking-tight whitespace-nowrap text-foreground">
+              Øv til eksamen
+            </p>
+            <p className="mt-0.5 text-sm text-muted-foreground">
+              Lytt, repeter og test deg selv
+            </p>
+          </div>
+          {/* On phones your picture and Ideer sit at the very top; the top bar has them on larger screens */}
+          <div className="shrink-0 md:hidden">
+            <AccountButton />
+          </div>
         </div>
         {/* On phones the menu folds away so the content comes first */}
         <button
@@ -342,7 +348,8 @@ export default function HomePage() {
       ) : null}
 
       <div className="min-w-0 flex-1">
-        <header className="border-b border-border/50 bg-background/70 backdrop-blur">
+        {/* On phones the menu button above already names the subject, so the bar is left out */}
+        <header className="hidden border-b border-border/50 bg-background/70 backdrop-blur md:block">
           <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-3 px-4 py-3 sm:px-6">
             <div className="flex min-w-0 items-center gap-2">
               <Button
@@ -364,7 +371,7 @@ export default function HomePage() {
                 {home ? "Fremgang" : subject?.name ?? ""}
               </h1>
             </div>
-            <div className="flex flex-wrap items-center gap-2">
+            <div className="hidden flex-wrap items-center gap-2 md:flex">
               <AccountButton />
             </div>
           </div>
