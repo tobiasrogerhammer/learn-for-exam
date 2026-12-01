@@ -20,6 +20,7 @@ import { AccountButton } from "@/components/account-button";
 import { StudyPanel } from "@/components/study-panel";
 import { SubjectOverview } from "@/components/subject-overview";
 import { ExamDate } from "@/components/exam-date";
+import { SubjectSearch, type SearchJump } from "@/components/subject-search";
 import { ProgressHome } from "@/components/progress-home";
 import { SubjectPicker } from "@/components/subject-picker";
 import { SubjectSidebar } from "@/components/subject-sidebar";
@@ -85,6 +86,8 @@ export default function HomePage() {
   const [opened, setOpened] = useState<{ id: string; item: LibraryItem | null } | null>(null);
   const [openedVersion, setOpenedVersion] = useState(0);
   const [selectedId, setSelectedId] = useState<string | null>(null);
+  // Where a search result should open the lesson
+  const [jump, setJump] = useState<SearchJump | null>(null);
   // Fremgang is the home page; new accounts land there with an introduction
   const [home, setHome] = useState(false);
   const [firstVisit, setFirstVisit] = useState(false);
@@ -189,6 +192,7 @@ export default function HomePage() {
     setActiveSubjectId(id);
     setSubjectId(id);
     setSelectedId(null);
+    setJump(null);
     setShowUpload(false);
     refreshSubject(id);
   };
@@ -310,6 +314,7 @@ export default function HomePage() {
             onSelectDocument={(id) => {
               setHome(false);
               setSelectedId(id);
+              setJump(null);
               setMenuOpen(false);
               window.scrollTo({ top: 0 });
               setPositions(getListenPositions());
@@ -389,6 +394,19 @@ export default function HomePage() {
             {contentReady && subjects.length === 0 && !isAdmin ? (
               <EmptyState text="Det er ikke lagt ut noe pensum ennå." />
             ) : null}
+            {!home && subject && contentReady && library.length > 0 ? (
+              <SubjectSearch
+                key={subject.id}
+                subjectId={subject.id}
+                subjectName={subject.name}
+                documents={library}
+                onOpen={(next) => {
+                  if (next.documentId !== selectedId) window.scrollTo({ top: 0 });
+                  setSelectedId(next.documentId);
+                  setJump(next);
+                }}
+              />
+            ) : null}
             {home ? (
               contentReady ? (
                 <ProgressHome firstVisit={firstVisit} />
@@ -399,6 +417,7 @@ export default function HomePage() {
                   type="button"
                   onClick={() => {
                     setSelectedId(null);
+                    setJump(null);
                     setPositions(getListenPositions());
                   }}
                   className="-mb-2 flex items-center gap-1 self-start text-sm text-muted-foreground hover:text-foreground"
@@ -407,7 +426,13 @@ export default function HomePage() {
                   Alt i {subject.name}
                 </button>
                 {selectedItem ? (
-                  <LessonFlow key={selectedItem.id} item={selectedItem} studySet={selectedSet} tools={tools} />
+                  <LessonFlow
+                    key={selectedItem.id}
+                    item={selectedItem}
+                    studySet={selectedSet}
+                    tools={tools}
+                    jump={jump?.documentId === selectedItem.id ? jump : null}
+                  />
                 ) : selectedItem === null ? (
                   <EmptyState text="Fant ikke teksten til dette dokumentet." />
                 ) : (
@@ -475,6 +500,7 @@ export default function HomePage() {
                     positions={positions}
                     onSelect={(id) => {
                       setSelectedId(id);
+                      setJump(null);
                       window.scrollTo({ top: 0 });
                     }}
                   />

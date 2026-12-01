@@ -108,6 +108,18 @@ export default defineSchema({
     ),
   }).index("by_key", ["key"]),
 
+  /** Short passages of each lesson's text, for searching a subject */
+  searchPassages: defineTable({
+    subjectKey: v.string(),
+    documentKey: v.string(),
+    /** Chapter index as the lesson view counts them */
+    chapter: v.number(),
+    chapterTitle: v.string(),
+    text: v.string(),
+  })
+    .index("by_document", ["documentKey"])
+    .searchIndex("search_text", { searchField: "text", filterFields: ["subjectKey"] }),
+
   studySets: defineTable({
     documentKey: v.string(),
     subjectKey: v.string(),

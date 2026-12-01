@@ -14,8 +14,10 @@ import type * as content from "../content.js";
 import type * as http from "../http.js";
 import type * as ideas from "../ideas.js";
 import type * as lib_frontMatter from "../lib/frontMatter.js";
+import type * as lib_passages from "../lib/passages.js";
 import type * as practice from "../practice.js";
 import type * as progress from "../progress.js";
+import type * as search from "../search.js";
 import type * as users from "../users.js";
 
 import type {
@@ -31,8 +33,10 @@ declare const fullApi: ApiFromModules<{
   http: typeof http;
   ideas: typeof ideas;
   "lib/frontMatter": typeof lib_frontMatter;
+  "lib/passages": typeof lib_passages;
   practice: typeof practice;
   progress: typeof progress;
+  search: typeof search;
   users: typeof users;
 }>;
 

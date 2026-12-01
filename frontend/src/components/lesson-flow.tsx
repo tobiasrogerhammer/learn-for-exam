@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import Markdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import {
@@ -50,12 +50,15 @@ import {
 } from "@/lib/sentences";
 import { chunkSections } from "@/lib/structure";
 import type { LibraryItem, StudySet, SubjectTool } from "@/lib/types";
+import { searchTerms, type SearchJump } from "@/components/subject-search";
 
 type Props = {
   item: LibraryItem;
   studySet?: StudySet;
   /** The subject's own exercises, such as Debet og kredit */
   tools: SubjectTool[];
+  /** A search result to open: the chapter, with what you searched for marked */
+  jump?: SearchJump | null;
 };
 
 type Step = { kind: "chapter"; index: number } | { kind: "summary" } | { kind: "practice" };
@@ -80,7 +83,7 @@ const fieldClass =
  * after the last chapter sum up the lesson before practising.
  * Mount with key={item.id}.
  */
-export function LessonFlow({ item, studySet, tools }: Props) {
+export function LessonFlow({ item, studySet, tools, jump }: Props) {
   const chapters = useMemo(() => lessonChapters(item), [item]);
   const [progress, setProgress] = useState<LessonProgress>(() =>
     getLessonProgress(item.id, lessonFrontMatter(item)),
@@ -115,13 +118,28 @@ export function LessonFlow({ item, studySet, tools }: Props) {
     : progress.summaryDone
       ? { kind: "practice" }
       : { kind: "summary" };
-  const [viewing, setViewing] = useState<Step | null>(null);
+  const jumpChapter = jump ? Math.min(Math.max(jump.chapter, 0), Math.max(chapters.length - 1, 0)) : null;
+  const [viewing, setViewing] = useState<Step | null>(() =>
+    jumpChapter !== null ? { kind: "chapter", index: jumpChapter } : null,
+  );
+  // A chapter opened from search shows its text, even when it is waiting for your notes
+  const [peek, setPeek] = useState<number | null>(jumpChapter);
   const step = viewing ?? current;
+
+  // A new search result while the lesson is already open
+  const lastJump = useRef(jump?.nonce);
+  useEffect(() => {
+    if (!jump || jumpChapter === null || jump.nonce === lastJump.current) return;
+    lastJump.current = jump.nonce;
+    setViewing({ kind: "chapter", index: jumpChapter });
+    setPeek(jumpChapter);
+  }, [jump, jumpChapter]);
 
   const chapterAudio = useChapterAudio(item, chapters);
 
   const go = (next: Step | null) => {
     setViewing(next);
+    setPeek(null);
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
@@ -152,7 +170,7 @@ export function LessonFlow({ item, studySet, tools }: Props) {
       />
 
       {step.kind === "chapter" ? (
-        progress.read.includes(step.index) && !progress.done.includes(step.index) ? (
+        progress.read.includes(step.index) && !progress.done.includes(step.index) && peek !== step.index ? (
           <ChapterNotes
             key={`notes-${step.index}`}
             chapter={chapters[step.index]}
@@ -187,7 +205,9 @@ export function LessonFlow({ item, studySet, tools }: Props) {
             onMarkings={(list) =>
               update((p) => ({ ...p, highlights: { ...p.highlights, [step.index]: list } }), true)
             }
+            find={peek === step.index && jump ? jump : undefined}
             onDone={() => {
+              setPeek(null);
               update((p) => ({ ...p, read: [...new Set([...p.read, step.index])] }), true);
               window.scrollTo({ top: 0, behavior: "smooth" });
             }}
@@ -446,6 +466,7 @@ function rangeFor(container: Node, start: number, end: number): Range | null {
 }
 
 const HIGHLIGHT_NAME = "leksjon-markering";
+const SEARCH_HIGHLIGHT = "sok-treff";
 
 type Toolbar =
   | { kind: "add"; start: number; end: number; x: number; y: number }
@@ -462,6 +483,7 @@ function ChapterReader({
   onMarkings,
   onDone,
   review,
+  find,
 }: {
   chapter: Chapter;
   number: number;
@@ -474,6 +496,8 @@ function ChapterReader({
   onDone: () => void;
   /** Set when the chapter is finished: no hiding, and your notes are shown to read and extend */
   review?: { notes: string; onNotes: (text: string) => void; onBack: () => void };
+  /** A search result: the words are marked and the passage scrolled into view */
+  find?: SearchJump;
 }) {
   const textRef = useRef<HTMLDivElement>(null);
   const [toolbar, setToolbar] = useState<Toolbar | null>(null);
@@ -488,6 +512,18 @@ function ChapterReader({
     [chapter.body],
   );
 
+  // The paragraphs of the rendered text, read once the chapter is on screen
+  const [blocks, setBlocks] = useState<HTMLElement[]>([]);
+  const setTextElement = useCallback((el: HTMLDivElement | null) => {
+    textRef.current = el;
+    if (!el) return;
+    setBlocks(
+      [...el.querySelectorAll<HTMLElement>("p, li, h3, h4, h5, blockquote, tr")].filter(
+        (block) => !block.querySelector("p, li, blockquote, tr") && (block.textContent ?? "").trim().length > 0,
+      ),
+    );
+  }, []);
+
   // Paint the markings over the rendered text without touching the Markdown
   useEffect(() => {
     const container = textRef.current;
@@ -500,6 +536,55 @@ function ChapterReader({
       CSS.highlights.delete(HIGHLIGHT_NAME);
     };
   }, [markings, supported, chapter.body]);
+
+  // Mark what you searched for and scroll to the paragraph the result came from
+  useEffect(() => {
+    const container = textRef.current;
+    if (!find || !container || blocks.length === 0) return;
+    const terms = searchTerms(find.query);
+    if (terms.length === 0) return;
+    const ranges: Range[] = [];
+    const walker = document.createTreeWalker(container, NodeFilter.SHOW_TEXT);
+    for (let node = walker.nextNode(); node; node = walker.nextNode()) {
+      const text = (node.textContent ?? "").toLocaleLowerCase("nb");
+      for (const term of terms) {
+        for (let at = text.indexOf(term); at >= 0; at = text.indexOf(term, at + term.length)) {
+          const range = document.createRange();
+          range.setStart(node, at);
+          range.setEnd(node, at + term.length);
+          ranges.push(range);
+        }
+      }
+    }
+    // The paragraph with your words that shares the most words with the matching passage
+    const passageWords = new Set(
+      find.passage
+        .toLocaleLowerCase("nb")
+        .split(/[^\p{L}\p{N}]+/u)
+        .filter((w) => w.length >= 4),
+    );
+    let best: HTMLElement | null = null;
+    let bestScore = -1;
+    for (const block of blocks) {
+      const text = (block.textContent ?? "").toLocaleLowerCase("nb");
+      if (!terms.some((t) => text.includes(t))) continue;
+      const words = text.split(/[^\p{L}\p{N}]+/u);
+      const score = words.filter((w) => passageWords.has(w)).length;
+      if (score > bestScore) {
+        best = block;
+        bestScore = score;
+      }
+    }
+    const target = best;
+    const timer = window.setTimeout(() => target?.scrollIntoView({ block: "center", behavior: "smooth" }), 50);
+    target?.classList.add("sok-treff-avsnitt");
+    if (supported) CSS.highlights.set(SEARCH_HIGHLIGHT, new Highlight(...ranges));
+    return () => {
+      window.clearTimeout(timer);
+      target?.classList.remove("sok-treff-avsnitt");
+      if (supported) CSS.highlights.delete(SEARCH_HIGHLIGHT);
+    };
+  }, [find, blocks, supported]);
 
   // Selecting text offers to mark it; tapping a marking offers to remove it
   useEffect(() => {
@@ -583,7 +668,7 @@ function ChapterReader({
           </details>
         ) : null}
         <div
-          ref={textRef}
+          ref={setTextElement}
           className="mt-5 max-w-3xl font-[family-name:var(--font-reading)] text-[17px] leading-relaxed text-foreground/90"
         >
           {renderedText}

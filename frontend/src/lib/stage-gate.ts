@@ -187,7 +187,7 @@ function normalize(text: string) {
  * Pairs each line you wrote with a point in the slot it was written for.
  * Each point can only be used once, so writing the same thing twice counts once.
  */
-export function checkWritten(slot: StageGateSlot, lines: string[]) {
+export function checkWritten(slot: { points: StageGatePoint[] }, lines: string[]) {
   const used = new Set<number>();
   const results = lines.map((line) => {
     const text = normalize(line);

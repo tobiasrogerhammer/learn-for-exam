@@ -3,6 +3,7 @@ import type { Doc } from "./_generated/dataModel";
 import { internalMutation, mutation, query, type MutationCtx } from "./_generated/server";
 import { requireAdmin } from "./access";
 import { frontMatterCount } from "./lib/frontMatter";
+import { clearSearch, refreshSearch } from "./search";
 
 const toolValidator = v.object({ id: v.string(), title: v.string(), src: v.string() });
 
@@ -165,6 +166,7 @@ async function refreshSummary(ctx: MutationCtx, key: string) {
 }
 
 async function removeDocument(ctx: MutationCtx, doc: Doc<"documents">) {
+  await clearSearch(ctx, doc.key);
   const content = await contentByKey(ctx, doc.key);
   if (content) await ctx.db.delete(content._id);
   if (doc.audio) await ctx.storage.delete(doc.audio.storageId);
@@ -191,6 +193,23 @@ export const saveSubject = mutation({
       .unique();
     if (existing) await ctx.db.patch(existing._id, args);
     else await ctx.db.insert("subjects", args);
+  },
+});
+
+/**
+ * Adds a practice tool to a subject, or updates the one with the same id.
+ *   npx convex run content:setSubjectTool '{"subjectKey": "…", "tool": {"id": "…", "title": "…", "src": "/verktoy/…"}}'
+ */
+export const setSubjectTool = internalMutation({
+  args: { subjectKey: v.string(), tool: toolValidator },
+  handler: async (ctx, { subjectKey, tool }) => {
+    const subject = await ctx.db
+      .query("subjects")
+      .withIndex("by_key", (q) => q.eq("key", subjectKey))
+      .unique();
+    if (!subject) throw new Error("Fant ikke emnet");
+    const tools = (subject.tools ?? []).filter((t) => t.id !== tool.id);
+    await ctx.db.patch(subject._id, { tools: [...tools, tool] });
   },
 });
 
@@ -248,6 +267,7 @@ export const saveDocument = mutation({
     else await ctx.db.insert("documents", meta);
     await writeContent(ctx, meta.key, { document });
     await refreshSummary(ctx, meta.key);
+    await refreshSearch(ctx, meta.key);
   },
 });
 
@@ -295,6 +315,7 @@ export const setReading = mutation({
     if (!doc) throw new Error("Fant ikke dokumentet");
     await writeContent(ctx, key, { reading: reading ?? undefined });
     await refreshSummary(ctx, key);
+    await refreshSearch(ctx, key);
   },
 });
 

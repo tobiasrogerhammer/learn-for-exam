@@ -129,6 +129,19 @@
     @apply font-sans;
   }
 }
+/* The words you searched for, in the chapter a search result opened */
+::highlight(sok-treff) {
+  background-color: rgb(251 146 60 / 0.45);
+  color: inherit;
+}
+
+/* The paragraph a search result came from */
+.sok-treff-avsnitt {
+  border-radius: 0.25rem;
+  box-shadow: 0 0 0 0.375rem color-mix(in oklab, var(--primary) 12%, transparent);
+  background-color: color-mix(in oklab, var(--primary) 12%, transparent);
+}
+
 /* Markings in a lesson chapter, painted with the CSS Custom Highlight API */
 ::highlight(leksjon-markering) {
   background-color: rgb(252 211 77 / 0.55);
