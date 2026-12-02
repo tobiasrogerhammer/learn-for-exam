@@ -83,7 +83,7 @@ export default function KortsvarPage() {
   };
 
   return (
-    <main className="mx-auto flex max-w-[1400px] flex-col gap-4 p-4">
+    <main className="mx-auto flex max-w-3xl flex-col gap-4 p-4">
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div>
           <h1 className="font-[family-name:var(--font-reading)] text-2xl">Kortsvar</h1>
@@ -118,8 +118,6 @@ export default function KortsvarPage() {
         </Button>
       </div>
 
-      <div className="grid items-start gap-4 lg:grid-cols-[300px_minmax(0,1fr)]">
-        <QuestionList list={list} currentId={question.id} saved={saved} onPick={setCurrentId} sorted={!order} />
         <QuestionCard
           key={question.id}
           question={question}
@@ -139,68 +137,7 @@ export default function KortsvarPage() {
           onPrev={index > 0 ? () => setCurrentId(list[index - 1].id) : undefined}
           onNext={index < list.length - 1 ? () => setCurrentId(list[index + 1].id) : undefined}
         />
-      </div>
     </main>
-  );
-}
-
-function scoreStyle(have: number, of: number) {
-  const share = have / of;
-  if (share >= 0.75) return "bg-teal-600";
-  if (share >= 0.4) return "bg-amber-500";
-  return "bg-rose-500";
-}
-
-function QuestionList({
-  list,
-  currentId,
-  saved,
-  onPick,
-  sorted,
-}: {
-  list: KortsvarQuestion[];
-  currentId: string;
-  saved: Saved;
-  onPick: (id: string) => void;
-  sorted: boolean;
-}) {
-  return (
-    <nav
-      aria-label="Spørsmål"
-      className="max-h-[calc(100vh-12rem)] overflow-y-auto rounded-md border border-border/70 bg-card/80 p-2 text-sm shadow-sm max-lg:max-h-56"
-    >
-      <ol className="space-y-0.5">
-        {list.map((q, i) => {
-          const marks = saved.marks[q.id];
-          const newSection = sorted && (i === 0 || list[i - 1].section !== q.section);
-          return (
-            <li key={q.id}>
-              {newSection ? (
-                <p className="px-2 pb-1 pt-3 text-[11px] font-semibold uppercase tracking-[0.12em] text-muted-foreground first:pt-1">
-                  {q.section === q.group ? q.group : `${q.group} · ${q.section}`}
-                </p>
-              ) : null}
-              <button
-                type="button"
-                onClick={() => onPick(q.id)}
-                aria-current={q.id === currentId ? "true" : undefined}
-                className={`flex w-full items-start gap-2 rounded-sm px-2 py-1.5 text-left transition ${
-                  q.id === currentId ? "bg-muted font-medium text-foreground" : "text-muted-foreground hover:bg-muted/60 hover:text-foreground"
-                }`}
-              >
-                <span
-                  className={`mt-1.5 size-2 shrink-0 rounded-full ${
-                    marks ? scoreStyle(marks.length, q.points.length) : saved.answers[q.id]?.trim() ? "bg-sky-400" : "bg-border"
-                  }`}
-                  aria-hidden
-                />
-                <span className="line-clamp-2 leading-snug">{q.question}</span>
-              </button>
-            </li>
-          );
-        })}
-      </ol>
-    </nav>
   );
 }
 
