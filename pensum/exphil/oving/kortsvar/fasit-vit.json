@@ -1,0 +1,378 @@
+[
+  {
+    "id": "vit-metode-1",
+    "points": [
+      {
+        "text": "Epistemologi er læren om kunnskap.",
+        "keywords": ["læren om kunnskap", "kunnskapslære", "teori om kunnskap", "kunnskapsteori"]
+      },
+      {
+        "text": "Generelle epistemologiske spørsmål er hva kunnskap er, hvilke kilder til kunnskap som er pålitelige, og hvordan vi avgjør om oppfatninger er berettigede.",
+        "keywords": ["hva er kunnskap", "pålitelig", "kilder til kunnskap", "berettige", "korrekte"]
+      },
+      {
+        "text": "Vitenskapsfilosofien retter disse spørsmålene mot vitenskapen: hvordan bør en vitenskapelig test foregå for å gi kunnskap om verden?",
+        "keywords": ["test", "testes", "teste"]
+      },
+      {
+        "text": "Demarkasjonsproblemet: hvordan skiller vi vitenskap fra pseudovitenskap?",
+        "keywords": ["demarkasjon", "pseudovitenskap", "skille mellom vitenskap"]
+      },
+      {
+        "text": "Bekreftelsesspørsmålet: på hvilket grunnlag kan en hypotese regnes som bekreftet av observasjoner, om i det hele tatt?",
+        "keywords": ["bekreft", "observasjon", "evidens"]
+      },
+      {
+        "text": "Spørsmålet om vitenskapelig utvikling: hvordan utvikler vitenskapen seg, og nærmer den seg sannheten?",
+        "keywords": ["utvikling", "framskritt", "fremskritt", "sannheten"]
+      }
+    ],
+    "answer": "Epistemologi er læren om kunnskap. Den spør hva kunnskap er, hvilke kilder til kunnskap som er pålitelige, og hvordan vi kan avgjøre om oppfatningene våre er korrekte eller berettigede. Vitenskapsfilosofien bygger på epistemologien og retter de samme spørsmålene mot vitenskapen. Da får vi fire overordnede spørsmål. Det første er hvordan en vitenskapelig test bør foregå for at den skal gi oss kunnskap om verden. Det andre er demarkasjonsproblemet: hvordan skiller vi vitenskap fra pseudovitenskap? Det tredje er på hvilket grunnlag en hypotese kan regnes som bekreftet av observasjoner, om i det hele tatt. Det fjerde er hvordan vitenskapelig utvikling foregår, og om vitenskapene nærmer seg sannheten. Felles for spørsmålene er at de handler om forholdet mellom data og teori: når gir observasjonene oss god grunn til å tro på en teori?",
+    "lesson": "Leksjon 3"
+  },
+  {
+    "id": "vit-metode-2",
+    "points": [
+      {
+        "text": "Vi er psykologisk disponert for tankefeil og bias, særlig bekreftelsestendens.",
+        "keywords": ["tankefeil", "bias", "bekreftelsestendens", "confirmation", "skjevhet"]
+      },
+      {
+        "text": "Bekreftelsestendens er tendensen til å lete etter, tolke og huske det som bekrefter det vi tror, og overse det som ikke passer.",
+        "keywords": ["lete etter", "overse", "det vi allerede tror", "det man allerede tror", "bagatelliser"]
+      },
+      {
+        "text": "Forskere er også mennesker, så forskningen trenger prosedyrer som motvirker slike tendenser, for eksempel dobbel blinding.",
+        "keywords": ["blind", "prosedyre", "kontrollgruppe", "motvirk"]
+      },
+      {
+        "text": "Vitenskapen handler ofte om det vi ikke kan observere direkte: det som er for lite, for stort, fortidig eller for generelt, som lover.",
+        "keywords": ["observere direkte", "ikke kan se", "generelle lover", "fortid", "uobserverbar"]
+      },
+      {
+        "text": "Årsaksforhold kan ikke observeres direkte, og korrelasjon er ikke det samme som kausalitet.",
+        "keywords": ["korrelasjon", "kausal", "årsak", "samvariasjon"]
+      },
+      {
+        "text": "Metoden er en framgangsmåte som kompenserer for våre naturlige begrensninger og vår feilbarlighet når teorier testes mot observasjoner.",
+        "keywords": ["kompenser", "feilbar", "begrensning", "høyde for"]
+      }
+    ],
+    "answer": "Vitenskapen trenger metoder av to hovedgrunner. For det første er vi disponert for tankefeil. Den viktigste er bekreftelsestendens: tendensen til å lete etter, tolke og huske informasjon som bekrefter det vi allerede tror, og overse det som ikke passer. Forskere har de samme tendensene, og derfor trengs prosedyrer som motvirker dem. Dobbel blinding er et eksempel: når verken forsøkspersonene eller de som måler vet hvem som har fått ekte behandling, kan forventningene ikke påvirke resultatet. For det andre handler vitenskapen ofte om det vi ikke kan observere direkte, som fortidige hendelser, generelle lover og årsaksforhold. At to ting varierer sammen, viser ikke at den ene forårsaker den andre. Et eksempel er at strømforbruk og salg av varme klær begge øker om vinteren, uten at det ene skyldes det andre. Metode er derfor en framgangsmåte som kompenserer for vår feilbarlighet når teorier testes mot observasjoner.",
+    "lesson": "Leksjon 3"
+  },
+  {
+    "id": "vit-metode-3",
+    "points": [
+      {
+        "text": "Hypotetisk-deduktiv metode er et grunnleggende skjema for hvordan en vitenskapelig test av en hypotese bør foregå.",
+        "keywords": ["skjema", "hd-metode", "hypotetisk-deduktiv", "hypotetisk deduktiv", "vitenskapelig test"]
+      },
+      {
+        "text": "Steg 1: formuler en hypotese h.",
+        "keywords": ["formuler", "fremsett", "foreslå"]
+      },
+      {
+        "text": "Steg 2: utled en observerbar konsekvens e, en prediksjon om hva som bør inntreffe hvis h er sann.",
+        "keywords": ["utled", "prediksjon", "forutsi", "observerbar konsekvens"]
+      },
+      {
+        "text": "Steg 3: test h ved å sjekke om e faktisk inntreffer.",
+        "keywords": ["sjekk", "inntreffer", "undersø", "eksperiment"]
+      },
+      {
+        "text": "Steg 4: vurder h. Inntreffer e, regnes h som foreløpig bekreftet. Inntreffer ikke e, regnes h som avkreftet.",
+        "keywords": ["vurder", "foreløpig", "avkreft"]
+      },
+      {
+        "text": "Hypotesen og prediksjonen skal formuleres før testen, og testen bør være transparent og replikerbar.",
+        "keywords": ["før testen", "på forhånd", "replikerbar", "transparent", "gjenta"]
+      }
+    ],
+    "answer": "Hypotetisk-deduktiv metode er et grunnleggende skjema for hvordan en vitenskapelig test bør foregå. Skjemaet har fire steg. Først formulerer man en hypotese h. Deretter utleder man en observerbar konsekvens e, en prediksjon om noe som bør inntreffe dersom h er sann. Så tester man h ved å undersøke om e faktisk inntreffer. Til slutt vurderer man h i lys av testen: inntreffer e, regnes h som foreløpig bekreftet, og inntreffer ikke e, regnes h som avkreftet. Et eksempel: hypotesen er at en kake er ferdig. Hvis den er ferdig, vil det ikke feste seg røre på en tannpirker. Vi stikker i en tannpirker, ser at den er ren, og regner hypotesen som bekreftet. Et sentralt poeng er at hypotesen og prediksjonen må formuleres før testen, og at testen bør være transparent og replikerbar, slik at andre kan gjenta den og få samme resultat.",
+    "lesson": "Leksjon 3"
+  },
+  {
+    "id": "vit-metode-4",
+    "points": [
+      {
+        "text": "Asymmetrien: en hypotese kan aldri bekreftes definitivt, men den kan avkreftes definitivt.",
+        "keywords": ["asymmetri", "definitivt", "aldri bekreft", "aldri sikker"]
+      },
+      {
+        "text": "Avkreftelse følger den deduktivt gyldige formen modus tollens: hvis h, så e. Ikke e. Altså ikke h.",
+        "keywords": ["modus tollens", "deduktiv", "gyldig"]
+      },
+      {
+        "text": "Bekreftelse er induktiv; å slutte fra e til h er feilslutningen bekreftelse av konsekvensen.",
+        "keywords": ["induktiv", "induksjon", "bekreftelse av konsekvensen", "ugyldig"]
+      },
+      {
+        "text": "Svaneeksemplet: mange hvite svaner beviser ikke at alle svaner er hvite, men én svart svane avkrefter det.",
+        "keywords": ["svane", "universell", "allmenn", "én observasjon"]
+      },
+      {
+        "text": "Logisk sett stemmer asymmetrien, gitt at vi godtar premisset «hvis h, så e» og observasjonen.",
+        "keywords": ["logisk sett", "logisk stemmer", "i teorien", "gitt at"]
+      },
+      {
+        "text": "I praksis svekkes den, fordi en mislykket prediksjon kan skyldes målefeil eller gale hjelpehypoteser (Quine-Duhem).",
+        "keywords": ["hjelpehypotese", "quine", "duhem", "målefeil", "i praksis", "tilleggsantakelse"]
+      }
+    ],
+    "answer": "Asymmetrien går ut på at en hypotese aldri kan bekreftes definitivt, men at den kan avkreftes definitivt. Avkreftelse følger den deduktivt gyldige formen modus tollens: hvis h, så e. Ikke e. Altså ikke h. Bekreftelse er derimot induktiv. Å slutte fra «hvis h, så e» og «e» til «h» er feilslutningen bekreftelse av konsekvensen, fordi e kunne inntruffet selv om h var usann. Svaneeksemplet viser dette: uansett hvor mange hvite svaner vi ser, er det ikke bevist at alle svaner er hvite, men én svart svane er nok til å avkrefte det. Stemmer påstanden? Logisk sett ja, gitt at vi godtar premisset og observasjonen. I praksis er det mer komplisert. Hypoteser testes aldri alene, men sammen med hjelpehypoteser om for eksempel måleinstrumentene. Når en prediksjon slår feil, kan det skyldes målefeil eller en gal tilleggsantakelse. Asymmetrien er derfor klar i argumentformene, men svakere i faktisk forskning.",
+    "lesson": "Leksjon 3"
+  },
+  {
+    "id": "vit-metode-5",
+    "points": [
+      {
+        "text": "Poppers demarkasjonskriterium er falsifiserbarhet: en vitenskapelig hypotese må kunne motbevises av mulige observasjoner, den må forby noe.",
+        "keywords": ["falsifiserbar", "motbevis", "forby", "kan vise seg å være feil", "demarkasjon"]
+      },
+      {
+        "text": "Vitenskap er å formulere dristige, testbare hypoteser, forsøke å falsifisere dem og gi dem opp når de er falsifisert.",
+        "keywords": ["dristig", "forsøke å falsifisere", "gi opp", "forkast"]
+      },
+      {
+        "text": "Pseudovitenskap er ufalsifiserbare hypoteser, ensidig leting etter bekreftelser, eller å redde hypotesen med ad hoc-hypoteser.",
+        "keywords": ["ad hoc", "ufalsifiserbar", "ikke lar seg falsifisere", "bare lete etter", "bekreftende data"]
+      },
+      {
+        "text": "Poppers eksempler er psykoanalyse, marxisme og astrologi, for eksempel Adlers teori om mindreverdighetskompleks som passer med enhver handling.",
+        "keywords": ["psykoanalyse", "marxisme", "astrologi", "adler", "freud", "mindreverdighet"]
+      },
+      {
+        "text": "Kravet om at hypoteser må kunne testes er bredt akseptert; det er den strenge versjonen som er omstridt.",
+        "keywords": ["bredt akseptert", "streng", "omstridt"]
+      },
+      {
+        "text": "Forkastes en hypotese ved første motstridende observasjon, faller mye god vitenskap utenfor, for eksempel mørk materie som tilleggshypotese.",
+        "keywords": ["mørk materie", "første motstridende", "anerkjent vitenskap", "tilleggshypotese", "for strengt"]
+      }
+    ],
+    "answer": "Ifølge Popper skiller falsifiserbarhet vitenskap fra pseudovitenskap. En vitenskapelig hypotese må forby noe, slik at det finnes mulige observasjoner som ville vist at den er feil. Vitenskap er å formulere dristige, testbare hypoteser, forsøke å falsifisere dem og gi dem opp når de er falsifisert. Pseudovitenskap er å forsvare hypoteser som ikke kan falsifiseres, bare lete etter bekreftelser, eller beskytte hypotesen med ad hoc-hypoteser. Poppers eksempler var psykoanalyse, marxisme og astrologi. Adlers påstand om at all handling skyldes mindreverdighetskompleks passer både med en mann som dytter et barn i sjøen og med en som ofrer livet for å redde det. Når teorien passer med alt, kan ingenting avkrefte den. Et annet eksempel er en spåmann som sier at «noe viktig vil skje i livet ditt», en påstand ingen observasjon kan motbevise. Er kriteriet for strengt? Kravet om testbarhet er bredt akseptert. Men krever vi at hypoteser alltid forkastes ved første motstridende observasjon, faller anerkjent vitenskap utenfor. Mørk materie ble innført for å forklare avvik, men regnes likevel som god vitenskap. Den strenge versjonen er derfor for streng.",
+    "lesson": "Leksjon 3"
+  },
+  {
+    "id": "vit-metode-6",
+    "points": [
+      {
+        "text": "Falsifikasjonismen sier at vitenskap består i å formulere falsifiserbare, dristige hypoteser og forsøke å motbevise dem.",
+        "keywords": ["falsifiser", "motbevis", "dristig", "avkreft"]
+      },
+      {
+        "text": "En hypotese gis opp når den er falsifisert, og framskritt er gradvis eliminering av gale hypoteser.",
+        "keywords": ["eliminer", "gi opp", "forkast", "gale hypoteser"]
+      },
+      {
+        "text": "Hypoteser kan aldri bekreftes; en hypotese som overlever mange tester er bare korroborert, ikke mer sannsynlig.",
+        "keywords": ["korrobor", "aldri bekreft", "ikke mer sannsynlig"]
+      },
+      {
+        "text": "Motivasjon: falsifikasjonismen motvirker bekreftelsestendensen, fordi forskeren aktivt prøver å motbevise sin egen hypotese.",
+        "keywords": ["bekreftelsestendens", "lure seg selv", "confirmation"]
+      },
+      {
+        "text": "Motivasjon: den passer med et bilde av vitenskap som kritisk aktivitet, kritisk rasjonalisme.",
+        "keywords": ["kritisk rasjonalisme", "kritisk aktivitet", "kritisk"]
+      },
+      {
+        "text": "Motivasjon: Popper mener den løser induksjonsproblemet, siden avkreftelse bare krever deduksjon via modus tollens.",
+        "keywords": ["induksjonsproblem", "hume", "deduksjon", "modus tollens", "sirkel"]
+      }
+    ],
+    "answer": "Falsifikasjonismen er Poppers syn på vitenskap. Vitenskap består i å formulere falsifiserbare, gjerne dristige hypoteser, utsette dem for tester som kan gi motstridende data, og gi dem opp så snart de er falsifisert. Framskrittet består i en gradvis eliminering av gale hypoteser. En hypotese kan aldri bekreftes. Overlever den gjentatte forsøk på falsifikasjon, er den korroborert, men det gjør den ikke mer sannsynlig. Tre forhold motiverer synet. Det første er induksjonsproblemet: vi kan ikke begrunne induksjon uten å bruke induksjon, og det er sirkulært. Hvis vitenskapen bare er ute etter å avkrefte, trenger den ikke induksjon, for avkreftelse følger modus tollens, som er deduktiv. Det andre er at forskeren som prøver å motbevise sin egen hypotese, motvirker bekreftelsestendensen. Det tredje er at synet passer med et bilde av vitenskap som en kritisk aktivitet, det Popper kalte kritisk rasjonalisme.",
+    "lesson": "Leksjon 3"
+  },
+  {
+    "id": "vit-metode-7",
+    "points": [
+      {
+        "text": "Quine-Duhem-tesen sier at hypoteser aldri testes i isolasjon, men sammen med hjelpehypoteser i «klaser».",
+        "keywords": ["isolasjon", "hjelpehypotese", "klase", "tilleggsantakelse", "alene"]
+      },
+      {
+        "text": "Ved et uventet resultat kan det like gjerne være en hjelpehypotese som er feil, for eksempel at måleinstrumentet virker.",
+        "keywords": ["måleinstrument", "like gjerne", "hjelpehypotesene", "målefeil"]
+      },
+      {
+        "text": "Det er alltid mulig å få observasjonene til å stemme med en hypotese ved å gi slipp på andre antakelser.",
+        "keywords": ["alltid mulig", "gi slipp", "redde", "justere"]
+      },
+      {
+        "text": "Utfordring for Popper: modus tollens viser bare at minst én antakelse er gal, ikke hvilken, så én observasjon falsifiserer ikke én hypotese.",
+        "keywords": ["minst én", "modus tollens", "ikke hvilken", "falsifiser"]
+      },
+      {
+        "text": "Grensen mellom rimelig justering av hjelpehypoteser og ad hoc-hypoteser blir uklar.",
+        "keywords": ["ad hoc", "grense", "uklar"]
+      },
+      {
+        "text": "Et annet svar er Sobers overraskelsesprinsipper: bekreftelse og avkreftelse kommer i grader i stedet for alt eller ingenting.",
+        "keywords": ["sober", "overraskelse", "grader", "bayes"]
+      }
+    ],
+    "answer": "Quine-Duhem-tesen sier at hypoteser aldri testes i isolasjon. En test bygger alltid på tilleggsantakelser, hjelpehypoteser, for eksempel om at måleinstrumentene virker og at målemetoden fanger det vi vil måle. Når en prediksjon slår feil, kan det derfor like gjerne være en hjelpehypotese som er gal. Det er alltid mulig å få observasjonene til å stemme med hovedhypotesen ved å gi slipp på andre antakelser. Eksempel: et termometer viser at vann koker ved 90 grader, men det kan skyldes at termometeret er feil kalibrert, ikke at hypotesen om kokepunktet er gal. Dette er en utfordring for Popper fordi falsifikasjonismen forutsetter at én observasjon kan falsifisere én hypotese gjennom modus tollens. Når flere antakelser testes sammen, viser modus tollens bare at minst én av dem er gal, ikke hvilken. Da blir også grensen mellom rimelig justering og ad hoc-hypoteser uklar. Et annet svar er Sobers overraskelsesprinsipper. I stedet for å tenke at én observasjon falsifiserer én hypotese, kan vi se bekreftelse og avkreftelse som noe som kommer i grader.",
+    "lesson": "Leksjon 3"
+  },
+  {
+    "id": "vit-metode-8",
+    "points": [
+      {
+        "text": "Ifølge overraskelsesprinsippet bekrefter e hypotesen h i den grad e er forventet hvis h er sann.",
+        "keywords": ["forventet", "ikke overraskende", "hvis hypotesen er sann", "hvis h er sann"]
+      },
+      {
+        "text": "Og i den grad e ville vært overraskende hvis h var usann.",
+        "keywords": ["overraskende", "usann", "hvis hypotesen var feil", "uventet"]
+      },
+      {
+        "text": "Begge betingelser må vurderes; den andre skiller reell støtte fra bekreftelsestendens.",
+        "keywords": ["begge", "bekreftelsestendens", "passer like godt", "andre betingelse"]
+      },
+      {
+        "text": "Bekreftelse kommer i grader og avhenger av hva annet vi vet og hvilke alternative hypoteser vi vurderer.",
+        "keywords": ["grader", "alternativ", "bakgrunnskunnskap", "hva annet vi vet"]
+      },
+      {
+        "text": "Eksempel: en forkjølelse som går over etter et middel gir svak støtte, fordi den ville gått over uansett; kontrollgruppe styrker testen.",
+        "keywords": ["går over av seg selv", "kontrollgruppe", "placebo", "svak støtte", "bergmynte"]
+      },
+      {
+        "text": "Prinsippene suppleres av grunnfrekvens: hvor sannsynlig hypotesen er i utgangspunktet.",
+        "keywords": ["grunnfrekvens", "grunnsannsynlighet", "base rate", "i utgangspunktet"]
+      }
+    ],
+    "answer": "Overraskelsesprinsippene sier at en observasjon e bekrefter en hypotese h i den grad e er forventet dersom h er sann, og e ville vært overraskende dersom h var usann. Begge betingelsene må vurderes. Det er ikke nok at observasjonen passer med hypotesen. Den må også være noe vi ikke ville ventet å se om hypotesen var gal. Det er den andre betingelsen som skiller reell støtte fra bekreftelsestendens. Ta hypotesen om at et urtemiddel kurerer forkjølelse, og observasjonen at en som drakk det, ble frisk etter to uker. Det er forventet hvis hypotesen er sann, men ikke overraskende hvis den er usann, fordi forkjølelse går over av seg selv. Støtten er derfor svak. Viser en studie at langt flere blir friske med midlet enn i en kontrollgruppe med placebo, er det overraskende om midlet ikke virker, og støtten er sterk. Bekreftelse kommer altså i grader. I tillegg må vi ta hensyn til grunnfrekvensen, hvor sannsynlig hypotesen er i utgangspunktet.",
+    "lesson": "Leksjon 3"
+  },
+  {
+    "id": "vit-verdier-1",
+    "points": [
+      {
+        "text": "Verdier styrer hvilke spørsmål vi stiller, for eksempel at forskning på «kvinnesykdommer» lenge har vært nedprioritert.",
+        "keywords": ["spørsmål vi stiller", "hva det forskes på", "kvinnesykdom", "prioriter", "valg av tema"]
+      },
+      {
+        "text": "Verdier styrer forskningsinstitusjonene og hvem som forsker, noe som preger hvilke perspektiver som kommer fram.",
+        "keywords": ["institusjon", "organiser", "ensartet", "hvem som forsker"]
+      },
+      {
+        "text": "Verdier styrer hvordan vi deler inn virkeligheten i kategorier, for eksempel hva som regnes som en planet.",
+        "keywords": ["kategori", "definisjon", "planet", "pluto", "inndeling"]
+      },
+      {
+        "text": "Verdier påvirker kravene til evidens, fordi hvor mye bevis vi krever avhenger av hva som står på spill.",
+        "keywords": ["evidens", "krav til bevis", "står på spill", "hvor mye bevis", "klima"]
+      },
+      {
+        "text": "Verdioppfatninger kan påvirke selve forskningsobjektene, særlig når forskningen handler om mennesker.",
+        "keywords": ["forskningsobjekt", "forme det vi studerer", "påvirke det vi studerer"]
+      },
+      {
+        "text": "Valg av spørsmål gjør ikke svarene mindre pålitelige, men kan gi en skjev kunnskapsbase.",
+        "keywords": ["skjev", "pålitelig", "ikke uten videre", "kunnskapsbase"]
+      },
+      {
+        "text": "Kategorier og evidenskrav kommer nærmere resultatene; mest alvorlig er når interesser styrer konklusjonen.",
+        "keywords": ["interesser", "konklu", "fakta og verdier", "forvreng", "økonomisk"]
+      }
+    ],
+    "answer": "Verdier påvirker vitenskapen på flere måter. De styrer hvilke spørsmål vi stiller: forskning på «kvinnesykdommer» har for eksempel lenge vært nedprioritert. De styrer forskningsinstitusjonene og hvem som får forske. De styrer hvordan vi deler virkeligheten inn i kategorier, som striden om hva som skal regnes som en planet viser. De påvirker kravene til evidens, fordi hvor mye bevis vi krever før vi handler, avhenger av hva som står på spill om vi tar feil. Og de kan påvirke selve forskningsobjektene når forskningen handler om mennesker. Ikke all slik påvirkning truer objektiviteten like mye. At verdier avgjør hvilke spørsmål vi stiller, gjør ikke svarene mindre pålitelige, men kan gi en skjev kunnskapsbase der noen temaer er grundig utforsket og andre nesten ikke. Når verdier styrer kategorier og evidenskrav, kommer de nærmere selve resultatene, og skillet mellom fakta og verdier blir vanskeligere å holde. Mest alvorlig er det når personlige, politiske eller økonomiske interesser styrer hva forskeren konkluderer med. Vitenskap er aldri helt verdifri, men det er forskjell på verdier som former hva vi undersøker, og interesser som forvrenger hva vi finner.",
+    "lesson": "Leksjon 5"
+  },
+  {
+    "id": "vit-verdier-2",
+    "points": [
+      {
+        "text": "Kommunalisme: forskningsresultater er felleseie og skal ikke holdes hemmelige; forskerens eneste krav er æren.",
+        "keywords": ["kommunalisme", "kommunisme", "felleseie", "hemmelig", "publiser"]
+      },
+      {
+        "text": "Universalisme: påstander vurderes etter de samme upersonlige kriteriene uansett hvem som fremsetter dem.",
+        "keywords": ["universalisme", "upersonlig", "uansett hvem", "uavhengig av hvem"]
+      },
+      {
+        "text": "Desinteresserthet: forskerens eller oppdragsgiverens personlige, politiske eller økonomiske interesser skal ikke styre resultatet.",
+        "keywords": ["desinteresse", "interessekonflikt", "oppdragsgiver", "egne interesser"]
+      },
+      {
+        "text": "Organisert skeptisisme: alle hypoteser skal være åpne for kritisk undersøkelse, for eksempel gjennom fagfellevurdering.",
+        "keywords": ["organisert skeptisisme", "skeptis", "fagfelle", "kritisk undersøkelse", "hevet over kritikk"]
+      },
+      {
+        "text": "Epistemiske normer, som HD-metoden og krav om presisjon, sikrer at den enkelte undersøkelse gir kunnskap.",
+        "keywords": ["epistemisk", "kunnskapsnorm", "metode", "presisjon"]
+      },
+      {
+        "text": "KUDOS er sosiale normer som komplementerer disse, slik at fellesskapet kan kontrollere, rette opp og bygge videre på kunnskapen.",
+        "keywords": ["sosiale normer", "komplement", "utfyll", "fellesskap", "selvkorriger"]
+      }
+    ],
+    "answer": "KUDOS-normene er fire sosiale normer for vitenskapen, beskrevet av Robert K. Merton. Kommunalisme betyr at forskningsresultater er felleseie og ikke skal holdes hemmelige. Universalisme betyr at påstander vurderes etter de samme upersonlige kriteriene uansett hvem som fremsetter dem. Desinteresserthet betyr at forskerens eller oppdragsgiverens personlige, politiske eller økonomiske interesser ikke skal styre resultatet. Organisert skeptisisme betyr at alle hypoteser skal være åpne for kritisk undersøkelse, blant annet gjennom fagfellevurdering. Epistemiske normer, som hypotetisk-deduktiv metode, å unngå bias og krav om presisjon, sikrer at den enkelte undersøkelsen gir kunnskap. Men det er ikke nok. En forsker kan følge metoden perfekt, og vitenskapen fungerer likevel ikke om resultatene holdes hemmelige, vurderes etter hvem forskeren er, eller styres av oppdragsgiveren. Hvis et firma som finansierer en studie av sitt eget produkt holder tilbake negative funn, er både kommunalisme og desinteresserthet brutt. KUDOS-normene komplementerer altså de epistemiske normene ved å sikre at fellesskapet kan kontrollere, rette opp og bygge videre på kunnskapen.",
+    "lesson": "Leksjon 5"
+  },
+  {
+    "id": "vit-verdier-3",
+    "points": [
+      {
+        "text": "At kunnskap er situert betyr at hva vi vet også er et resultat av de sosiale posisjonene og erfaringene til dem som har kunnskapen.",
+        "keywords": ["situert", "sosial posisjon", "ståsted", "erfaring"]
+      },
+      {
+        "text": "Hvilke data en forsker legger merke til og vektlegger, avhenger av verdier og interesser knyttet til forskerens sosiale situasjon.",
+        "keywords": ["legger merke til", "vektlegg", "sosiale situasjon", "kulturell"]
+      },
+      {
+        "text": "Tanken kan gi to konklusjoner: relativisme, eller at noen ståsteder gir bedre tilgang til virkeligheten.",
+        "keywords": ["relativ", "bedre tilgang", "to konklusjoner"]
+      },
+      {
+        "text": "Standpunktepistemologi er synet at sosial posisjon påvirker tilgangen til virkeligheten, og at marginaliserte grupper kan ha epistemiske fortrinn.",
+        "keywords": ["standpunkt", "marginalisert", "fortrinn", "undertrykt"]
+      },
+      {
+        "text": "Begrunnelser: det dominerende perspektivet er godt utforsket, marginaliserte ser fra to perspektiver, og dominerende grupper blendes av privilegier.",
+        "keywords": ["to perspektiv", "privilegi", "dominerende", "blend"]
+      },
+      {
+        "text": "Eksempel: primatologer som var mindre investert i modellen om den passive hunnen, la lettere merke til aktiv atferd hos hunner.",
+        "keywords": ["primat", "passiv hunn", "hunn", "hrdy", "haraway"]
+      }
+    ],
+    "answer": "At kunnskap er situert betyr at hva vi vet, også er et resultat av de sosiale posisjonene og erfaringene til dem som har kunnskapen. Hvilke data en forsker legger merke til og vektlegger, avhenger av verdier og interesser forskeren har på grunn av sin sosiale situasjon. Dette kan føre til en relativistisk konklusjon, eller til at noen ståsteder gir bedre tilgang til virkeligheten enn andre. Standpunktepistemologi trekker den siste konklusjonen: sosial posisjon påvirker hvilke sider av virkeligheten man har tilgang til, og marginaliserte grupper kan ha epistemiske fortrinn. Begrunnelsen er at det dominerende perspektivet allerede er godt utforsket, at marginaliserte kjenner både sitt eget og det dominerende perspektivet, og at dominerende grupper blendes av privilegiene sine. Primatforskningen er et eksempel: kvinnelige forskere var mindre investert i modellen om den passive hunnen og la derfor lettere merke til aktiv atferd hos hunnene.",
+    "lesson": "Leksjon 5"
+  },
+  {
+    "id": "vit-verdier-4",
+    "points": [
+      {
+        "text": "Situert kunnskap betyr at forskerens sosiale posisjon påvirker hvilke data hun får tilgang til og legger merke til.",
+        "keywords": ["situert", "sosial posisjon", "ståsted", "legger merke til"]
+      },
+      {
+        "text": "Det utfordrer universalismen: hvis hvem du er påvirker hva du finner, blir det rimelig å bry seg om hvem som forsker.",
+        "keywords": ["universalisme", "hvem som forsker", "hvem du er", "uansett hvem"]
+      },
+      {
+        "text": "Det utfordrer desinteresserthet: standpunktteorien mener at bevisst å ta parti med de undertrykte kan gi bedre kunnskap.",
+        "keywords": ["desinteresse", "ta parti", "nøytral", "partisk", "upartisk"]
+      },
+      {
+        "text": "Forsvar: universalisme gjelder hvordan påstander begrunnes og vurderes, ikke hvem som får forske.",
+        "keywords": ["begrunnes", "vurderes", "påstander", "ikke hvem som får"]
+      },
+      {
+        "text": "Mangfold blant forskere kan gi flere gode hypoteser, som likevel vurderes etter felles standarder.",
+        "keywords": ["mangfold", "felles standard", "flere hypoteser", "perspektiv"]
+      },
+      {
+        "text": "Longinos krav om kritiske arenaer og felles standarder ligger nær organisert skeptisisme.",
+        "keywords": ["longino", "organisert skeptisisme", "dissens", "kritikk", "kollektiv"]
+      }
+    ],
+    "answer": "Ja, i alle fall for noen av normene. Tanken om situert kunnskap sier at forskerens sosiale posisjon påvirker hvilke data hun får tilgang til og legger merke til. Det utfordrer universalismen, som sier at påstander skal vurderes uavhengig av hvem som fremsetter dem. Hvis hvem du er påvirker hva du finner, blir det rimelig å bry seg om hvem som forsker. Det utfordrer også desinteresserthet, som forutsetter at forskeren kan og bør være nøytral, fordi standpunktteorien mener at bevisst å ta parti med de undertrykte kan gi bedre kunnskap. Universalisme kan forstås som en norm for hvordan påstander begrunnes og vurderes, ikke for hvem som får forske. Da kan man mene at mangfold blant forskere gir flere gode hypoteser, mens hypotesene fortsatt vurderes etter felles standarder. Longinos krav om kritiske arenaer og felles standarder ligger dessuten nær organisert skeptisisme. Konklusjonen er at situert kunnskap utfordrer en streng lesning av universalisme og desinteresserthet, men er forenlig med normene forstått som krav til vurdering av påstander.",
+    "lesson": "Leksjon 5"
+  }
+]

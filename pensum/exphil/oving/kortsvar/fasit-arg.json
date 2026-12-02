@@ -1,0 +1,155 @@
+[
+  {
+    "id": "arg-debatt-1",
+    "points": [
+      {"text": "Offentlig debatt er debatt som er allment tilgjengelig, både samfunnsdebatt og akademisk debatt.", "keywords": ["allment tilgjengelig", "samfunnsdebatt", "akademisk debatt", "offentlig"]},
+      {"text": "Første formål: debatt fremmer kunnskap. Idealet er et samarbeid om læring, gode løsninger og sannhet (Mill).", "keywords": ["kunnskap", "sannhet", "mill", "læring", "samarbeid"]},
+      {"text": "Begrunnelse: når ulike synspunkter prøves mot hverandre, kan vi oppdage feil i egne oppfatninger og komme nærmere det riktige.", "keywords": ["oppdage feil", "prøv", "ulike synspunkt", "nærmere"]},
+      {"text": "Andre formål: debatt gir demokratisk legitimitet til politiske beslutninger (Habermas).", "keywords": ["legitim", "habermas", "demokrat", "politiske beslutning"]},
+      {"text": "Dette krever at debatten er åpen for alle, sikter mot konsensus og bygger på rasjonelle og saklige argumenter.", "keywords": ["åpen for alle", "konsensus", "enighet", "rasjonell", "saklig"]},
+      {"text": "Formålene utfyller hverandre: det ene handler om å finne det sanne eller beste, det andre om at beslutninger rettferdiggjøres overfor dem de gjelder.", "keywords": ["utfyller", "rettferdiggj", "dem de gjelder", "begge"]}
+    ],
+    "answer": "Offentlig debatt er debatt som er allment tilgjengelig. Læreboka nevner to hovedformål. Det første er at debatt fremmer kunnskap, knyttet til Mill. Idealet er at debatten er et samarbeid om læring, gode løsninger og sannhet. Begrunnelsen er at når ulike synspunkter møtes og prøves mot hverandre, kan vi oppdage feil i egne oppfatninger og komme nærmere det som er riktig. Det andre formålet er at debatt gir demokratisk legitimitet, knyttet til Habermas. Politiske beslutninger blir legitime når de er resultat av en offentlig debatt som er åpen for alle, sikter mot enighet og bygger på rasjonelle og saklige argumenter. Formålene utfyller hverandre: det ene handler om å finne ut hva som er sant eller best, det andre om at beslutninger skal være rettferdiggjort overfor dem de gjelder. Begge formålene forutsetter derfor at deltakerne følger visse debattnormer.",
+    "lesson": "Leksjon 2"
+  },
+  {
+    "id": "arg-debatt-2",
+    "points": [
+      {"text": "Debattnormer er spilleregler som skal sikre at debatten er saklig, altså kunnskapssøkende.", "keywords": ["spilleregl", "saklig", "kunnskapssøk"]},
+      {"text": "Norm 1: begrunn oppfatningene dine. Påstander uten begrunnelse stanser diskusjonen og kan ikke etterprøves.", "keywords": ["begrunn", "etterprøv", "stanser", "uten begrunnelse"]},
+      {"text": "Norm 2: bidra etter beste evne med riktig informasjon, slik at diskusjonen forankres i kunnskap og sannhet.", "keywords": ["riktig informasjon", "riktige", "beste evne", "sannhet"]},
+      {"text": "Norm 3: bidra med relevant informasjon, slik at diskusjonen holder seg til saken.", "keywords": ["relevant informasjon", "relevan", "til saken"]},
+      {"text": "Løgn (bevisst usannhet) og bullshit (likegyldighet til sannhet) bryter kravet om riktig informasjon.", "keywords": ["løgn", "lyv", "bullshit", "likegyldig", "bryr seg ikke"]},
+      {"text": "Personargumentasjon angriper personen i stedet for saken og bryter som regel kravet om relevans.", "keywords": ["personargument", "ad hominem", "mannen i stedet for ballen", "navnekall"]},
+      {"text": "Stråmannsargumentasjon forvrenger motpartens syn og bryter både kravet om riktig og relevant informasjon.", "keywords": ["stråmann", "forvreng", "mindre rimelig", "motpartens"]}
+    ],
+    "answer": "Debattnormer er spilleregler som skal sikre at offentlig debatt er saklig, det vil si kunnskapssøkende. Læreboka nevner tre normer. For det første skal man begrunne oppfatningene sine, fordi påstander uten begrunnelse stanser diskusjonen og ikke kan etterprøves. For det andre skal man etter beste evne bidra med riktig informasjon, slik at debatten forankres i kunnskap og sannhet. For det tredje skal man bidra med relevant informasjon, slik at debatten holder seg til saken. Klare brudd er påstander uten begrunnelse, løgn og bullshit. Løgn er å bevisst si noe man tror er usant, mens bullshit er å snakke uten å bry seg om det er sant. Personargumentasjon tar mannen i stedet for ballen og bryter som regel relevanskravet. Eksempel: Noen argumenterer for lengre åpningstider på biblioteket, og motparten svarer: «Du kom jo for sent til hvert eneste møte i fjor.» Stråmannsargumentasjon bryter både riktighets- og relevanskravet. Eksempel: Noen foreslår færre bilparkeringer i sentrum, og motparten svarer: «Du vil altså forby all bilkjøring.» Slike brudd fremmer verken kunnskap eller legitimitet.",
+    "lesson": "Leksjon 2"
+  },
+  {
+    "id": "arg-debatt-3",
+    "points": [
+      {"text": "Logisk funksjon: å støtte eller svekke en påstand, altså gi god grunn til å tro at den er riktig eller gal.", "keywords": ["logisk", "støtte eller svekke", "støtte", "svekke", "god grunn"]},
+      {"text": "Et argument oppfyller bare den logiske funksjonen hvis det er både riktig og relevant.", "keywords": ["riktig og relevant", "relevan", "riktig"]},
+      {"text": "Retorisk funksjon: å overbevise et publikum, altså få noen til å endre mening.", "keywords": ["retorisk", "overbevis", "endre mening", "publikum"]},
+      {"text": "Retorisk funksjon kan oppfylles uten gode argumenter, for eksempel med stråmenn, personangrep eller appell til følelser.", "keywords": ["følelse", "stråmann", "personangrep", "reklame", "populær"]},
+      {"text": "Et argument kan være retorisk vellykket uten å være logisk godt, og ex.phil. er opptatt av den logiske funksjonen.", "keywords": ["vellykket", "ex.phil", "uten å være logisk", "omvendt"]}
+    ],
+    "answer": "Argumentets logiske funksjon er å støtte eller svekke en påstand. Et argument som støtter en påstand, gir oss en god grunn til å tro at den er riktig. Argumentet fyller bare denne funksjonen hvis det er både riktig og relevant. Den retoriske funksjonen er å overbevise et publikum, altså å få noen til å endre mening. Den kan oppfylles på mange andre måter enn med riktige og relevante argumenter, for eksempel med stråmenn, personangrep eller appell til følelser og populær stemning. En reklame kan overbevise mange uten å gi én god grunn til å kjøpe produktet, og er da retorisk vellykket uten å være logisk god. Forskjellen er altså at logisk funksjon handler om hvorvidt argumentet faktisk gir grunn til å tro påstanden, mens retorisk funksjon handler om hvorvidt folk lar seg overbevise. Ex.phil. er opptatt av den logiske funksjonen.",
+    "lesson": "Leksjon 2"
+  },
+  {
+    "id": "arg-debatt-4",
+    "points": [
+      {"text": "Et argument er riktig hvis det det påstår er sant, korrekt eller overveiende sannsynlig.", "keywords": ["riktig", "sant", "stemmer", "korrekt", "sannsynlig"]},
+      {"text": "Et argument er relevant i den grad det, hvis det er riktig, taler for eller mot påstanden det rettes mot.", "keywords": ["relevan", "hvis det er riktig", "taler for", "hva så"]},
+      {"text": "Egenskapene er uavhengige: et argument kan være riktig uten å være relevant, og relevant uten å være riktig.", "keywords": ["uavhengig", "riktig uten", "relevant uten"]},
+      {"text": "Riktighet er en egenskap ved argumentet selv, relevans ved forholdet mellom argumentet og påstanden.", "keywords": ["forholdet", "egenskap ved", "argumentet selv"]},
+      {"text": "Eget eksempel som viser et riktig, men irrelevant argument og et relevant, men uriktig argument.", "keywords": ["eksempel", "irrelevant", "uriktig", "gal"]}
+    ],
+    "answer": "Et argument er riktig hvis det det påstår, er sant, korrekt eller overveiende sannsynlig. Det er relevant i den grad det, hvis det er riktig, taler for eller mot påstanden det rettes mot. Riktighet er altså en egenskap ved argumentet selv, mens relevans er en egenskap ved forholdet mellom argumentet og påstanden. De to egenskapene er uavhengige av hverandre. Ta standpunktet «Lise bør ta med paraply i dag». Argumentet «Lise har blå jakke» kan godt være riktig, men det er irrelevant, for jakkefargen sier ingenting om behovet for paraply. Argumentet «Det er meldt kraftig regn hele dagen» er derimot svært relevant, for hvis det stemmer, er det en god grunn til å ta med paraply. Men hvis værmeldingen egentlig lover sol, er argumentet uriktig og gir likevel ingen støtte. Et godt argument må derfor være både riktig og relevant.",
+    "lesson": "Leksjon 2"
+  },
+  {
+    "id": "arg-analyse-1",
+    "points": [
+      {"text": "Argumentasjonsstruktur er de innbyrdes relasjonene mellom påstandene i en argumentasjon.", "keywords": ["innbyrdes", "relasjon", "forhold", "henger sammen"]},
+      {"text": "Strukturen viser hvilke påstander som støtter standpunktet direkte (standpunktargumenter) og hvilke som støtter andre argumenter (indirekte).", "keywords": ["standpunktargument", "indirekte", "direkte"]},
+      {"text": "Den viser også hvilke påstander som må tas sammen (sammensatte) og hvilke som står alene (uavhengige).", "keywords": ["sammensatt", "uavhengig", "tas sammen", "står alene"]},
+      {"text": "Strukturen kan tegnes i et argumentasjonsdiagram med standpunktet øverst og piler som viser hva argumentene støtter.", "keywords": ["diagram", "pil", "øverst", "tegne"]},
+      {"text": "Å finne strukturen er en del av argumentasjonsanalysen, som må komme før vurderingen.", "keywords": ["analyse", "før vurdering", "innhold"]}
+    ],
+    "answer": "Argumentasjonsstruktur betyr de innbyrdes relasjonene mellom påstandene i en argumentasjon, altså hvordan argumentene er ment å fungere sammen. Strukturen viser hvilke påstander som støtter standpunktet direkte (standpunktargumenter), hvilke som støtter et annet argument (indirekte argumenter), hvilke som bare gir en grunn i kombinasjon (sammensatte argumenter), og hvilke som gir hver sin selvstendige grunn (uavhengige argumenter). Eksempel: Standpunktet er «Vi bør sykle til jobben». Standpunktargumentet er «Sykling gir bedre helse», og et indirekte argument under det er «Studier viser at daglig mosjon reduserer sykdomsrisiko». Strukturen kan tegnes i et argumentasjonsdiagram med standpunktet øverst og piler som viser hva hvert argument støtter. Å kartlegge strukturen er en del av argumentasjonsanalysen og må gjøres før vurderingen, fordi vi ikke kan vurdere en argumentasjon før vi vet hvordan delene skal henge sammen.",
+    "lesson": "Leksjon 2"
+  },
+  {
+    "id": "arg-analyse-2",
+    "points": [
+      {"text": "Normative påstander sier hva som er godt eller dårlig, riktig eller galt, eller hva vi bør gjøre. Deskriptive beskriver hvordan noe er.", "keywords": ["bør", "godt eller dårlig", "riktig eller galt", "deskriptiv", "beskriv"]},
+      {"text": "Normativ argumentasjon er argumentasjon for et normativt standpunkt.", "keywords": ["normativt standpunkt", "normativ argumentasjon"]},
+      {"text": "Et normativt standpunkt kan ikke støttes av deskriptive argumenter alene; det trengs en normativ påstand som binder dem sammen.", "keywords": ["alene", "binder", "normativ påstand", "fakta"]},
+      {"text": "Skillet hjelper oss å finne implisitte påstander, fordi den manglende normative påstanden ofte er uuttalt.", "keywords": ["implisitt", "uuttalt", "mangler"]},
+      {"text": "Påstandene vurderes ulikt: deskriptive mot forskning og observasjon, normative med for eksempel etiske grunner.", "keywords": ["forskning", "observasjon", "etisk", "vurderes"]},
+      {"text": "Skillet viser om uenigheten ligger i fakta eller i verdier.", "keywords": ["uenighet", "verdi", "plan", "fakta"]},
+      {"text": "Ordene «er» og «bør» alene avgjør ikke om en påstand er normativ.", "keywords": ["lure", "ordene", "forutsigelse", "vurdering"]}
+    ],
+    "answer": "Normative påstander sier noe om hva som er godt eller dårlig, riktig eller galt, eller hva vi bør gjøre, mens deskriptive påstander beskriver hvordan noe er, var eller vil bli. Normativ argumentasjon er argumentasjon for et normativt standpunkt. Skillet er viktig i analysen av flere grunner. For det første kan et normativt standpunkt ikke støttes av deskriptive argumenter alene. Fra «Sukker gir hull i tennene» følger ikke «Barn bør spise mindre sukker» uten en normativ påstand som «Vi bør unngå det som skader tennene». For det andre hjelper skillet oss å finne slike implisitte påstander: er standpunktet normativt og alle uttalte argumenter deskriptive, mangler det noe. For det tredje vurderes påstandene ulikt: deskriptive kan sjekkes mot forskning og observasjon, normative krever for eksempel etiske grunner. For det fjerde viser skillet om uenigheten ligger i fakta eller i verdier.",
+    "lesson": "Leksjon 2"
+  },
+  {
+    "id": "arg-analyse-3",
+    "points": [
+      {"text": "Et sammensatt argument består av to eller flere påstander som til sammen gir én grunn for en annen påstand.", "keywords": ["sammensatt", "til sammen", "én grunn", "kombinasjon"]},
+      {"text": "Påstandene er avhengige: relevansen til den ene styrkes hvis den andre er riktig og svekkes hvis den andre er gal.", "keywords": ["avhengig", "relevan", "styrke", "svekke"]},
+      {"text": "Hver påstand for seg gir lite eller ingen støtte; det er kombinasjonen som gjør jobben.", "keywords": ["for seg", "lite eller ingen", "hver påstand", "alene"]},
+      {"text": "Motsatt: uavhengige argumenter gir hver sin grunn, og det å benekte ett påvirker ikke relevansen til de andre.", "keywords": ["uavhengig", "benekte", "hver sin", "egen grunn"]},
+      {"text": "Test: hvis den ene påstanden var gal, ville den andre fortsatt vært like relevant? Nei betyr sammensatt.", "keywords": ["test", "fortsatt", "like relevant", "hvis den ene"]},
+      {"text": "I diagram markeres sammensatte argumenter med piler som løper sammen før de treffer påstanden.", "keywords": ["diagram", "piler", "løper sammen"]}
+    ],
+    "answer": "Et sammensatt argument består av to eller flere påstander som til sammen gir én grunn til å tro en annen påstand. Det spesielle er at påstandene er avhengige av hverandre: relevansen til den ene styrkes hvis den andre er riktig, og svekkes hvis den andre er gal. Hver påstand for seg gir lite eller ingen støtte. Eksempel: Standpunktet er «Toget mitt blir forsinket i dag». A1 er «Alle tog på denne strekningen er forsinket i dag», og A2 er «Toget mitt går på denne strekningen». Uten A2 sier A1 ingenting om mitt tog, og uten A1 sier A2 ingenting om forsinkelse. Sammen gir de en god grunn. Til sammenligning er «Det snør kraftig» og «Det er signalfeil» uavhengige argumenter for samme standpunkt, fordi hvert gir en egen grunn. En nyttig test er derfor å spørre om den ene påstanden ville vært like relevant om den andre var gal. Er svaret nei, er argumentet sammensatt.",
+    "lesson": "Leksjon 2"
+  },
+  {
+    "id": "arg-analyse-4",
+    "points": [
+      {"text": "Implisitte påstander inngår i argumentasjonen uten å bli uttalt, ofte som del av et sammensatt argument.", "keywords": ["implisitt", "uttalt", "uuttalt", "underforstått"]},
+      {"text": "Den uttalte påstanden blir bare relevant når man legger til den uuttalte, og det er ofte den implisitte som er svakest.", "keywords": ["relevan", "svakest", "legger til", "tvilsom"]},
+      {"text": "(a) Vesken kan bare være i gangen, i bilen eller på kontoret.", "keywords": ["bare være", "kun", "eneste", "tre steder"]},
+      {"text": "(b) Et godt klimatiltak må gi effekt før det har gått ti år.", "keywords": ["raskere", "ti år", "effekt", "virke"]},
+      {"text": "(c) Jeg og Anne bør behandles likt, og det er ingen relevant forskjell mellom oss, for eksempel i alder.", "keywords": ["likt", "lik behandling", "forskjell", "alder"]}
+    ],
+    "answer": "At implisitte påstander inngår i et argument, betyr at argumentasjonen bygger på påstander som ikke blir uttalt. Ofte er de del av et sammensatt argument: den uttalte påstanden blir bare relevant for standpunktet hvis man legger til den uuttalte. Det er viktig å få dem frem i analysen, fordi det ofte er nettopp de implisitte påstandene som er svakest, og en argumentasjon kan virke overbevisende fordi den mest tvilsomme påstanden aldri blir sagt høyt.\n\n(a) Implisitt påstand: Vesken kan bare være i gangen, i bilen eller på kontoret. Først da følger det at den må være på kontoret.\n\n(b) Implisitt påstand: Et godt klimatiltak må gi effekt raskere enn ti år, eller vi trenger klimatiltak som virker før det har gått ti år. Uten dette er byggetiden irrelevant for om tiltaket er dårlig.\n\n(c) Implisitt påstand: Jeg og Anne bør behandles likt, og det er ingen relevant forskjell mellom oss, for eksempel i alder. Er Anne mye eldre, faller argumentet.\n\nI alle tre tilfellene er det den implisitte påstanden som gjør den uttalte relevant, og som man bør vurdere kritisk.",
+    "lesson": "Leksjon 2"
+  },
+  {
+    "id": "arg-analyse-5",
+    "points": [
+      {"text": "En innvending mot riktigheten sier at argumentet ikke stemmer: «Å ja, stemmer det?» besvares med nei.", "keywords": ["riktighet", "stemmer ikke", "stemmer det", "usant", "feil"]},
+      {"text": "En innvending mot relevansen godtar at argumentet kan stemme, men sier at det gir liten eller ingen grunn til å tro standpunktet.", "keywords": ["relevans", "selv om det stemmer", "hva så", "liten grunn"]},
+      {"text": "Riktighetsinnvendingen angriper selve påstanden, relevansinnvendingen angriper forbindelsen mellom påstand og standpunkt.", "keywords": ["forbindelse", "angriper", "påstanden selv", "mellom"]},
+      {"text": "De krever helt ulike typer svar, derfor må de holdes fra hverandre.", "keywords": ["ulike typer svar", "holde fra hverandre", "skille"]},
+      {"text": "Eget eksempel med samme argument møtt av begge typer innvendinger.", "keywords": ["eksempel", "standpunkt"]}
+    ],
+    "answer": "En innvending mot et arguments riktighet sier at argumentet ikke stemmer. Den svarer nei på spørsmålet «Å ja, stemmer det?». En innvending mot relevansen godtar at argumentet kan stemme, men sier at det likevel gir liten eller ingen grunn til å tro standpunktet. Den stiller spørsmålet «Hvis det er riktig, hva så?». Riktighetsinnvendingen angriper altså selve påstanden, mens relevansinnvendingen angriper forbindelsen mellom påstanden og standpunktet. Eksempel: Standpunktet er «Kantina bør slutte å selge brus», og argumentet er «De fleste elevene drikker brus hver dag». En innvending mot riktigheten er: «Det stemmer ikke, tellingen ble bare gjort én dag med skoleball.» En innvending mot relevansen er: «Selv om det stemmer, sier det ikke at kantina bør slutte å selge brus. Elevene kan uansett kjøpe brus i butikken rett ved.» Skillet er viktig fordi de to innvendingene krever helt ulike typer svar.",
+    "lesson": "Leksjon 2"
+  },
+  {
+    "id": "arg-vurdering-1",
+    "points": [
+      {"text": "I et deduktivt gyldig argument er det umulig at standpunktet er galt hvis argumentet er riktig; standpunktet følger med nødvendighet.", "keywords": ["umulig", "nødvendig", "garanter", "gyldig"]},
+      {"text": "Deduktiv gyldighet er det samme som maksimal relevans; å godta argumentet og benekte standpunktet er selvmotsigende.", "keywords": ["maksimal", "selvmotsi", "relevan"]},
+      {"text": "Gyldigheten skyldes argumentets logiske form, ikke innholdet.", "keywords": ["form", "logisk form", "ikke innholdet"]},
+      {"text": "Klassiske former er modus ponens, modus tollens, hypotetisk syllogisme og disjunktiv syllogisme.", "keywords": ["modus ponens", "modus tollens", "syllogisme", "hvis p"]},
+      {"text": "Gyldighet er ikke riktighet: standpunktet er bare garantert hvis argumentene faktisk er riktige.", "keywords": ["ikke det samme", "riktighet", "gale", "hvis argumentet er riktig"]},
+      {"text": "Egne eksempler som følger en gyldig form.", "keywords": ["altså", "eksempel"]}
+    ],
+    "answer": "Deduktive argumenter kjennetegnes ved at det er umulig at standpunktet er galt hvis argumentet er riktig. Standpunktet følger med nødvendighet, og relevansen er maksimal: det ville vært selvmotsigende å godta argumentet og samtidig benekte standpunktet. Gyldigheten skyldes argumentets logiske form, ikke innholdet. Eksempel på modus ponens: «Hvis butikken er stengt, kan jeg ikke kjøpe melk der. Butikken er stengt. Altså kan jeg ikke kjøpe melk der.» Eksempel på modus tollens: «Hvis det har frosset i natt, er det is på bilruten. Det er ikke is på bilruten. Altså har det ikke frosset i natt.» Eksempel på disjunktiv syllogisme: «Mobilen ligger på kjøkkenet eller på soverommet. Den ligger ikke på kjøkkenet. Altså ligger den på soverommet.» Merk at gyldighet ikke er det samme som riktighet. Standpunktet er bare garantert hvis argumentene er riktige, så den som vil avvise et gyldig argument, må angripe riktigheten.",
+    "lesson": "Leksjon 2"
+  },
+  {
+    "id": "arg-vurdering-2",
+    "points": [
+      {"text": "Induktive argumenter sannsynliggjør standpunktet uten å garantere det; standpunktet kan i prinsippet være galt selv om argumentet er riktig.", "keywords": ["sannsynliggj", "ikke garanter", "induktiv", "rimeliggj"]},
+      {"text": "Induktiv generalisering: fra et utvalg enkelttilfeller til en generell påstand.", "keywords": ["generalisering", "utvalg", "generell"]},
+      {"text": "Induktiv syllogisme: fra en generell påstand til et bestemt enkelttilfelle.", "keywords": ["induktiv syllogisme", "enkelttilfelle", "bestemt tilfelle"]},
+      {"text": "Analogiargument: fra ett tilfelle til et annet, lignende tilfelle.", "keywords": ["analog", "lignende", "likhet"]},
+      {"text": "Slutning til beste forklaring (abduksjon): fra en observasjon til det som best forklarer den.", "keywords": ["beste forklaring", "abduksjon", "forklar"]},
+      {"text": "Ett eget, korrekt eksempel for hver av de fire typene.", "keywords": ["eksempel", "altså"]}
+    ],
+    "answer": "Induktive argumenter sannsynliggjør standpunktet uten å garantere det. Det er alltid i prinsippet mulig at standpunktet er galt selv om argumentet er riktig. Læreboka nevner fire hovedtyper.\n\nInduktiv generalisering slutter fra et utvalg enkelttilfeller til en generell påstand. Eksempel: «Alle de tjue eplene jeg har smakt fra dette treet, har vært søte. Altså er eplene på dette treet søte.»\n\nInduktiv syllogisme slutter fra en generell påstand til et enkelttilfelle. Eksempel: «De fleste hunder i nabolaget er vennlige. Fido er en hund i nabolaget. Altså er Fido sannsynligvis vennlig.»\n\nAnalogiargument slutter fra ett tilfelle til et annet, lignende tilfelle. Eksempel: «Søsteren min likte den første boken i serien, og hun har samme boksmak som meg. Altså vil jeg sannsynligvis like den også.»\n\nSlutning til beste forklaring, eller abduksjon, slutter fra noe vi observerer til det som best forklarer det. Eksempel: «Gresset er vått, og det er skyer på himmelen. Altså har det trolig regnet.»\n\nFelles for alle er at relevansen ikke er maksimal, men større eller mindre.",
+    "lesson": "Leksjon 2"
+  },
+  {
+    "id": "arg-vurdering-3",
+    "points": [
+      {"text": "Relevans vurderes hypotetisk: hvis argumentet var riktig, hvor mye ville det tale for standpunktet? Relevans kommer i grader.", "keywords": ["hypotetisk", "hvis argumentet", "grader", "hva så", "se bort fra"]},
+      {"text": "Deduktive argumenter: sjekk om slutningen har gyldig form; i så fall er relevansen maksimal og vurderingen handler om riktighet.", "keywords": ["deduktiv", "gyldig form", "maksimal"]},
+      {"text": "Induktive generaliseringer: se på utvalgets størrelse og representativitet.", "keywords": ["utvalg", "størrelse", "representativ", "generalisering"]},
+      {"text": "Induktive syllogismer: se på grunnlaget for generaliseringen og om enkelttilfellet er representativt.", "keywords": ["induktiv syllogisme", "enkelttilfelle", "grunnlag"]},
+      {"text": "Analogiargumenter: se på relevante likheter og forskjeller mellom tilfellene.", "keywords": ["analog", "likhet", "forskjell"]},
+      {"text": "Slutning til beste forklaring: forklarer den observasjonen, passer den med annen kunnskap, er den enkel, finnes det bedre forklaringer?", "keywords": ["beste forklaring", "abduksjon", "bedre forklaring", "enkel", "alternativ"]}
+    ],
+    "answer": "Når vi vurderer relevans, stiller vi et hypotetisk spørsmål: Hvis argumentet var riktig, i hvilken grad ville det gi grunn til å tro standpunktet? Vi ser altså bort fra om argumentet faktisk stemmer, og relevansen kommer i grader. Hvilke spørsmål som er nyttige, avhenger av argumenttypen. For deduktive argumenter sjekker vi om slutningen har en gyldig form. Har den det, er relevansen maksimal, og vurderingen handler bare om riktighet. For induktive generaliseringer ser vi på hvor stort og representativt utvalget er. En påstand om alle studenter basert på fem venner har lav relevans. For induktive syllogismer ser vi på grunnlaget for generaliseringen og om enkelttilfellet er representativt for utvalget. For analogiargumenter vurderer vi om det finnes relevante likheter og forskjeller mellom tilfellene. For slutning til beste forklaring spør vi om forklaringen faktisk forklarer observasjonen, passer med annen kunnskap og er enkel, og om det finnes bedre alternative forklaringer.",
+    "lesson": "Leksjon 2"
+  }
+]

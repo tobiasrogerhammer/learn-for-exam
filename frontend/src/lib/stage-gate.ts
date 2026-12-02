@@ -175,7 +175,7 @@ export const STAGE_GATE: StageGateSlot[] = [
   },
 ];
 
-function normalize(text: string) {
+export function normalize(text: string) {
   return text
     .toLowerCase()
     .replace(/[^\p{L}\p{N}\s/-]/gu, " ")

@@ -1,0 +1,159 @@
+[
+  {
+    "id": "var-vit-1",
+    "points": [
+      {"text": "Den lineære modellen sier at fri grunnforskning fører til anvendt forskning, så teknologi og innovasjon, og til slutt velferd og samfunnsnytte.", "keywords": ["grunnforskning", "anvendt forskning", "innovasjon", "kjede", "velferd"]},
+      {"text": "Modellen bygger på en samfunnskontrakt: samfunnet finansierer og gir frihet, forskerne lager god kunnskap gjennom selvregulering, samfunnet har ansvar for bruken.", "keywords": ["samfunnskontrakt", "selvregulering", "fagfellevurd", "finansier", "arbeidsdeling"]},
+      {"text": "Modellen forutsetter at vitenskapen er autonom, verdifri og upolitisk, og at mer god vitenskap automatisk gir mer framgang.", "keywords": ["verdifri", "upolitisk", "autonom", "automatisk", "av seg selv"]},
+      {"text": "Styrke: den begrunner investering i forskning og beskytter forskningsfriheten, og den holder politikk og søppelvitenskap utenfor.", "keywords": ["forskningsfrihet", "frihet", "vegg", "søppelvitenskap", "beskytte"]},
+      {"text": "Styrke: det er umulig å vite på forhånd hvilken grunnforskning som vil gi nytte.", "keywords": ["forutsi", "på forhånd", "umulig å vite", "uforutsig"]},
+      {"text": "Svakhet: forskning gir ikke automatisk innovasjon, og ikke all innovasjon er ønskelig, for eksempel våpen og forurensning.", "keywords": ["ikke automatisk", "ikke ønskelig", "våpen", "forurens", "ikke alltid"]},
+      {"text": "Svakhet: forskning er ikke alltid verdt pengene (Big Science), og modellen gir et ansvarsgap fordi forskere ikke har ansvar for følgene.", "keywords": ["big science", "verdt pengene", "ansvarsgap", "bekostning", "misbruk"]}
+    ],
+    "answer": "Den lineære modellen sier at fri, forskerstyrt grunnforskning fører til anvendt forskning, deretter til teknologi og innovasjon, og til slutt til arbeidsplasser, helse og velferd. Den bygger på en samfunnskontrakt: samfunnet finansierer forskningen og gir den selvstendighet, forskerne produserer god kunnskap gjennom fagfellevurdering, og samfunnet har ansvaret for hvordan kunnskapen brukes. Modellen forutsetter at vitenskapen er verdifri og at nytten kommer av seg selv.\n\nStyrken er at modellen begrunner både investering i forskning og forskningsfrihet. Den setter en vegg mellom vitenskap og politikk, så politiske påstander og søppelvitenskap holdes ute, og den tar på alvor at vi ikke kan vite på forhånd hvilken grunnforskning som gir nytte.\n\nSvakhetene er at grunnforskning ikke automatisk gir innovasjon, at ikke all innovasjon er ønskelig, og at ressurskrevende forskning ikke alltid er verdt pengene. Modellen gir dessuten et ansvarsgap: forskerne har ingen mekanismer for å ta ansvar for hvordan kunnskapen brukes i samfunnet.",
+    "lesson": "Leksjon 5"
+  },
+  {
+    "id": "var-baer-1",
+    "points": [
+      {"text": "Bærekraft betyr at en aktivitet kan opprettholdes over tid uten verdiforringelse, altså uten at det vi verdsetter, ødelegges eller brukes opp.", "keywords": ["over tid", "opprettholde", "verdiforringelse", "forringe", "bruk opp"]},
+      {"text": "Brundtlandkommisjonen: bærekraftig utvikling møter dagens behov uten å ødelegge fremtidige generasjoners evne til å dekke sine behov.", "keywords": ["brundtland", "dagens behov", "fremtidige generasjoner", "framtidige generasjoner", "kommende generasjoner"]},
+      {"text": "Definisjonen har to sider: dagens behov skal dekkes, blant annet ved å bekjempe fattigdom, men ikke på bekostning av dem som kommer etter oss.", "keywords": ["fattigdom", "bekostning", "økonomisk vekst", "to sider"]},
+      {"text": "Bærekraft har tre dimensjoner, økonomi, samfunn og miljø, slik FNs bærekraftsmål viser.", "keywords": ["økonomi", "sosial", "samfunn", "miljø", "bærekraftsmål"]},
+      {"text": "Bærekraft er mange mål som kan komme i konflikt, for eksempel klima mot natur, og det er omstridt om dimensjonene kan balanseres.", "keywords": ["konflikt", "dilemma", "klima mot natur", "balanser", "avvei"]}
+    ],
+    "answer": "Bærekraft betyr i utgangspunktet at en aktivitet kan opprettholdes over tid uten verdiforringelse, altså uten at det vi verdsetter, gradvis ødelegges eller brukes opp. Å fiske noen fisk fra et vann hvert år kan være bærekraftig, mens å tømme vannet på én sesong ikke er det.\n\nBrundtlandkommisjonen definerte bærekraftig utvikling som en utvikling som møter dagens behov uten å ødelegge fremtidige generasjoners evne til å tilfredsstille sine behov. Definisjonen har to sider: dagens behov skal dekkes, og kampen mot fattigdom står sentralt, men det skal ikke skje på bekostning av dem som kommer etter oss.\n\nBærekraft har tre dimensjoner: økonomi, samfunn og miljø. Begrepet rommer altså mange mål som kan komme i konflikt, for eksempel når et vindkraftverk kutter utslipp men ødelegger natur. Hvordan dimensjonene skal avveies, er nettopp det skillet mellom sterk og svak bærekraft handler om.",
+    "lesson": "Leksjon 9"
+  },
+  {
+    "id": "var-baer-2",
+    "points": [
+      {"text": "Svak bærekraft: utviklingen er bærekraftig så lenge den totale mengden goder ikke reduseres over tid.", "keywords": ["totale mengden", "totalmengde", "samlede", "ikke reduseres"]},
+      {"text": "Etter svak bærekraft kan naturgoder veksles inn i menneskeskapte goder, så miljøskade kan godtas mot stor sosial eller økonomisk gevinst.", "keywords": ["veksle", "erstatt", "byttes", "menneskeskapte goder", "oppveie"]},
+      {"text": "Svak bærekraft henger sammen med utilitarisme, maksimering av forventet nytte og tekno-optimisme.", "keywords": ["forventet nytte", "utilitar", "tekno", "teknologi"]},
+      {"text": "Sterk bærekraft: utviklingen er bærekraftig bare hvis mengden naturgoder opprettholdes, eventuelt over visse terskelverdier.", "keywords": ["naturgoder", "naturkapital", "terskel", "tåleevne", "opprettholde"]},
+      {"text": "Etter sterk bærekraft kan natur ikke uopphørlig byttes mot menneskeskapte goder, og miljøet veier tyngst.", "keywords": ["ikke byttes", "ikke erstatt", "veier tyngst", "underordn", "uopphørlig"]},
+      {"text": "Sterk bærekraft begrunnes med naturens egenverdi, at naturen er forutsetning for alt annet, og rasjonell risikoaversjon.", "keywords": ["egenverdi", "forutsetning", "risikoavers", "én klode", "en klode"]}
+    ],
+    "answer": "Svak bærekraft sier at en utvikling er bærekraftig så lenge den totale mengden goder ikke reduseres over tid. Hva slags goder vi har, spiller ingen rolle i seg selv, så naturgoder kan veksles inn i menneskeskapte goder. Miljøskade kan altså godtas hvis den gir stor økonomisk eller sosial gevinst. Synet henger sammen med maksimering av forventet nytte og tekno-optimisme.\n\nSterk bærekraft sier at en utvikling bare er bærekraftig hvis mengden naturgoder opprettholdes, eventuelt over visse terskelverdier som naturens tåleevne. Natur kan ikke uopphørlig byttes mot menneskeskapte goder, uansett hva vi får igjen. Begrunnelsene er at naturen har egenverdi, at den er en forutsetning for alle andre goder, og at det er rasjonelt å være risikoavers.\n\nForskjellen gjelder altså om naturgoder kan erstattes. Hvis en flomdempende myr dreneres og erstattes med betong, kan det være akseptabelt etter svak bærekraft, men ikke etter sterk.",
+    "lesson": "Leksjon 9"
+  },
+  {
+    "id": "var-baer-3",
+    "points": [
+      {"text": "Den triple bunnlinjen betyr at bedrifter rapporterer på tre bunnlinjer i stedet for bare overskudd: økonomisk, sosial og miljømessig.", "keywords": ["tre bunnlinjer", "tredelt", "økonomisk", "sosial", "miljømessig"]},
+      {"text": "Poenget er en utvidet forståelse av gode resultater der bedriften balanserer økonomi, miljø og sosiale forhold, og eksternaliteter blir synlige.", "keywords": ["eksternalitet", "balanser", "synlig", "gode resultater", "overskudd"]},
+      {"text": "Innvending: rapporteringen kan bli et middel for grønnvasking.", "keywords": ["grønnvask", "fremstå", "framstå", "påskudd"]},
+      {"text": "Innvending: det finnes ingen felles standard, så rapportene er vanskelige å sammenligne.", "keywords": ["standard", "sammenlign", "rapporteringssystem"]},
+      {"text": "Innvending: modellen framstiller økonomi, samfunn og miljø som adskilte områder, selv om de er tett forbundet.", "keywords": ["adskilt", "separate", "forbundet", "avhengig av"]},
+      {"text": "Innvending: modellen behandler de tre som like viktige, mens miljøet etter sterk bærekraft er mest grunnleggende.", "keywords": ["like viktig", "likestilt", "grunnleggende", "sterk bærekraft"]}
+    ],
+    "answer": "Elkingtons triple bunnlinje går ut på at bedrifter ikke bare skal rapportere på overskuddet, men på tre bunnlinjer: en økonomisk (lønnsomhet, arbeidsplasser), en sosial (virkninger for ansatte, kunder og lokalsamfunn) og en miljømessig (ressursbruk, avfall, utslipp, naturødeleggelse). Poenget er en utvidet forståelse av gode resultater, der bedriften balanserer de tre. En styrke er at eksternaliteter blir synlige, for eksempel når en fabrikk forurenser en elv og andre betaler prisen.\n\nDet finnes flere innvendinger. For det første kan rapporteringen bli grønnvasking, der bedrifter framstår som ansvarlige uten at det har reell betydning. For det andre finnes det ingen felles standard, så rapportene er vanskelige å sammenligne, og mangfoldet av systemer kan bli et påskudd for passivitet. For det tredje framstiller modellen økonomi, samfunn og miljø som adskilte områder, selv om økonomien avhenger av samfunnet og samfunnet av naturen. For det fjerde behandles de tre som like viktige. Fra et sterkt bærekraftsperspektiv er miljøet mer grunnleggende, og da passer modellen best med svak bærekraft.",
+    "lesson": "Leksjon 9"
+  },
+  {
+    "id": "var-ing-1",
+    "points": [
+      {"text": "Passivt ansvar er tilbakeskuende og tildeles etter at noe uønsket har skjedd.", "keywords": ["tilbakeskuende", "etter at", "i etterkant", "har skjedd"]},
+      {"text": "Passivt ansvar innebærer ansvarlighet, å kunne gjøre rede for hvorfor man handlet som man gjorde, og ofte klanderverdighet.", "keywords": ["ansvarlighet", "accountab", "gjøre rede", "klanderverd", "blame"]},
+      {"text": "Aktivt ansvar er framoverskuende og gjelder før noe har skjedd.", "keywords": ["framoverskuende", "fremoverskuende", "før noe", "i forkant", "forebygg"]},
+      {"text": "Aktivt ansvar er en plikt til å handle slik at uønskede følger unngås og gode følger fremmes.", "keywords": ["unngå", "fremme", "uønskede følger", "plikt"]},
+      {"text": "Aktivt ansvar handler ikke først og fremst om skyld, men krever en positiv holdning eller dyder.", "keywords": ["dyd", "holdning", "karakter", "ikke skyld"]},
+      {"text": "Eksempel: etter Challenger-ulykken spør passivt ansvar hvem som kan klandres, mens aktivt ansvar ville vært å stoppe oppskytningen.", "keywords": ["challenger", "boisjoly", "oppskytning", "o-ring"]}
+    ],
+    "answer": "Passivt ansvar er tilbakeskuende. Det tildeles etter at noe uønsket har skjedd, og innebærer at den ansvarlige må kunne gjøre rede for hvorfor hen handlet som hen gjorde (ansvarlighet). Ofte innebærer det også klanderverdighet, altså at det er riktig å klandre personen.\n\nAktivt ansvar er framoverskuende. Det gjelder før noe har skjedd, og er en plikt til å handle slik at uønskede følger unngås så langt som mulig og gode følger fremmes. Det handler ikke først og fremst om skyld, men krever en positiv holdning eller dyder, for eksempel å oppdage når normer står i fare for å bli brutt og å vurdere følgene av egne valg.\n\nChallenger-ulykken viser forskjellen. Spørsmålet om hvem som kan klandres for at romfergen eksploderte, gjelder passivt ansvar. Det aktive ansvaret lå i å stoppe oppskytningen da ingeniørene visste at O-ringene ikke tålte kulden.",
+    "lesson": "Leksjon 5"
+  },
+  {
+    "id": "var-ing-2",
+    "points": [
+      {"text": "Normbrudd: personen har brutt en norm eller gjort noe galt, og normen kan være lovfestet, organisatorisk eller moralsk.", "keywords": ["normbrudd", "brutt en norm", "wrong", "gjort noe galt"]},
+      {"text": "Kausalt bidrag: personen har bidratt til utfallet, også ved å la være å handle, uten at bidraget må være tilstrekkelig alene.", "keywords": ["kausal", "bidra", "årsak", "la være å handle", "unnlat"]},
+      {"text": "Forutsigbarhet: personen kunne eller burde ha visst om følgene.", "keywords": ["forutsig", "forutse", "burde ha visst", "burde visst", "kunne vite"]},
+      {"text": "Handlingsfrihet: personen var ikke tvunget. Press opphever ikke ansvaret, men kan redusere det.", "keywords": ["handlingsfrihet", "frihet", "tvang", "tvunget", "press"]},
+      {"text": "Graden av klanderverdighet avhenger av i hvor stor grad betingelsene er oppfylt.", "keywords": ["grad", "mindre ansvar", "redusere", "i hvor stor"]}
+    ],
+    "answer": "Ifølge van de Poel og Royakkers må vanligvis fire betingelser være oppfylt for at en person er klanderverdig. For det første normbrudd: personen har gjort noe galt eller brutt en norm, og normen kan stå i loven, i organisasjonen eller i moralen. For det andre kausalt bidrag: personen har bidratt til utfallet, også det å la være å handle teller, og bidraget trenger ikke være tilstrekkelig alene. For det tredje forutsigbarhet: personen kunne eller burde ha visst om følgene. For det fjerde handlingsfrihet: personen var ikke tvunget.\n\nI Challenger-saken brøt NASA normen om at en ferd skulle bevises å være trygg, ledelsen bidro kausalt ved ikke å stoppe oppskytningen, og risikoen var kjent. Boisjoly var under sterkt press, siden varsling ville fått store følger for ham. Press opphever ikke ansvaret, men reduserer det. Klanderverdighet er altså et spørsmål om grad, avhengig av hvor fullt betingelsene er oppfylt.",
+    "lesson": "Leksjon 5"
+  },
+  {
+    "id": "var-ing-3",
+    "points": [
+      {"text": "Separatisme er synet at ingeniører leverer de tekniske bidragene, mens ledere og politiske organer tar verdibeslutningene.", "keywords": ["separatism", "tekniske bidrag", "verdibeslutning", "ledelsen bestemmer"]},
+      {"text": "Den trefoldige modellen skiller mellom tre segmenter: politikere og ledere setter mål, ingeniører designer og utvikler, brukere tar teknologien i bruk.", "keywords": ["trefold", "tripartite", "tre segment", "brukere", "setter mål"]},
+      {"text": "Etter modellen har ingeniøren bare ansvar for den tekniske utformingen, ikke for oppdraget, bruken eller samfunnsfølgene.", "keywords": ["teknisk utforming", "ikke ansvar", "bare ansvar", "samfunnsfølge", "bruken"]},
+      {"text": "Faren ved separatisme er at ingeniøren blir en hired gun, og at ingeniørenes kunnskap om farer holdes utenfor beslutningene.", "keywords": ["hired gun", "leiesoldat", "skrupler", "best posisjon"]},
+      {"text": "Teknokrati er styre ved eksperter, der ingeniører overtar ledernes og politikernes rolle.", "keywords": ["teknokrat", "eksperter", "styre ved", "overta", "taylor"]},
+      {"text": "Innvending: ingeniører mangler særlig kompetanse om hvilke mål samfunnet bør ha og hvilken risiko som er akseptabel.", "keywords": ["kompetanse", "ekspertise", "akseptabel", "effektivitet", "mål samfunnet"]},
+      {"text": "Innvendinger: teknokrati er udemokratisk og paternalistisk, fordi det krenker folks autonomi.", "keywords": ["udemokratisk", "demokrati", "paternalis", "autonomi"]}
+    ],
+    "answer": "Separatisme er synet at forskere og ingeniører skal levere de tekniske bidragene, mens ledere og politiske organer tar verdibeslutningene. Boisjoly ga uttrykk for et slikt syn etter Challenger-ulykken: han hadde sagt sitt, og det var ledelsens rett å bestemme.\n\nSeparatismen illustreres av den trefoldige modellen, som deler i tre adskilte segmenter. Politikere, beslutningstakere og ledere setter målene, stiller ressurser til rådighet og trekker de ytre grensene. Ingeniørene designer, utvikler og gjennomfører prosjektene. Brukerne tar teknologien i bruk. Ingeniøren er da bare ansvarlig for den tekniske utformingen, ikke for oppdraget, bruken eller samfunnsfølgene, og ansvaret gjelder arbeidsgiver, kunder og kolleger, ikke allmennheten. Faren er at ingeniøren blir en «hired gun» som utfører ethvert oppdrag uten moralske skrupler.\n\nTeknokrati er det motsatte: styre ved eksperter, der ingeniører overtar ledernes rolle i bedriftene og politikernes rolle i samfunnet. Fordelen er at ingeniører ofte ser tekniske risikoer best. Vanlige innvendinger er for det første manglende kompetanse: ingeniører vet mye om risiko, men ikke mer enn andre om hvilke mål samfunnet bør ha eller hvilken risiko som er akseptabel. For det andre er teknokrati udemokratisk, fordi folket mister makten over viktige beslutninger. For det tredje er det paternalistisk, fordi noen bestemmer over andre i tro om at de vet best, og det krenker folks autonomi.",
+    "lesson": "Leksjon 5"
+  },
+  {
+    "id": "var-klima-1",
+    "points": [
+      {"text": "Forurenser betaler: statene som har sluppet ut, bør bære kostnadene. Det er intuitivt rettferdig, slik den som knuser en rute, betaler.", "keywords": ["forurenser", "forurenseren betaler", "sluppet ut", "skapt problemet"]},
+      {"text": "Mot forurenser betaler: utslipperne visste ikke om skaden, mye ble sluppet ut av tidligere generasjoner, og fattige bør ikke betale på bekostning av grunnleggende behov.", "keywords": ["uvitenhet", "visste ikke", "tidligere generasjon", "fattig", "grunnleggende behov"]},
+      {"text": "Betalingsevne: de som har størst evne bør bære mest, men da betaler de rike for noe de ikke har skyld i.", "keywords": ["betalingsevne", "betalingsdyktig", "har råd", "rike", "skyld"]},
+      {"text": "Caneys hybrid: forurensere betaler, men ikke for tidligere generasjoner eller under fattigdomsgrensen, og de med betalingsevne betaler resten.", "keywords": ["caney", "hybrid", "fattigdomsgrense", "kombiner", "resten"]},
+      {"text": "I hybriden har stater som har tjent på skitten aktivitet, et større betalingsansvar.", "keywords": ["skitten", "tjent på", "beriket", "større ansvar", "større betalingsansvar"]},
+      {"text": "Per capita: alle mennesker har lik rett til utslipp, men prinsippet ignorerer både skyld og betalingsevne.", "keywords": ["per capita", "lik rett", "per person", "likhet"]},
+      {"text": "Grandfathering: tidligere høye utslipp gir rett til høyere utslipp, som gir realistiske kutt, men belønner dem som har forurenset mest.", "keywords": ["grandfather", "tidligere utslipp", "realistisk", "gradvis", "belønn"]}
+    ],
+    "answer": "Lavik og Pedersen drøfter hvordan kostnadene ved å kutte utslipp, tilpasse seg og bære klimaskadene bør fordeles mellom stater.\n\nEtter prinsippet om at forurenseren betaler, skal statene som har sluppet ut, bære kostnadene. Det er intuitivt rimelig: den som knuser en rute, betaler. Innvendingene er at utslipperne lenge ikke visste at utslippene var skadelige, at mye ble sluppet ut av tidligere generasjoner, og at fattige ikke bør betale på bekostning av grunnleggende behov.\n\nEtter betalingsevneprinsippet skal de som har størst evne, betale mest, for eksempel Norge. Det tar hensyn til fattigdom, men bryter med intuisjonen om at den som har skapt problemet, har ansvaret.\n\nCaneys hybrid kombinerer de to: forurenserne betaler, men ikke for tidligere generasjoners utslipp og ikke slik at befolkningen faller under fattigdomsgrensen. Stater med betalingsevne betaler resten, og de som har tjent på skitten aktivitet, betaler mer. Hybriden møter innvendingene mot begge, men er mer sammensatt.\n\nPer capita-prinsippet gir alle mennesker lik rett til utslipp. Det uttrykker likhet, men er blindt for både skyld og betalingsevne. Grandfathering gir land med høye utslipp rett til høyere utslipp også framover. Det gir realistiske, gradvise kutt, men belønner dem som har forurenset mest.",
+    "lesson": "Leksjon 9"
+  },
+  {
+    "id": "var-fv-1",
+    "points": [
+      {"text": "Føre var-prinsippet handler om hvordan vi skal forholde oss til risiko for alvorlige, irreversible og eventuelt katastrofale skader.", "keywords": ["irreversib", "alvorlig", "katastrof", "uopprettelig"]},
+      {"text": "Gray og Bewers knytter prinsippet til havmiljøet og forebygging ved kilden: hindre og redusere utslipp av farlige stoffer.", "keywords": ["gray", "bewers", "kilden", "havmiljø", "utslipp av farlige"]},
+      {"text": "Wingspread: føre var-tiltak skal treffes selv om årsakssammenhenger ikke er vitenskapelig etablert, og forkjemperne bærer bevisbyrden.", "keywords": ["wingspread", "ikke vitenskapelig", "årsakssammenheng", "forkjemper", "bevisbyrde"]},
+      {"text": "Nordal gir en streng versjon: ingen art skal forsvinne før vi har forstått dens plass i økosystemet, nesten et forbud mot artstap.", "keywords": ["nordal", "art", "artstap", "økosystem", "forbud"]},
+      {"text": "Fellestrekk: forebygging er bedre enn reparasjon.", "keywords": ["forebygg", "reparasjon", "bøte på", "i forkant"]},
+      {"text": "Fellestrekk: tvilen skal komme miljøet til gode.", "keywords": ["tvilen", "miljøet til gode", "usikkerhet", "tvil"]},
+      {"text": "Fellestrekk: omvendt bevisbyrde, slik at den som vil sette i gang en aktivitet, må dokumentere at den er harmløs.", "keywords": ["omvendt bevisbyrde", "harmløs", "dokumentere", "uskadelig"]}
+    ],
+    "answer": "Føre var-prinsippet er et prinsipp for hvordan vi skal forholde oss til risiko for alvorlige, irreversible og eventuelt katastrofale skader på miljø og helse når vi er usikre.\n\nGray og Bewers knytter prinsippet til havmiljøet: det innebærer å hindre og redusere utslipp av farlige stoffer ved kilden og minimere fysiske forstyrrelser fra menneskelig aktivitet. Wingspread-konferansen sier at føre var-tiltak må treffes når en aktivitet truer miljø eller helse, selv om årsakssammenhengene ikke er vitenskapelig etablert, og at forkjemperne for aktiviteten skal bære bevisbyrden. Inger Nordal gir en svært streng versjon: ingen art eller økotype skal forsvinne før vi har forstått dens plass i økosystemet, noe som nesten er et forbud mot artstap.\n\nSamlet har definisjonene tre fellestrekk. Forebygging er bedre enn reparasjon. Tvilen skal komme miljøet til gode. Og bevisbyrden er omvendt: den som vil sette i gang en aktivitet med uavklart skadepotensial, må dokumentere at den er harmløs.",
+    "lesson": "Leksjon 9"
+  },
+  {
+    "id": "var-fv-2",
+    "points": [
+      {"text": "Ifølge Hovi kan føre var-tenkning få en rasjonell begrunnelse i risikoaversjon.", "keywords": ["risikoavers", "hovi", "rasjonell begrunnelse"]},
+      {"text": "Risikoaversjon betyr at tap veier tyngre enn gevinster av samme størrelse, og henger sammen med avtakende grensenytte.", "keywords": ["tap veier", "gevinst", "samme størrelse", "grensenytte", "unngå tap"]},
+      {"text": "Skadene må være alvorlige og irreversible, slik det er rasjonelt å forsikre boligen fordi en brann ville vært katastrofal.", "keywords": ["irreversib", "alvorlig", "katastrof", "forsikr", "uerstattelig"]},
+      {"text": "Det må være høy grad av usikkerhet, slik at sannsynlighetene er vanskelige å tallfeste.", "keywords": ["usikkerhet", "sannsynlighet", "tallfeste", "uvitenhet"]},
+      {"text": "Under uvitenhet kjenner vi utfallene men ikke sannsynlighetene, og under radikal uvitenhet kjenner vi heller ikke utfallene.", "keywords": ["uvitenhet", "radikal", "ukjente utfall", "risiko"]}
+    ],
+    "answer": "Hovi mener føre var-tenkning kan være en rasjonell rettesnor under tre forutsetninger.\n\nFor det første må beslutningstakeren være risikoavers, altså vurdere tap som tyngre enn gevinster av samme størrelse. Det henger sammen med avtakende grensenytte. For det andre må de mulige skadene være alvorlige og irreversible. Det er derfor rasjonelt å forsikre huset mot brann, selv om forsikringen i snitt gir tap: en brann ville vært katastrofal. På samme måte er det rasjonelt å forsikre seg mot forringelse av planeten, som er uerstattelig. For det tredje må det være høy grad av usikkerhet, slik at sannsynlighetene er vanskelige å tallfeste. Det gjelder situasjoner med uvitenhet, der vi kjenner utfallene men ikke sannsynlighetene, eller radikal uvitenhet, der vi ikke engang kjenner de mulige utfallene.\n\nMineralutvinning på havbunnen er et eksempel: skadene kan være irreversible, og kunnskapen om økosystemene er så mangelfull at sannsynlighetene er ukjente.",
+    "lesson": "Leksjon 9"
+  },
+  {
+    "id": "var-fv-3",
+    "points": [
+      {"text": "Maksimering av forventet nytte: velg alternativet med høyest nytte vektet mot sannsynligheten for hvert utfall, altså best i snitt.", "keywords": ["forventet nytte", "i snitt", "gjennomsnitt", "vektet", "sannsynlighet"]},
+      {"text": "Forventet nytte krever kjente sannsynligheter, er risikonøytral og passer med svak bærekraft.", "keywords": ["risikonøytral", "krever sannsynlighet", "kjenner sannsynlighet", "svak bærekraft"]},
+      {"text": "Maximin: velg alternativet der det verst tenkelige utfallet er best.", "keywords": ["maximin", "verste utfall", "verst tenkelige", "worst case"]},
+      {"text": "Maximin er svært risikoavers, krever ikke sannsynligheter og ligger nær sterk bærekraft.", "keywords": ["svært risikoavers", "uten sannsynlighet", "ikke sannsynlighet", "sterk bærekraft"]},
+      {"text": "Minimax regret: velg alternativet som minimerer den største angeren, forskjellen mot det beste valget gitt utfallet.", "keywords": ["minimax", "regret", "anger", "angre"]},
+      {"text": "Minimax regret krever heller ikke sannsynligheter og er moderat risikoavers fordi det tar hensyn til tapte gevinster.", "keywords": ["moderat", "tapte gevinster", "tapt gevinst", "mellom"]},
+      {"text": "Kriteriene kan gi ulike svar i samme situasjon, så føre var-prinsippet lar seg ikke redusere til ett av dem.", "keywords": ["ulike svar", "ikke reduseres", "ikke redusere", "presisere", "uklar"]}
+    ],
+    "answer": "Maksimering av forventet nytte betyr å velge alternativet med høyest nytte vektet mot sannsynligheten for hvert utfall, altså det som i snitt gir best resultat. Kriteriet forutsetter kjente sannsynligheter, er risikonøytralt og passer med svak bærekraft. Et svært lite sannsynlig, men katastrofalt utfall får liten vekt.\n\nMaximin betyr å sammenligne bare de verste mulige utfallene og velge alternativet der det verste utfallet er minst ille. Kriteriet er svært risikoavers, krever bare at vi kjenner utfallene, ikke sannsynlighetene, og kan derfor brukes under uvitenhet. Det ligger nær sterk bærekraft.\n\nMinimax regret betyr å regne ut angeren for hvert utfall, altså hvor mye dårligere valget er enn det beste vi kunne valgt hvis vi hadde visst hvordan det gikk, og velge alternativet der den største angeren er minst. Heller ikke dette krever sannsynligheter, og det er moderat risikoavers fordi det også tar hensyn til tapte gevinster.\n\nI et eksempel med mineralutvinning kan maximin tilsi ingen utvinning, minimax regret begrenset prøvedrift og forventet nytte full utvinning. Siden kriteriene gir ulike svar, lar føre var-prinsippet seg ikke redusere til noen av dem.",
+    "lesson": "Leksjon 9"
+  },
+  {
+    "id": "var-fv-4",
+    "points": [
+      {"text": "Prinsippet reiser spørsmål om beviskrav, hvor sterke bevis vi skal kreve, og bevisbyrde, hvem som må bevise noe.", "keywords": ["beviskrav", "bevisbyrde", "hvem som må", "hvor sterke"]},
+      {"text": "Wingspread legger bevisbyrden på forkjemperne for en aktivitet, kalt omvendt bevisbyrde.", "keywords": ["omvendt", "forkjemper", "wingspread", "den som vil sette i gang"]},
+      {"text": "Blindsone: det er mye vanskeligere å bevise at noe er uskadelig enn at det er skadelig, så nesten ingenting kan godkjennes.", "keywords": ["uskadelig", "harmløs", "umulig å bevise", "vanskelig å bevise", "ikke er skadelig"]},
+      {"text": "Blindsone: noe dokumentasjon av at skade er mulig må likevel kreves, ellers kan spekulativ frykt stanse enhver aktivitet.", "keywords": ["dokumentasjon", "mulig skade", "spekulativ", "frykt"]},
+      {"text": "Forebyggende tiltak har ofte sin egen risiko (pest eller kolera), og sterk risikoaversjon kan utelukke alle alternativer.", "keywords": ["pest", "kolera", "egen risiko", "alle alternativ", "legemid"]}
+    ],
+    "answer": "Føre var-prinsippet reiser spørsmål om beviskrav, altså hvor sterke bevis vi skal kreve, og om bevisbyrde, altså hvem som må bevise noe. Wingspread-definisjonen legger bevisbyrden på forkjemperne for en aktivitet. Dette kalles omvendt bevisbyrde, fordi det vanlige ellers er at den som vil stanse noe, må vise at det er skadelig.\n\nKravet har blindsoner. Det er mye vanskeligere, kanskje umulig, å bevise at noe ikke er skadelig enn å bevise at det er skadelig. Tas kravet bokstavelig, kan nesten ingen ny aktivitet godkjennes. Samtidig må det kreves noe dokumentasjon av at skade er mulig, selv om man slipper å vise at den er sannsynlig. Ellers kan hvilken som helst spekulativ frykt stanse en aktivitet.\n\nI tillegg har forebyggende tiltak ofte sin egen risiko. Strenge krav til nye legemidler kan hindre skadelige medisiner, men også forsinke medisiner som kunne reddet liv. Spørsmålet er derfor ikke bare hvem som skal bevise, men hvor mye som skal kreves.",
+    "lesson": "Leksjon 9"
+  }
+]

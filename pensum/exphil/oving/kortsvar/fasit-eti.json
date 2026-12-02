@@ -1,0 +1,980 @@
+[
+  {
+    "id": "eti-util-1",
+    "points": [
+      {
+        "text": "Utilitarismen er konsekvensialistisk: bare konsekvensene avgjør om en handling er moralsk riktig.",
+        "keywords": [
+          "konsekvens",
+          "utfall",
+          "resultat"
+        ]
+      },
+      {
+        "text": "Nytteprinsippet: velg handlingen som, sammenlignet med alternativene, gir størst samlet nytte eller lykke.",
+        "keywords": [
+          "nytteprinsipp",
+          "størst",
+          "mest",
+          "samlet",
+          "nettosum",
+          "maksimer"
+        ]
+      },
+      {
+        "text": "Alle berørte parter tas med, og alles lykke teller likt.",
+        "keywords": [
+          "alle berørte",
+          "teller likt",
+          "like fot",
+          "som én",
+          "upartisk"
+        ]
+      },
+      {
+        "text": "Fremgangsmåte: kartlegg handlingsalternativene og konsekvensene av hvert alternativ for alle som berøres.",
+        "keywords": [
+          "alternativ",
+          "kartlegg",
+          "sammenlign"
+        ]
+      },
+      {
+        "text": "Konsekvensene vurderes etter omfang, intensitet, varighet og sannsynlighet (Benthams nyttekalkyle).",
+        "keywords": [
+          "omfang",
+          "intensitet",
+          "varighet",
+          "sannsynlig",
+          "nyttekalkyle"
+        ]
+      },
+      {
+        "text": "Ved usikkerhet brukes forventet nytte: mulig nytte ganget med sannsynligheten for at den inntreffer.",
+        "keywords": [
+          "forventet nytte",
+          "ganget",
+          "usikker"
+        ]
+      }
+    ],
+    "answer": "Ifølge utilitarismen er det bare konsekvensene som avgjør en handlings moralske verdi. Kjernen er nytteprinsippet: Vi bør velge den handlingen som, sammenlignet med alternativene, gir den største nettosummen av lykke, når alle berørte parters lykke tas med på like fot. Ingen teller mer enn én.\n\nFor å finne riktig handling kartlegger utilitaristen først handlingsalternativene. Deretter finner hen ut hvilke konsekvenser hvert alternativ har for alle som berøres. Bentham foreslo at konsekvensene vurderes etter omfang (hvor mange som berøres), intensitet, varighet og sannsynlighet. Fordi vi sjelden vet sikkert hva som skjer, brukes forventet nytte: den mulige nytten ganget med sannsynligheten for at den inntreffer. Slik kan en lite sannsynlig, men svært alvorlig konsekvens veie tungt.\n\nDen riktige handlingen er altså det alternativet som gir størst forventet samlet nytte for alle berørte.",
+    "lesson": "Leksjon 8"
+  },
+  {
+    "id": "eti-util-2",
+    "points": [
+      {
+        "text": "Konsekvenser er verdifulle i den grad de fremmer det som har egenverdi; variantene er uenige om hva det er.",
+        "keywords": [
+          "egenverdi",
+          "verdi i seg selv",
+          "verdifull"
+        ]
+      },
+      {
+        "text": "Bentham: lykke forstått som behag og fravær av ubehag (hedonisme).",
+        "keywords": [
+          "behag",
+          "ubehag",
+          "hedonis",
+          "nytelse"
+        ]
+      },
+      {
+        "text": "Hos Bentham er alle nytelser like mye verdt; det spiller ingen rolle hva som gir behaget eller hvem som har det.",
+        "keywords": [
+          "like mye verdt",
+          "ingen rolle",
+          "spill",
+          "poesi"
+        ]
+      },
+      {
+        "text": "Mill: nytelser har ulik kvalitet, og intellektuelle nytelser er mer verdt enn sanselige.",
+        "keywords": [
+          "kvalitet",
+          "intellektuell",
+          "sanselig",
+          "høyere",
+          "sokrates"
+        ]
+      },
+      {
+        "text": "Preferanseutilitarismen: det som har verdi, er at preferanser og ønsker blir oppfylt.",
+        "keywords": [
+          "preferanse",
+          "ønske",
+          "oppfyll"
+        ]
+      }
+    ],
+    "answer": "Utilitarismen sier at vi skal maksimere det gode, men variantene er uenige om hva som har egenverdi og dermed gjør konsekvensene verdifulle.\n\nFor Bentham er det eneste som har egenverdi lykke, forstått som behag og fravær av ubehag. Alle nytelser er like mye verdt: Det spiller ingen rolle hva som gir behaget, så gleden over et enkelt spill er like mye verdt som gleden ved poesi.\n\nMill mente dette gjorde mennesket for enkelt. Han holdt fast ved lykke, men mente nytelser har ulik kvalitet. Intellektuelle nytelser er mer verdt enn sanselige, fordi de som har opplevd begge, foretrekker de intellektuelle. Det er bedre å være en utilfredsstilt Sokrates enn en tilfredsstilt tåpe.\n\nPreferanseutilitarismen ser oppfyllelse av preferanser og ønsker, ikke lykke, som det verdifulle, fordi mange etter refleksjon velger bort det som maksimerer lykken deres.\n\nEn konsekvens er altså god i den grad den gir behag, høyverdig nytelse eller oppfylte ønsker, avhengig av varianten.",
+    "lesson": "Leksjon 8"
+  },
+  {
+    "id": "eti-util-3",
+    "points": [
+      {
+        "text": "Moralsk status: å være noe vi kan ha moralske forpliktelser overfor for dets egen skyld.",
+        "keywords": [
+          "egen skyld",
+          "forpliktelse",
+          "krav på",
+          "tatt hensyn"
+        ]
+      },
+      {
+        "text": "Spørsmålet gjelder hvem som skal tas med i beregningen, og hvilken vekt interessene deres skal ha.",
+        "keywords": [
+          "med i beregningen",
+          "vekt",
+          "interesse"
+        ]
+      },
+      {
+        "text": "For utilitarister er kriteriet evnen til glede og lidelse, ikke om man kan tenke eller snakke.",
+        "keywords": [
+          "lide",
+          "lidelse",
+          "glede",
+          "smerte"
+        ]
+      },
+      {
+        "text": "Dyr kan lide og har derfor moralsk status; lik lidelse teller likt uansett art.",
+        "keywords": [
+          "dyr",
+          "teller likt",
+          "lik vekt",
+          "lik lidelse"
+        ]
+      },
+      {
+        "text": "Å gi lidelse ulik vekt bare på grunn av art kaller Singer artssjåvinisme (artssisme).",
+        "keywords": [
+          "artssjåvinis",
+          "artssism",
+          "speciesism",
+          "artstilhørighet"
+        ]
+      },
+      {
+        "text": "Følgen er at menneskelivet ikke har egenverdi i seg selv; egenskaper som selvbevissthet og rasjonalitet er det som skiller.",
+        "keywords": [
+          "egenverdi",
+          "homo sapiens",
+          "selvbevissthet",
+          "rasjonalitet",
+          "spedbarn"
+        ]
+      }
+    ],
+    "answer": "Å ha moralsk status er å være noe eller noen vi kan ha moralske forpliktelser overfor, for dets eller deres egen skyld. Spørsmålet er hvem som har krav på å bli tatt med i beregningen når handlingsalternativer vurderes, og hvilken vekt interessene deres skal ha.\n\nFor utilitaristen er det avgjørende kriteriet evnen til glede og lidelse. Spørsmålet er ikke om et vesen kan tenke eller snakke, men om det kan lide. Siden dyr kan lide, har de moralsk status, og en lidelse hos en gris teller like mye som en tilsvarende lidelse hos et menneske. Singer kaller det artssjåvinisme å gi lidelse større vekt bare fordi den rammer et menneske, og mener det er på linje med rasisme.\n\nEn følge er at menneskelivet ikke har egenverdi i seg selv. Det som skiller, er egenskaper som rasjonalitet, autonomi og selvbevissthet, ikke artstilhørighet.",
+    "lesson": "Leksjon 8"
+  },
+  {
+    "id": "eti-util-4",
+    "points": [
+      {
+        "text": "Utilitarismen vil maksimere samlet velferd; fordeling har betydning bare fordi den påvirker summen.",
+        "keywords": [
+          "samlet",
+          "maksimer",
+          "total",
+          "mest velferd"
+        ]
+      },
+      {
+        "text": "Avtakende grensenytte: jo mer man har av et gode, desto mindre ekstra lykke gir én enhet til.",
+        "keywords": [
+          "grensenytte",
+          "avtakende",
+          "ekstra"
+        ]
+      },
+      {
+        "text": "Grensenytten taler for utjevning og grunnleggende velferdsgoder til alle.",
+        "keywords": [
+          "utjevn",
+          "omfordel",
+          "velferdsgode",
+          "fra rik"
+        ]
+      },
+      {
+        "text": "Insentiver taler for å bevare noe ulikhet, fordi lik belønning uansett innsats kan gi mindre å fordele.",
+        "keywords": [
+          "insentiv",
+          "innsats",
+          "motiver",
+          "ulikhet"
+        ]
+      },
+      {
+        "text": "Beste fordeling balanserer hensynene og er verken nødvendigvis helt lik eller svært ulik.",
+        "keywords": [
+          "balanser",
+          "verken",
+          "avveie"
+        ]
+      },
+      {
+        "text": "For den enkelte gir det en sterk plikt til å gi bort goder som betyr mer for andre, uavhengig av avstand.",
+        "keywords": [
+          "gi bort",
+          "hjelpe",
+          "avstand",
+          "plikt"
+        ]
+      }
+    ],
+    "answer": "Utilitarismen sier at vi skal maksimere den samlede velferden. Fordeling har derfor ingen verdi i seg selv, men betyr noe fordi den påvirker summen.\n\nTo hensyn trekker i hver sin retning. Avtakende grensenytte betyr at jo mer man allerede har av et gode, desto mindre ekstra lykke gir én enhet til. Tusen kroner betyr mye for en student med lite penger og nesten ingenting for en rik person. Å flytte goder fra dem som har mye til dem som har lite, øker derfor den samlede lykken, og det taler for utjevning og velferdsgoder til alle. Samtidig trengs insentiver: Hvis alle får det samme uansett innsats, blir det mindre å fordele. Det taler for å bevare noe ulikhet.\n\nDen beste fordelingen er den som balanserer disse hensynene og gir mest samlet velferd. For den enkelte følger det også en plikt til å gi bort goder som betyr lite for oss, men mye for andre, uansett hvor langt unna de bor.",
+    "lesson": "Leksjon 8"
+  },
+  {
+    "id": "eti-util-5",
+    "points": [
+      {
+        "text": "Beslutningssituasjon: vi skal selv velge hva vi gjør og vurderer dilemmaet før vi handler.",
+        "keywords": [
+          "beslutning",
+          "før vi handler",
+          "velge",
+          "på forhånd"
+        ]
+      },
+      {
+        "text": "Vurderingssituasjon: vi vurderer et handlingsforløp i ettertid, eget eller andres.",
+        "keywords": [
+          "vurdering",
+          "ettertid",
+          "etterpå",
+          "i etterkant"
+        ]
+      },
+      {
+        "text": "I beslutningssituasjonen bruker utilitaristen forventet nytte til å velge handling.",
+        "keywords": [
+          "forventet nytte",
+          "sannsynlig"
+        ]
+      },
+      {
+        "text": "I vurderingen må utilitaristen avgjøre om forventede eller faktiske konsekvenser, eller det personen burde skjønt, skal telle.",
+        "keywords": [
+          "faktisk",
+          "forventet",
+          "burde ha skjønt",
+          "burde skjønt"
+        ]
+      },
+      {
+        "text": "Å vurdere etter faktiske konsekvenser gir problemet moralsk flaks, siden personen ikke hadde full kontroll.",
+        "keywords": [
+          "moralsk flaks",
+          "uflaks",
+          "kontroll"
+        ]
+      },
+      {
+        "text": "Skillet viser at riktig handling og klanderverdig person ikke nødvendigvis faller sammen.",
+        "keywords": [
+          "klander",
+          "ros",
+          "faller sammen"
+        ]
+      }
+    ],
+    "answer": "I en beslutningssituasjon må vi selv velge hva vi skal gjøre, og vi vurderer dilemmaet før vi handler. I en vurderingssituasjon ser vi i ettertid på en handling, enten vår egen eller andres, og spør om den fortjener ros eller klander.\n\nFor utilitaristen er skillet viktig fordi konsekvensene sjelden er kjent på forhånd. Når hen skal handle, brukes forventet nytte: mulig nytte ganget med sannsynligheten. Men i ettertid må hen avgjøre hva som skal vurderes. Bentham vurderer de forventede konsekvensene i handlingsøyeblikket. Andre vil vurdere det som faktisk skjedde. En mellomvariant vurderer det personen burde ha skjønt. Setter noen på ovnen for å lage pizza og leiligheten brenner ned, gir disse synene ulike svar.\n\nÅ vurdere etter faktiske konsekvenser gir problemet moralsk flaks, siden personen ikke hadde full kontroll. Skillet viser derfor at en handling kan få dårlige konsekvenser uten at personen fortjener klander, hvis hen gjorde det beste ut fra det hen kunne vite.",
+    "lesson": "Leksjon 8"
+  },
+  {
+    "id": "eti-util-6",
+    "points": [
+      {
+        "text": "Kravet om å maksimere nytte kan rettferdiggjøre at enkeltindividers rettigheter krenkes og noen ofres.",
+        "keywords": [
+          "rettighet",
+          "ofre",
+          "krenk",
+          "organ"
+        ]
+      },
+      {
+        "text": "Den krever for mye: den skiller ikke mellom det vi er forpliktet til og det som er rosverdig ekstra.",
+        "keywords": [
+          "krever for mye",
+          "for krevende",
+          "forpliktet",
+          "gi bort",
+          "luksus"
+        ]
+      },
+      {
+        "text": "Den forklarer ikke enkeltpersoners medansvar for kollektive handlingsproblemer som klimaendringer.",
+        "keywords": [
+          "kollektiv",
+          "medansvar",
+          "klima",
+          "aggreger",
+          "plast"
+        ]
+      },
+      {
+        "text": "Nytelse er vanskelig å måle objektivt, og mennesket er opptatt av mer enn nytelse.",
+        "keywords": [
+          "måle",
+          "subjektiv",
+          "mer enn nytelse"
+        ]
+      },
+      {
+        "text": "Den ser bort fra handle og unnlate, motiv, intensjon og hva folk fortjener.",
+        "keywords": [
+          "unnlate",
+          "motiv",
+          "intender",
+          "fortjen"
+        ]
+      },
+      {
+        "text": "Preferanseutilitarismen må likestille rimelige og urimelige preferanser.",
+        "keywords": [
+          "urimelig",
+          "preferanse",
+          "gresstrå"
+        ]
+      }
+    ],
+    "answer": "Utilitarismen sier at vi alltid skal velge handlingen som gir størst samlet nytte for alle berørte. Det gir flere innvendinger.\n\nFor det første kan den rettferdiggjøre at noen ofres. Hvis det å avlive én person og gi organene til flere pasienter gir høyere samlet nytte, ser teorien ut til å tillate det, selv om de fleste mener det er grovt galt.\n\nFor det andre krever den for mye. Den skiller ikke mellom det vi er forpliktet til og det som bare er rosverdig. På grunn av avtakende grensenytte blir det galt å bruke penger på ferie så lenge andre sulter.\n\nFor det tredje forklarer den ikke medansvar i kollektive handlingsproblemer. Min enkelte flytur har nesten ingen målbar effekt på klimaet, så teorien ser ut til å frita meg for ansvar.\n\nI tillegg er nytelse vanskelig å måle, mennesket er opptatt av mer enn nytelse, og teorien ser bort fra forskjeller som handle og unnlate og hva motivet var.",
+    "lesson": "Leksjon 8"
+  },
+  {
+    "id": "eti-plikt-1",
+    "points": [
+      {
+        "text": "Universalitetsformuleringen: handle bare etter den maksimen du samtidig kan ville skal bli en allmenn lov.",
+        "keywords": [
+          "allmenn lov",
+          "universell",
+          "maksime",
+          "gjelde for alle"
+        ]
+      },
+      {
+        "text": "En maksime er regelen eller motivet man handler etter.",
+        "keywords": [
+          "maksime",
+          "handlingsregel",
+          "regel"
+        ]
+      },
+      {
+        "text": "I praksis: formuler maksimen som regel, test om den kan gjelde for alle, og forkast den hvis det gir selvmotsigelse.",
+        "keywords": [
+          "selvmotsigelse",
+          "formuler",
+          "test",
+          "motsigelse"
+        ]
+      },
+      {
+        "text": "Testen er formell og handler om logikk, ikke om konsekvenser.",
+        "keywords": [
+          "logikk",
+          "logisk",
+          "ikke konsekvens",
+          "formell"
+        ]
+      },
+      {
+        "text": "Et eget eksempel på brudd, med maksimen formulert og vist at den undergraver seg selv når den gjøres allmenn.",
+        "keywords": [
+          "falskt løfte",
+          "falske løfter",
+          "lyve",
+          "snik",
+          "jukse",
+          "juks"
+        ]
+      }
+    ],
+    "answer": "Universalitetsformuleringen av det kategoriske imperativ sier: Handle bare etter den maksime gjennom hvilken du samtidig kan ville at den skal bli en allmenn lov. En maksime er regelen eller motivet du handler etter.\n\nI praksis brukes den som en test. Først formulerer du handlingsmotivet ditt som en regel. Så spør du om regelen kunne gjeldt for alle. Hvis du ikke kan ville det uten å havne i en selvmotsigelse, er handlingen gal. Testen handler om logikk, ikke om konsekvenser.\n\nEksempel 1: Jeg låner penger og lover å betale tilbake, selv om jeg vet at jeg ikke kommer til å gjøre det. Maksimen er «Jeg gir falske løfter når det lønner seg». Hvis alle fulgte den, ville ingen lenger tro på løfter, og da kan ingen få lån ved å love noe. Regelen undergraver seg selv.\n\nEksempel 2: En student jukser på eksamen. Maksimen «Jeg jukser når jeg kan» forutsetter at andre følger reglene; hvis alle juksa, ville eksamen ikke lenger vise hva noen kan, og juksen ville miste poenget.\n\nBegge handlingene bryter derfor med universalitetsformuleringen.",
+    "lesson": "Leksjon 8"
+  },
+  {
+    "id": "eti-plikt-2",
+    "points": [
+      {
+        "text": "Humanitetsformuleringen: behandle menneskeheten i deg selv og andre alltid samtidig som formål, aldri bare som middel.",
+        "keywords": [
+          "formål",
+          "bare som middel",
+          "bare som et middel",
+          "mål i seg selv"
+        ]
+      },
+      {
+        "text": "Det er lov å bruke andre som midler, men ikke bare som midler, slik som når vi kjøper brød av bakeren.",
+        "keywords": [
+          "baker",
+          "ikke bare",
+          "greit å bruke"
+        ]
+      },
+      {
+        "text": "Å bruke noen bare som middel er å behandle dem som redskap og ikke respektere deres autonomi.",
+        "keywords": [
+          "autonomi",
+          "redskap",
+          "ting",
+          "egne mål"
+        ]
+      },
+      {
+        "text": "Testen i praksis: har personen samtykket, eller kunne hen samtykket?",
+        "keywords": [
+          "samtykk",
+          "informert"
+        ]
+      },
+      {
+        "text": "Formuleringen forbyr tvang, vold, manipulasjon og bedrag, og gjelder også overfor en selv.",
+        "keywords": [
+          "tvang",
+          "manipul",
+          "bedrag",
+          "vold",
+          "deg selv"
+        ]
+      },
+      {
+        "text": "Et eget eksempel på brudd der en person brukes uten samtykke eller blir lurt.",
+        "keywords": [
+          "lur",
+          "løgn",
+          "svindel",
+          "presse",
+          "utnytt"
+        ]
+      }
+    ],
+    "answer": "Humanitetsformuleringen sier: Handle slik at du alltid bruker menneskeheten, både i din egen og i enhver annens person, samtidig som et formål og aldri bare som et middel. Det er greit å bruke andre som midler; når jeg kjøper brød, bruker jeg bakeren. Men det er galt å bruke noen bare som middel, altså som et redskap for egne mål uten å respektere personens autonomi og evne til å sette seg egne mål.\n\nI praksis kan man spørre: Har personen samtykket, eller kunne hen samtykket til å bli behandlet slik? Formuleringen gir dermed et forbud mot tvang, vold, manipulasjon og bedrag, og den gjelder også overfor en selv.\n\nEksempel 1: En selger lurer en eldre kunde til å kjøpe et dyrt abonnement hun ikke forstår. Kunden har ikke gitt et informert samtykke, og blir brukt bare som middel til selgerens fortjeneste.\n\nEksempel 2: En student presser en medstudent til å gjøre gruppearbeidet ved å true med å spre rykter. Det er tvang, og medstudentens frie valg blir satt til side.\n\nBegge handlingene bryter derfor med humanitetsformuleringen.",
+    "lesson": "Leksjon 8"
+  },
+  {
+    "id": "eti-plikt-3",
+    "points": [
+      {
+        "text": "Et imperativ er et «bør».",
+        "keywords": [
+          "bør",
+          "imperativ"
+        ]
+      },
+      {
+        "text": "Hypotetiske imperativer er betingede og gjelder bare relativt til et mål: hvis du ønsker X, bør du gjøre Y.",
+        "keywords": [
+          "hypotetisk",
+          "betinget",
+          "hvis du",
+          "et mål"
+        ]
+      },
+      {
+        "text": "Kategoriske imperativer gjelder ubetinget, uavhengig av hvilke mål vi tilfeldigvis har.",
+        "keywords": [
+          "kategorisk",
+          "ubetinget",
+          "uavhengig"
+        ]
+      },
+      {
+        "text": "Egne eksempler: ett betinget «hvis ... bør» og ett ubetinget «du bør ikke».",
+        "keywords": [
+          "hvis du vil",
+          "hvis du ønsker",
+          "du bør ikke",
+          "du skal ikke"
+        ]
+      },
+      {
+        "text": "Kategoriske imperativer er sentrale hos Kant, fordi ekte moralprinsipper ikke kan være betingede.",
+        "keywords": [
+          "sentral",
+          "moralsk",
+          "moralloven",
+          "ekte"
+        ]
+      },
+      {
+        "text": "En egoist kan følge hypotetiske imperativer uten å være moralsk, så de kan ikke være moralens grunnlag.",
+        "keywords": [
+          "egoist",
+          "ikke moralsk",
+          "ingen moralregel"
+        ]
+      }
+    ],
+    "answer": "Et imperativ er et «bør». Et hypotetisk imperativ er betinget: Det gjelder bare relativt til et mål vi har satt oss, og har formen «Hvis du ønsker X, bør du gjøre Y». Et kategorisk imperativ gjelder ubetinget, uavhengig av hvilke mål vi tilfeldigvis har.\n\nEksempel på hypotetisk imperativ: «Hvis du vil løpe et maraton, bør du trene jevnlig.» Den som ikke vil løpe maraton, har ingen grunn til å følge det. Eksempel på kategorisk imperativ: «Du bør ikke stjele.» Det gjelder uansett hva du ønsker.\n\nFor Kant er det de kategoriske imperativene som er sentrale. Ekte moralske prinsipper kan ikke være betingede av tilfeldige mål. En egoistisk, rasjonell person kan følge hypotetiske imperativer uten at vi kaller hen moralsk, og en regel som «Hvis du vil skade andre, bør du ...» er ingen moralregel selv om den har hypotetisk form. Moralen uttrykkes derfor i det kategoriske imperativ, moralloven.",
+    "lesson": "Leksjon 8"
+  },
+  {
+    "id": "eti-plikt-4",
+    "points": [
+      {
+        "text": "Kant skiller mellom perfekte og uperfekte plikter.",
+        "keywords": [
+          "perfekt",
+          "uperfekt",
+          "skille"
+        ]
+      },
+      {
+        "text": "Perfekte plikter er strenge plikter uten unntak, for eksempel plikten til ikke å lyve.",
+        "keywords": [
+          "streng",
+          "unntak",
+          "ikke å lyve",
+          "ikke lyve"
+        ]
+      },
+      {
+        "text": "Uperfekte plikter er plikter til å fremme visse mål, for eksempel å hjelpe andre.",
+        "keywords": [
+          "fremme",
+          "hjelpe andre",
+          "hjelpe",
+          "mål"
+        ]
+      },
+      {
+        "text": "Ved uperfekte plikter har vi spillerom for når, hvordan og hvor mye vi oppfyller dem.",
+        "keywords": [
+          "spillerom",
+          "hvor mye",
+          "hvordan og",
+          "selv velge"
+        ]
+      },
+      {
+        "text": "Vi kan ikke la være å hjelpe noen gang, men må ikke hjelpe i enhver situasjon.",
+        "keywords": [
+          "noen gang",
+          "enhver situasjon",
+          "ikke alltid",
+          "aldri"
+        ]
+      }
+    ],
+    "answer": "Begrepet hører til Kants skille mellom perfekte og uperfekte plikter. Perfekte plikter er strenge plikter som ikke åpner for unntak, for eksempel plikten til ikke å lyve. De sier hva vi aldri skal gjøre.\n\nUperfekte plikter er plikter til å fremme visse mål, for eksempel å hjelpe andre. Her har vi et visst spillerom for når, hvordan og hvor mye vi oppfyller plikten. Vi kan ikke la være å hjelpe noen gang, men vi er ikke forpliktet til å hjelpe i enhver situasjon.\n\nEt eksempel: Jeg har en uperfekt plikt til å hjelpe andre, men jeg kan selv velge om jeg gjør det ved å gi penger til en hjelpeorganisasjon, hjelpe en nabo eller være frivillig. Jeg gjør ikke noe galt om jeg går forbi én innsamlingsbøsse, men det ville vært galt aldri å hjelpe noen.\n\nUperfekte plikter er altså reelle plikter, men åpne for skjønn i hvordan de oppfylles.",
+    "lesson": "Leksjon 8"
+  },
+  {
+    "id": "eti-plikt-5",
+    "points": [
+      {
+        "text": "Moralsk status er å være noe vi har moralske forpliktelser overfor for dets egen skyld.",
+        "keywords": [
+          "egen skyld",
+          "forpliktelse",
+          "krav på"
+        ]
+      },
+      {
+        "text": "Kant knytter moralsk status til fornuften: bare personer, fornuftsvesener, er formål i seg selv.",
+        "keywords": [
+          "fornuft",
+          "person",
+          "formål i seg selv"
+        ]
+      },
+      {
+        "text": "Dyr mangler fornuftsevner, regnes som ting, og vi har ingen direkte plikter overfor dem.",
+        "keywords": [
+          "som ting",
+          "direkte plikt",
+          "ingen direkte",
+          "mangler fornuft"
+        ]
+      },
+      {
+        "text": "Vi har indirekte plikter: grusomhet mot dyr svekker våre moralske evner og gjør oss harde mot mennesker.",
+        "keywords": [
+          "indirekte",
+          "grusom",
+          "avstump",
+          "hard mot"
+        ]
+      },
+      {
+        "text": "Barn og mennesker med nedsatt kognitiv funksjon har moralsk status i kraft av sin menneskelige natur.",
+        "keywords": [
+          "barn",
+          "kognitiv",
+          "natur som menneske",
+          "kapasitet"
+        ]
+      },
+      {
+        "text": "Tom Regan: moralsk status kommer av å være livssubjekt, så mange dyr har status på linje med oss.",
+        "keywords": [
+          "regan",
+          "livssubjekt"
+        ]
+      }
+    ],
+    "answer": "Å ha moralsk status er å være noe vi har moralske forpliktelser overfor for dets egen skyld.\n\nKant knytter moralsk status til fornuften. Bare personer, det vil si fornuftsvesener, er formål i seg selv. De kan reflektere over grunnene for egne handlinger og bedømme hvordan vi behandler dem i et moralsk lys. Dyr mangler slike fornuftsevner. De regnes som ting, og vi har ingen direkte plikter overfor dem. Vi har likevel en indirekte plikt: Grusomhet mot dyr svekker vår egen medfølelse, og den som er grusom mot dyr, blir også hard mot mennesker. Barn og mennesker med nedsatt kognitiv funksjon har moralsk status, fordi de har kapasitet for moral i kraft av sin natur som mennesker.\n\nTom Regan gir et alternativt pliktetisk syn. Moralsk status kommer av å være et livssubjekt, et vesen som er klar over verden og for hvem det som skjer har betydning. Mange dyr er livssubjekter og har dermed status på linje med oss.",
+    "lesson": "Leksjon 8"
+  },
+  {
+    "id": "eti-plikt-6",
+    "points": [
+      {
+        "text": "Morderen på døren: universalitetsprinsippet ser ut til å forby løgn selv for å redde et uskyldig liv.",
+        "keywords": [
+          "morder",
+          "døren",
+          "anne frank",
+          "nazist",
+          "redde"
+        ]
+      },
+      {
+        "text": "Regler har unntak, og det virker riktig å lyve eller stjele for å hindre alvorlige moralbrudd.",
+        "keywords": [
+          "unntak",
+          "lyve",
+          "stjele"
+        ]
+      },
+      {
+        "text": "Konsekvenser blir nedtonet, selv om det virker urimelig at det ikke teller om vi lykkes i å gjøre godt.",
+        "keywords": [
+          "konsekvens",
+          "nedton",
+          "lykkes"
+        ]
+      },
+      {
+        "text": "Fornuften vektlegges for sterkt, og følelser som sympati og medfølelse får for liten plass.",
+        "keywords": [
+          "følelse",
+          "sympati",
+          "medfølelse",
+          "fornuft"
+        ]
+      },
+      {
+        "text": "Pliktetikken gir lite veiledning, særlig når plikter kommer i konflikt.",
+        "keywords": [
+          "veiledning",
+          "konflikt",
+          "pliktkonflikt"
+        ]
+      }
+    ],
+    "answer": "Kants pliktetikk sier at moralen springer ut av fornuften, og at det rette har forrang for gode konsekvenser.\n\nDen mest kjente er morderen på døren. En uskyldig har gjemt seg hos deg, og en morder spør hvor hen er. Regelen «Det er greit å lyve» kan ikke gjøres universell, så prinsippet ser ut til å kreve at du sier sannheten. De fleste vil mene det er riktig å lyve her, og at regler må ha unntak.\n\nFor det andre blir konsekvensene nedtonet. Vi handler for å gjøre godt, og det virker urimelig at det ikke skal telle om vi lykkes.\n\nFor det tredje vektlegges fornuften for sterkt. Sympati og medfølelse er viktige. Det virker rart at det er mer verdifullt å hjelpe en venn av plikt enn fordi man bryr seg.\n\nTil slutt gir teorien lite veiledning når plikter kommer i konflikt med hverandre.",
+    "lesson": "Leksjon 8"
+  },
+  {
+    "id": "eti-dyd-1",
+    "points": [
+      {
+        "text": "Dyd kommer av gresk arete, en egenskap som får noe til å fungere godt.",
+        "keywords": [
+          "arete",
+          "fungere godt",
+          "skjerpet evne"
+        ]
+      },
+      {
+        "text": "En moralsk dyd er et tillært, dyptliggende karaktertrekk som uttrykkes i vanemessige handlinger.",
+        "keywords": [
+          "karaktertrekk",
+          "tillært",
+          "dyptliggende",
+          "vanemessig"
+        ]
+      },
+      {
+        "text": "Eksempler er mot, ærlighet og gavmildhet; motsatsen er laster.",
+        "keywords": [
+          "modig",
+          "mot,",
+          "ærlig",
+          "gavmild",
+          "last"
+        ]
+      },
+      {
+        "text": "Hos Aristoteles er dyden en middelvei mellom to ytterpunkter, for eksempel mot mellom feighet og overmot.",
+        "keywords": [
+          "middelvei",
+          "ytterpunkt",
+          "feighet",
+          "overmot"
+        ]
+      },
+      {
+        "text": "En handling er god hvis den uttrykker god karakter: hva ville et godt menneske gjort?",
+        "keywords": [
+          "godt menneske",
+          "god karakter",
+          "uttrykker",
+          "god person"
+        ]
+      },
+      {
+        "text": "Å utøve dydene krever praktisk klokskap (fronesis) og at følelser og fornuft spiller sammen.",
+        "keywords": [
+          "praktisk klokskap",
+          "fronesis",
+          "skjønn",
+          "følelse"
+        ]
+      }
+    ],
+    "answer": "Ordet dyd kommer av gresk arete, en egenskap som får noe til å fungere godt, slik en kniv må være skarp. En moralsk dyd er et tillært, dyptliggende karaktertrekk som vi tilegner oss gjennom oppvekst, veiledning og erfaring, og som uttrykkes i vanemessige handlinger. Eksempler er mot, ærlighet og gavmildhet. Hos Aristoteles ligger dyden mellom to ytterpunkter: Mot er en middelvei mellom feighet og overmot.\n\nIfølge dydsetikken er en handling god når den uttrykker en god karakter. Spørsmålet i en vanskelig situasjon er: Hva ville et godt menneske gjort? En som melder fra om noe kritikkverdig på jobben, viser mot, verken feighet eller dumdristighet. Å utøve dydene godt krever praktisk klokskap, fronesis: evnen til å se hva som står på spill i den konkrete situasjonen. Følelser og fornuft skal virke sammen.\n\nGod moralsk handling er altså dydig karakter som kommer til uttrykk i handling.",
+    "lesson": "Leksjon 8"
+  },
+  {
+    "id": "eti-dyd-2",
+    "points": [
+      {
+        "text": "Dydsetikken er aktørorientert; utilitarisme og pliktetikk er handlingsorienterte.",
+        "keywords": [
+          "aktørorientert",
+          "handlingsorientert",
+          "personorientert"
+        ]
+      },
+      {
+        "text": "Hovedspørsmålet er hvordan vi bør være som personer, ikke hva som gjør en handling riktig.",
+        "keywords": [
+          "som person",
+          "hvordan bør",
+          "karakter"
+        ]
+      },
+      {
+        "text": "De andre er ettprinsippteorier; dydsetikken vektlegger skjønn og praktisk klokskap framfor faste regler.",
+        "keywords": [
+          "ettprinsipp",
+          "monistisk",
+          "skjønn",
+          "klokskap",
+          "fronesis",
+          "faste regler"
+        ]
+      },
+      {
+        "text": "Følelser skal spille sammen med fornuften, i motsetning til Kant som nedtoner dem.",
+        "keywords": [
+          "følelse",
+          "fornuft",
+          "medfølelse"
+        ]
+      },
+      {
+        "text": "Lykke forstås som eudaimonia, å blomstre, ikke som behag eller oppfylte preferanser.",
+        "keywords": [
+          "eudaimonia",
+          "blomstre",
+          "hedonis"
+        ]
+      },
+      {
+        "text": "Både motiv og konsekvenser tas med i vurderingen av karakteren.",
+        "keywords": [
+          "motiv",
+          "konsekvens",
+          "begge"
+        ]
+      }
+    ],
+    "answer": "Utilitarisme og pliktetikk er handlingsorienterte ettprinsippteorier. De spør hva som gjør en handling riktig, og svarer med ett prinsipp: nytteprinsippet eller det kategoriske imperativ. Dydsetikken er aktørorientert. Den spør hvordan vi bør være som personer for å leve et godt menneskeliv, og vurderer handlinger ut fra hvilken karakter de uttrykker.\n\nDydsetikken setter skjønn og praktisk klokskap foran faste regler, fordi generelle regler som «Du skal ikke lyve» ikke fanger opp alle relevante hensyn. Den tar både motiv og konsekvenser med. Følelser skal virke sammen med fornuften: For Kant gir det moralsk verdi å hjelpe en venn av plikt, mens dydsetikeren sier at det er omtanken for vennen som gjør handlingen verdifull. Lykke forstås som eudaimonia, å blomstre som menneske, og ikke som behag eller oppfylte preferanser slik i utilitarismen.\n\nForskjellen er altså at dydsetikken flytter fokus fra handlingen og prinsippet til personen og karakteren.",
+    "lesson": "Leksjon 8"
+  },
+  {
+    "id": "eti-dyd-3",
+    "points": [
+      {
+        "text": "Innvendingen: dydsetikken sier ikke konkret hva vi skal gjøre, og blir bare et supplement.",
+        "keywords": [
+          "handlingsveiledning",
+          "veiledning",
+          "konkret",
+          "supplement"
+        ]
+      },
+      {
+        "text": "For innvendingen: «gjør det en god person ville gjort» hjelper lite når folk er uenige, og dyder kan peke i ulike retninger.",
+        "keywords": [
+          "uenig",
+          "ærlighet og lojalitet",
+          "ulike retninger",
+          "god person"
+        ]
+      },
+      {
+        "text": "Mot innvendingen: Hursthouses dydsregler, som å gjøre det ærlige og ikke det feige, gir veiledning.",
+        "keywords": [
+          "hursthouse",
+          "dydsregel",
+          "dydsregler"
+        ]
+      },
+      {
+        "text": "De andre teoriene er heller ikke lette å bruke: nyttekalkylen krever kunnskap vi mangler, og universalitetsprinsippet gir urimelige svar.",
+        "keywords": [
+          "nyttekalkyle",
+          "morder",
+          "konsekvenser vi",
+          "urimelig"
+        ]
+      },
+      {
+        "text": "Kravet om skjønn kan være en styrke, fordi virkelige situasjoner er for komplekse for faste regler.",
+        "keywords": [
+          "skjønn",
+          "styrke",
+          "kompleks",
+          "klokskap"
+        ]
+      },
+      {
+        "text": "Svaret tar et tydelig, begrunnet standpunkt.",
+        "keywords": [
+          "jeg mener",
+          "er enig",
+          "er uenig",
+          "delvis enig",
+          "ikke enig"
+        ]
+      }
+    ],
+    "answer": "Dydsetikken spør hvordan vi bør være som personer, og sier at riktig handling er det et godt menneske ville gjort. Innvendingen er at dette gir lite konkret handlingsveiledning.\n\nInnvendingen har noe for seg. Når to personer er uenige, hjelper det lite å si «gjør det en god person ville gjort». Dydene kan også peke i ulike retninger: Ærlighet kan tilsi å melde fra om en kollega, mens lojalitet tilsier å la være.\n\nLikevel er jeg bare delvis enig. Hursthouses dydsregler, som at vi skal gjøre det som er ærlig og respektfullt og ikke det som er feigt eller gjerrig, gir faktisk veiledning. Dessuten er de andre teoriene ikke lettere å bruke: Nyttekalkylen krever kunnskap om konsekvenser vi sjelden har, og universalitetsprinsippet gir urimelige svar i tilfellet med morderen på døren.\n\nJeg mener derfor at innvendingen overdrives. At dydsetikken krever skjønn og praktisk klokskap, kan være en styrke, fordi virkelige situasjoner er for komplekse til at faste regler kan fange opp alt.",
+    "lesson": "Leksjon 8"
+  },
+  {
+    "id": "eti-dyd-4",
+    "points": [
+      {
+        "text": "Eudaimonia betyr å blomstre, leve godt eller fungere godt som menneske.",
+        "keywords": [
+          "blomstre",
+          "leve godt",
+          "fungere godt"
+        ]
+      },
+      {
+        "text": "Eudaimonistisk lykke skiller seg fra hedonistisk: vi nyter noe fordi det er verdifullt, ikke omvendt.",
+        "keywords": [
+          "hedonis",
+          "behag",
+          "nytelse",
+          "verdifullt i seg selv"
+        ]
+      },
+      {
+        "text": "Det gode livet er et sosialt liv med gode relasjoner og meningsfulle aktiviteter der evnene utfoldes.",
+        "keywords": [
+          "relasjon",
+          "meningsfull",
+          "sosial",
+          "utfolde",
+          "virkeliggjøre"
+        ]
+      },
+      {
+        "text": "Dydene er nødvendige elementer i, og en forutsetning for, eudaimonia.",
+        "keywords": [
+          "nødvendig",
+          "forutsetning",
+          "del av"
+        ]
+      },
+      {
+        "text": "Eudaimonia gjelder hele livet sett under ett: «én svale gjør ingen sommer».",
+        "keywords": [
+          "hele livet",
+          "svale",
+          "under ett"
+        ]
+      }
+    ],
+    "answer": "Eudaimonia er gresk og betyr å blomstre som menneske, å leve godt eller fungere godt. Det er noe annet enn utilitarismens hedonistiske lykke. Hedonisten finner noe verdifullt fordi det gir nytelse. I dydsetikken nyter vi noe fordi vi finner det verdifullt i seg selv. En følelse av behag er ikke nok. Å lykkes som menneske er å virkeliggjøre sin natur som sosialt fornuftsvesen, i et liv med gode relasjoner og meningsfulle aktiviteter.\n\nForholdet mellom dyd og lykke er nært: Dydene er nødvendige elementer i det gode livet og en forutsetning for eudaimonia. Uten for eksempel ærlighet, mot og omsorg kan vi ikke ha gode vennskap eller fungere godt sammen med andre. Samtidig må livet ses under ett: Én svale gjør ingen sommer, og én god handling gjør ikke et liv godt.\n\nDydene er altså ikke bare et middel til lykke, men en del av hva det vil si å leve et lykkelig liv.",
+    "lesson": "Leksjon 8"
+  },
+  {
+    "id": "eti-dyd-5",
+    "points": [
+      {
+        "text": "Styrke: tar følelser, relasjoner og karakter på alvor, som de andre teoriene kritiseres for å overse.",
+        "keywords": [
+          "følelse",
+          "relasjon",
+          "karakter"
+        ]
+      },
+      {
+        "text": "Styrke: kan forklare enkeltpersoners ansvar i kollektive handlingsproblemer, der utilitarismen strever.",
+        "keywords": [
+          "kollektiv",
+          "ansvar",
+          "miljø",
+          "klima",
+          "tomflaske"
+        ]
+      },
+      {
+        "text": "Styrke: unngår urimelige konklusjoner av rigide regler, som morderen på døren, gjennom praktisk klokskap.",
+        "keywords": [
+          "morder",
+          "rigid",
+          "faste regler",
+          "skjønn",
+          "klokskap"
+        ]
+      },
+      {
+        "text": "Styrke: gir et rikere bilde av et godt liv (eudaimonia) enn hedonismen.",
+        "keywords": [
+          "eudaimonia",
+          "godt liv",
+          "hedonis",
+          "rikere"
+        ]
+      },
+      {
+        "text": "Svakhet: gir mindre presis handlingsveiledning enn ettprinsippteoriene.",
+        "keywords": [
+          "veiledning",
+          "presis",
+          "konkret"
+        ]
+      },
+      {
+        "text": "Svakhet: fare for relativisme, siden dydsforståelsen formes av kultur og tradisjon.",
+        "keywords": [
+          "relativis",
+          "kultur",
+          "tradisjon"
+        ]
+      },
+      {
+        "text": "Svakhet: sier lite direkte om hvordan samfunnet bør organiseres.",
+        "keywords": [
+          "samfunn",
+          "organiser",
+          "politisk",
+          "stat"
+        ]
+      }
+    ],
+    "answer": "Dydsetikken er aktørorientert. Den spør hvordan vi bør være som personer, ikke hvilken handling som gir best konsekvenser (utilitarismen) eller følger plikten (pliktetikken).\n\nStyrker: Den tar følelser, relasjoner og karakter på alvor, noe de andre teoriene kan kritiseres for å overse. Den kan forklare ansvar i kollektive handlingsproblemer: Å kaste en tomflaske i naturen har knapt målbare konsekvenser, men viser likegyldighet, og det er galt. Utilitarismen strever med slike tilfeller. Fordi den bygger på praktisk klokskap og skjønn, unngår den de urimelige konklusjonene av å bruke én regel rigid, som i tilfellet med morderen på døren. Den gir også et rikere bilde av det gode livet gjennom eudaimonia enn hedonismens lykke som behag.\n\nSvakheter: Den gir mindre presis handlingsveiledning enn ettprinsippteoriene. Den kan være utsatt for relativisme, siden forståelsen av dydene formes av kultur og tradisjon. Og den sier lite direkte om hvordan samfunnet bør organiseres.\n\nDydsetikken er altså sterk der de andre er rigide eller overser karakter, men svakere når vi trenger klare svar.",
+    "lesson": "Leksjon 8"
+  }
+]

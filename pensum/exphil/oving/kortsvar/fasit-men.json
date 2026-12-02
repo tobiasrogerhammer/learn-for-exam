@@ -1,0 +1,157 @@
+[
+  {
+    "id": "men-1",
+    "points": [
+      {"text": "Determinisme er synet at enhver hendelse er fullstendig bestemt av tidligere hendelser og naturlovene, og truer tanken om at vi kunne ha handlet annerledes.", "keywords": ["determinisme", "bestemt av tidligere", "naturlov", "handlet annerledes"]},
+      {"text": "Libertarianisme: fri vilje er å kunne ha handlet annerledes, dette er uforenlig med determinisme, vi handler noen ganger fritt, altså er determinismen gal og vi har ansvar.", "keywords": ["libertarian", "determinismen er ikke", "ikke deterministisk", "noen ganger fritt"]},
+      {"text": "Hard determinisme: samme syn på fri vilje og uforenlighet, men determinismen er sann, så vi handler aldri fritt og er aldri moralsk ansvarlige.", "keywords": ["hard determinis", "illusjon", "aldri moralsk ansvar", "aldri fritt", "aldri ansvarlig"]},
+      {"text": "Kompatibilisme: å handle fritt er å handle uhindret etter egne ønsker eller ha selvkontroll, noe som er forenlig med determinisme, så vi kan ha moralsk ansvar.", "keywords": ["kompatibilis", "uhindret", "egne ønsker", "selvkontroll", "forenlig", "hobbes"]},
+      {"text": "Kompatibilisme og libertarianisme kommer til samme konklusjon, at vi noen ganger er moralsk ansvarlige, men fra ganske ulike premisser om fri vilje og determinisme.", "keywords": ["samme konklusjon", "ulike premisser", "forskjellige premisser", "ulike grunner"]},
+      {"text": "Libertarianisme og hard determinisme er begge inkompatibilister og deler premissene om fri vilje, men er uenige om determinismen er sann og får motsatte konklusjoner.", "keywords": ["inkompatibilis", "motsatt", "overlappende", "uenige om", "felles premiss"]}
+    ],
+    "answer": "Problemet oppstår fordi determinismen, synet at enhver hendelse er fullstendig bestemt av tidligere hendelser og naturlovene, ser ut til å gjelde også for handlingene våre. Da kunne vi aldri ha handlet annerledes, og moralsk ansvar ser ut til å forutsette nettopp det. Libertarianismen sier at fri vilje er å kunne ha handlet annerledes med alt annet likt, at dette er uforenlig med determinisme, og at vi noen ganger handler fritt. Altså er determinismen gal, og vi er noen ganger moralsk ansvarlige. Hard determinisme deler de to første premissene, men mener determinismen er sann. Altså handler vi aldri fritt og er aldri moralsk ansvarlige. Kompatibilismen forstår fri vilje som å handle uhindret etter egne ønsker, eller som selvkontroll. Slik frihet er forenlig med determinisme, så vi kan ha ansvar selv om determinismen er sann. Kompatibilisme og libertarianisme ender dermed i samme konklusjon, at vi har moralsk ansvar, men fra ulike premisser: de er uenige om hva fri vilje er, om den er forenlig med determinisme, og libertarianeren må avvise determinismen. Libertarianisme og hard determinisme er begge inkompatibilister og deler synet på fri vilje og uforenligheten. De er uenige om bare én premiss, om determinismen er sann, og kommer derfor til helt motsatte konklusjoner om ansvar.",
+    "lesson": "Leksjon 6"
+  },
+  {
+    "id": "men-2",
+    "points": [
+      {"text": "Problemet gjelder hvordan det mentale livet vårt, tanker, følelser og opplevelser, henger sammen med det fysiske grunnlaget i hjernen.", "keywords": ["mentale", "hjerne", "fysiske grunnlag", "henger sammen", "forholdet mellom"]},
+      {"text": "Det er en konflikt mellom intuisjonen om at alt er fysisk og intuisjonen om at det mentale livet har noe ikke-fysisk ved seg.", "keywords": ["fysikalism", "ikke-fysisk", "intuisjon", "dualism", "alt er fysisk"]},
+      {"text": "Mentale og fysiske egenskaper virker helt forskjellige: en tanke kan være sann eller logisk inkonsistent, et nevron kan ikke, og en tanke er ikke to millimeter lang.", "keywords": ["sann", "nevron", "egenskaper", "logisk", "millimeter"]},
+      {"text": "Et tilleggsspørsmål er hvor langt grunnlaget strekker seg: bare hjernen, hele kroppen eller også omgivelsene.", "keywords": ["omgivelse", "grenser", "strekker seg", "hele kroppen"]},
+      {"text": "Hovedsvarene er substansdualisme, identitetsteori og funksjonalisme.", "keywords": ["substansdualism", "identitetsteori", "funksjonalism", "descartes"]}
+    ],
+    "answer": "Kropp/sinn-problemet handler om hvordan det mentale livet vårt, altså tanker, følelser, minner og opplevelser, henger sammen med det som antas å være det fysiske grunnlaget for det, strukturer og prosesser i hjernen. Problemet kan beskrives som en konflikt mellom to intuisjoner. Den ene er fysikalismen: universet er i bunn og grunn fysisk, og alt kan i prinsippet forklares ut fra fysikkens størrelser og lover. Den andre er at vi har et mentalt liv som ser ut til å ha noe ikke-fysisk ved seg. Konflikten blir tydelig når vi sammenligner egenskapene: en tanke kan være sann eller logisk inkonsistent, mens et nevron ikke kan det, og det gir ingen mening å si at en tanke er to millimeter lang. Spørsmålet er hvordan to så ulike sett egenskaper kan høre til samme menneske. I tillegg spør man hvor langt grunnlaget strekker seg: bare til hjernen, til hele kroppen eller ut i omgivelsene. Substansdualisme, identitetsteori og funksjonalisme er de viktigste svarene.",
+    "lesson": "Leksjon 6"
+  },
+  {
+    "id": "men-3",
+    "points": [
+      {"text": "Substansdualisme er synet at det finnes to grunnleggende forskjellige typer ting: et immaterielt sinn og en materiell, utstrakt kropp.", "keywords": ["to forskjellige", "to substanser", "immateriell", "res cogitans", "res extensa", "descartes"]},
+      {"text": "Sinn og kropp påvirker hverandre: et stikk gir smerte, og viljen får armen til å løfte seg.", "keywords": ["påvirke", "samvirk", "vekselvirk", "løfte armen", "stikk"]},
+      {"text": "Elisabeth av Böhmen reiste interaksjonsproblemet: hvordan kan noe immaterielt ha kausal virkning på kroppen, og kroppen på det immaterielle?", "keywords": ["interaksjon", "kausal", "elisabeth", "böhmen", "bohmen"]},
+      {"text": "Fysisk påvirkning forutsetter utstrekning, bevegelse og kontakt, som et immaterielt sinn ikke har. Hun ville heller gi sjelen materie og utstrekning.", "keywords": ["utstrekning", "kontakt", "bevegelse", "materie"]},
+      {"text": "Kritikken rammer kjernen: jo mer forskjellige sinn og kropp er, desto vanskeligere blir samspillet, og det regnes ofte som teoriens største svakhet.", "keywords": ["kjernen", "største svakhet", "alvorlig", "svakhet"]},
+      {"text": "Dualisten kan svare at vi vet at samspillet skjer uten å vite hvordan, men da står teorien igjen med en uforklart mekanisme, mens fysikalismen er enklere.", "keywords": ["uforklart", "enklere", "vet at", "mekanisme"]}
+    ],
+    "answer": "Substansdualisme er synet at det finnes to grunnleggende forskjellige typer ting: et immaterielt, tenkende sinn som ikke er utstrakt og ikke følger mekanikkens lover, og en materiell, utstrakt kropp. Hos Descartes eksisterer de uavhengig av hverandre, men påvirker hverandre: et stikk i foten gir smerte, og når jeg bestemmer meg for å løfte armen, løftes den. Elisabeth av Böhmen reiste det som kalles interaksjonsproblemet: hvordan kan noe immaterielt ha en kausal virkning på kroppen, og hvordan kan kroppen virke på noe som ikke er fysisk? Alt vi vet om fysisk påvirkning, handler om utstrekning, bevegelse og kontakt, og et immaterielt sinn har ingen av delene. Hun ville heller innrømme at sjelen har materie og utstrekning. Kritikken er svært problematisk fordi den rammer kjernen i teorien: jo mer forskjellige sinn og kropp er, desto vanskeligere blir det å forklare samspillet, men uten samspill kan teorien ikke forklare at viljen beveger kroppen. Dualisten kan svare at vi vet at samspillet skjer uten å vite hvordan, men da står teorien igjen med en uforklart mekanisme, mens fysikalismen tilbyr en enklere løsning.",
+    "lesson": "Leksjon 6"
+  },
+  {
+    "id": "men-4",
+    "points": [
+      {"text": "Fysikalisme er synet at alt som eksisterer er fysisk, også sinnet, slik at mentale tilstander er fysiske tilstander.", "keywords": ["fysikalism", "alt er fysisk", "alt som eksisterer", "fysisk monisme"]},
+      {"text": "Identitetsteorien sier at mentale tilstander er identiske med nevrale tilstander, slik smerte er fyring av c-fibre og vann er H2O.", "keywords": ["identisk", "identitetsteori", "c-fibre", "h2o", "nevral"]},
+      {"text": "Argumentene for er at teorien løser interaksjonsproblemet, forklarer at hjerneskader fjerner mentale funksjoner og passer med et vitenskapelig verdensbilde.", "keywords": ["interaksjonsproblem", "hjerneskade", "vitenskapelig verdensbilde", "bortfall"]},
+      {"text": "Multippel realisering: samme mentale tilstand kan realiseres på fysisk ulike måter, for eksempel ved nevroplastisitet eller hos andre organismer.", "keywords": ["multippel", "nevroplastisitet", "realiser", "andre organismer", "dyr"]},
+      {"text": "Opplevelsesaspektet: fysikalismen har vansker med å forklare hvordan det føles å være i en mental tilstand, det vanskelige bevissthetsproblemet.", "keywords": ["opplevelse", "føles", "kvalia", "bevissthetsproblem", "forklaringsgap"]},
+      {"text": "Jacksons Mary kjenner alle fysiske fakta om fargesyn, men lærer noe nytt når hun ser rødt. Altså finnes ikke-fysiske fakta, og fysikalismen er gal.", "keywords": ["mary", "jackson", "rødt", "kunnskapsargument", "svart-hvit", "nytt faktum"]},
+      {"text": "Innvendingen er alvorlig fordi fysikalismen ser ufullstendig ut selv med fullført vitenskap. Fysikalisten kan si at Mary bare får en ny opplevelse, men må da forklare den.", "keywords": ["ufullstendig", "alvorlig", "ny opplevelse", "nytt om verden"]}
+    ],
+    "answer": "Fysikalisme er synet at alt som eksisterer er fysisk, også sinnet. Mentale tilstander er fysiske tilstander, og vitenskapen vil forklare dem slik den har forklart at vann er hydrogen og oksygen. Identitetsteorien sier at mentale tilstander er identiske med bestemte nevrale tilstander: smerte er ikke noe hjerneaktiviteten skaper, smerte er for eksempel fyring av c-fibre, slik vann er H2O. Det argumenteres for teorien ved at den løser interaksjonsproblemet, siden fysiske ting påvirker fysiske ting, ved at den forklarer hvorfor bestemte hjerneskader fører til bortfall av bestemte mentale funksjoner, og ved at den passer med et vitenskapelig verdensbilde. En innvending er multippel realisering: nevroplastisitet og muligheten for smerte hos organismer med annen nevrofysiologi tyder på at samme mentale tilstand kan realiseres på ulike fysiske måter. Den mest grunnleggende innvendingen gjelder opplevelsesaspektet. Frank Jacksons Mary har levd i et svart-hvitt rom og kjenner alle fysiske fakta om fargesyn. Når hun ser en moden tomat, lærer hun hvordan det er å se rødt. Altså finnes det fakta som ikke er fysiske, kvalia, og fysikalismen er gal. Dette er alvorlig, fordi fysikalismen da ser ufullstendig ut selv om all fysisk vitenskap fullføres. Fysikalisten kan svare at Mary bare får en ny opplevelse av noe hun allerede visste, men må da forklare hva denne opplevelsen er, og det er nettopp det som er vanskelig.",
+    "lesson": "Leksjon 6"
+  },
+  {
+    "id": "men-5",
+    "points": [
+      {"text": "Funksjonalismen sier at mentale tilstander kjennetegnes av hva de gjør, rollen de har i et system, ikke av hva de består av.", "keywords": ["funksjon", "rolle", "hva de gjør", "består av"]},
+      {"text": "Smerte er det som forårsakes av vevsskade, fører til at man trekker seg unna og gir andre mentale tilstander som frykt.", "keywords": ["input", "output", "vevsskade", "forårsak", "trekker seg unna"]},
+      {"text": "Mentale tilstander kan realiseres i ulike materialer, slik en musefelle kan lages av tre, metall eller plast: multippel realisering.", "keywords": ["multippel", "musefelle", "ulike materialer", "realiser"]},
+      {"text": "Når funksjonen og ikke materialet teller, er det ingen prinsipiell grunn til at sinnet stopper ved hodeskallen: det utvidede sinnet.", "keywords": ["utvidede sinn", "utvidet sinn", "extended mind", "clark", "chalmers", "hodeskall"]},
+      {"text": "Ottos notatbok spiller samme funksjonelle rolle som Ingas hukommelse, og blir dermed en ekstern del av Ottos minne.", "keywords": ["otto", "inga", "notatbok", "smarttelefon", "hukommelse"]},
+      {"text": "For: notatboken eller telefonen gjør faktisk samme jobb som hukommelsen, og vi er tett sammenvevd med verktøyene våre.", "keywords": ["sammenvevd", "samme jobb", "verktøy", "samme rolle"]},
+      {"text": "Mot: notatboken har ingen opplevelser, og Otto må lese og tolke den, så den kan være et hjelpemiddel heller enn en del av sinnet.", "keywords": ["hjelpemiddel", "tolke", "lese", "ingen opplevelse"]}
+    ],
+    "answer": "Funksjonalismen sier at mentale tilstander kjennetegnes av hva de gjør, altså rollen de har i et system, ikke av hva de består av. Smerte er den tilstanden som forårsakes av vevsskade, fører til at man trekker seg unna og roper au, og gir andre mentale tilstander som frykt. Alt som spiller denne rollen, er smerte. Slik en musefelle kan være laget av tre, metall eller plast, kan mentale tilstander realiseres i ulike materialer. Hvis det er funksjonen og ikke materialet som teller, er det ingen prinsipiell grunn til at sinnet må stoppe ved hodeskallen. Dette er tanken om det utvidede sinnet. Inga husker adressen til museet, mens Otto slår den opp i notatboken han alltid har med seg. Notatboken spiller samme funksjonelle rolle for Otto som hukommelsen for Inga, og er dermed en del av minnet hans. Tanken er plausibel i den grad notatboken eller smarttelefonen faktisk gjør samme jobb som hukommelsen. Men notatboken har ingen opplevelser, og Otto må lese og tolke den, noe Inga ikke trenger. Den kan derfor like gjerne ses som et hjelpemiddel for sinnet. Svaret avhenger av om funksjon er alt som skal til for å ha mentale tilstander.",
+    "lesson": "Leksjon 6"
+  },
+  {
+    "id": "men-6",
+    "points": [
+      {"text": "Turing-testen er et imitasjonsspill der en dommer kommuniserer skriftlig med et menneske og en maskin uten å se dem, og skal avgjøre hvem som er mennesket.", "keywords": ["dommer", "skriftlig", "imitasjon", "hvem som er mennesket"]},
+      {"text": "Klarer ikke dommeren å skille maskinen fra mennesket, har maskinen bestått, og ifølge Turing tenker den.", "keywords": ["består", "bestått", "ikke skille", "kan ikke skilles", "skille"]},
+      {"text": "Testen er funksjonalistisk fordi den bare ser på input og output, ikke på hva maskinen er laget av: spiller den samme rolle som en tenkende hjerne, tenker den.", "keywords": ["input", "output", "funksjonalis", "laget av", "rolle"]},
+      {"text": "For testen taler at vi også bedømmer om andre mennesker tenker ut fra hva de sier og gjør, siden vi ikke har direkte tilgang til andres sinn.", "keywords": ["andre mennesker", "andres sinn", "direkte tilgang", "atferd"]},
+      {"text": "Searle i det kinesiske rommet svarer riktig ved å følge en regelbok for kinesiske tegn uten å forstå kinesisk, og ville likevel bestått testen.", "keywords": ["kinesisk", "searle", "regelbok", "symbol"]},
+      {"text": "Et program bare organiserer symboler etter regler. Det er forskjell på å simulere en tanke og å forstå den, og forståelse krever å gi symbolene mening.", "keywords": ["forstå", "simulere", "mening", "syntaks", "biologisk"]},
+      {"text": "Argumentet retter seg mot sterk KI, synet at riktig program gir et sinn. Testen måler kanskje evnen til å etterligne et menneske, ikke til å tenke.", "keywords": ["sterk ki", "sterk kunstig", "svak ki", "etterlign"]}
+    ],
+    "answer": "Turing-testen er et imitasjonsspill der en dommer kommuniserer skriftlig med et menneske og en maskin uten å se dem, og skal avgjøre hvem som er mennesket. Hvis maskinen etterligner et menneske så godt at dommeren ikke klarer å skille dem, har den bestått, og ifølge Turing tenker den. Testen bygger på funksjonalismen, synet at mentale tilstander er definert ved hva de gjør. Den ser bare på input og output, spørsmålene maskinen får og svarene den gir, og bryr seg ikke om hva maskinen er laget av eller hva som skjer inni den. Spiller den samme rolle som en tenkende hjerne, så tenker den. For testen taler at vi også bedømmer om andre mennesker tenker ut fra hva de sier og gjør, fordi vi ikke har direkte tilgang til andres sinn. Mot testen taler John Searles kinesiske rom. Searle sitter i et rom og sender ut kinesiske tegn etter en regelbok, så godt at folk utenfor tror han kan kinesisk, men han forstår ingenting. Han manipulerer bare symboler etter regler. Slik atferd ville bestått testen, men det er forskjell på å simulere en tanke og å forstå den. Argumentet retter seg mot sterk KI, synet at en datamaskin med riktig program faktisk har et sinn. Konklusjonen er at testen kanskje måler evnen til å etterligne et menneske, ikke evnen til å tenke.",
+    "lesson": "Leksjon 6"
+  },
+  {
+    "id": "tek-1",
+    "points": [
+      {"text": "Teknologisk instrumentalisme: teknologi er et verdinøytralt hjelpemiddel, det er bruken som er god eller dårlig, og ansvaret ligger hos brukeren.", "keywords": ["instrumentalis", "nøytral", "verktøy", "hjelpemid", "bruken"]},
+      {"text": "Teknologisk determinisme: teknologien legger premissene for samfunnsutviklingen, og vi tvinges til å endre atferd for å tilpasse oss.", "keywords": ["determinis", "premiss", "tilpasse", "styrer oss", "styrer samfunn"]},
+      {"text": "Ifølge determinismen er teknologien verdiladet: den gjør noe lettere og noe vanskeligere, og har følger vi ikke overskuer.", "keywords": ["verdiladet", "lettere", "vanskeligere", "overskue", "kontroll"]},
+      {"text": "Instrumentalisten ser Tinder som et nøytralt verktøy for å møte partnere. Om den brukes seriøst eller overfladisk, er opp til brukeren.", "keywords": ["opp til brukeren", "brukeren", "partner", "seriøs", "overfladisk"]},
+      {"text": "Deterministen mener Tinder endrer selve måten vi søker kjærlighet på: når alle bruker den, må du også, og formatet med bilder og raske valg endrer hvordan vi vurderer hverandre.", "keywords": ["måten vi søker", "kjærlighet", "sveip", "bilder", "raske valg", "må bruke"]}
+    ],
+    "answer": "Teknologisk instrumentalisme er synet at teknologi er et rent hjelpemiddel. Vi finner en løsning på et problem og velger selv om vi vil bruke den. Teknologien er verdinøytral, det er bruken som er god eller dårlig, og ansvaret ligger hos brukeren. Teknologisk determinisme er synet at teknologien legger premissene for samfunnsutviklingen. Den endrer livsbetingelsene våre, og vi tvinges til å tilpasse oss. Teknologien er verdiladet: den gjør noe lettere og noe vanskeligere, og har følger vi ikke overskuer. En instrumentalist vil si at folk ønsker å møte partnere, og at Tinder er et nøytralt verktøy som gjør det lettere. Om appen brukes til seriøse forhold eller overfladisk sveiping, er opp til brukeren. En determinist vil si at Tinder endrer selve måten vi søker kjærlighet på. Når alle bruker appen, må du også bruke den for å møte noen, og formatet med bilder og raske valg gjør at vi vurderer hverandre på nye måter. Forskjellen er altså om appen bare tjener mål vi allerede har, eller om den former målene og atferden vår.",
+    "lesson": "Leksjon 5"
+  },
+  {
+    "id": "tek-2",
+    "points": [
+      {"text": "Det relasjonelle synet er en mellomposisjon der påvirkningen mellom teknologi og samfunn går begge veier.", "keywords": ["begge veier", "mellomposisjon", "gjensidig", "samspill"]},
+      {"text": "Teknologien formes av menneskelige intensjoner og samfunnets prioriteringer.", "keywords": ["intensjon", "prioritering", "formes av", "menneskelig"]},
+      {"text": "Samtidig virker teknologien tilbake på handlingene våre og samfunnet på måter vi ikke helt kontrollerer.", "keywords": ["virker tilbake", "tilbake på", "ikke helt kontroll", "ikke kontrollerer"]},
+      {"text": "Samfunnet formes i samspillet mellom teknologi og politiske, etiske, juridiske og økonomiske faktorer, og samspillet varierer med teknologi og sammenheng.", "keywords": ["politisk", "juridisk", "økonomisk", "sammenheng"]},
+      {"text": "Teknologien er ikke verdinøytral fordi den alltid gjør noen handlinger lettere og andre vanskeligere, og dermed legger føringer på hva vi gjør og verdsetter.", "keywords": ["lettere", "vanskeligere", "føring", "verdiladet", "verdsetter"]},
+      {"text": "Både teknologien og menneskers mål er verdiladede, så vi kan ikke fraskrive oss ansvaret for teknologiens påvirkning.", "keywords": ["ansvar", "fraskrive", "design", "mål og"]}
+    ],
+    "answer": "Det relasjonelle teknologisynet er en mellomposisjon mellom instrumentalisme og determinisme, der påvirkningen går begge veier. Teknologien formes av menneskelige intensjoner og samfunnets prioriteringer, men virker samtidig tilbake på handlingene våre og på samfunnet på måter vi ikke helt kontrollerer. Samfunnet formes i samspillet mellom teknologi og politiske, etiske, juridiske og økonomiske faktorer, og samspillet arter seg ulikt etter hvilken teknologi og hvilken sammenheng det gjelder. Både teknologien og menneskenes mål og handlinger er verdiladede. Synet innebærer at teknologien ikke er verdinøytral, fordi den alltid gjør noen handlinger lettere og andre vanskeligere. Dermed legger den føringer på hva vi gjør og verdsetter, uansett hva den enkelte bruker ønsker. Tinder er formet av utviklernes og brukernes ønsker, men former samtidig hvordan vi møter hverandre. Både design og bruk er verdiladet, og derfor har både utviklere og brukere et ansvar.",
+    "lesson": "Leksjon 5"
+  },
+  {
+    "id": "tek-3",
+    "points": [
+      {"text": "Platon fryktet at skriften ville svekke hukommelsen, fordi vi ikke lenger trenger å huske det vi kan skrive ned.", "keywords": ["hukommelse", "huske", "svekke", "skrive ned"]},
+      {"text": "Han kalte skriften en pharmakon, både medisin og gift: medisin mot glemsel, gift for hukommelsen.", "keywords": ["pharmakon", "medisin", "gift", "glemsel"]},
+      {"text": "Lignende kritikk rettes mot ChatGPT og lignende verktøy, som kan svekke evnen til å tenke og skrive selv.", "keywords": ["chatgpt", "språkmodell", "tenke selv", "skrive selv"]},
+      {"text": "Sherry Turkle mener sosiale medier forandrer sosiale relasjoner, for eksempel hva vi forstår med vennskap.", "keywords": ["turkle", "sosiale medier", "vennskap", "relasjon"]},
+      {"text": "Kritikken er legitim fordi teknologi ikke er nøytral, men endrer evnene og vanene våre, og den minner om teknologiens tosidighet.", "keywords": ["ikke nøytral", "evner", "vaner", "tosidig"]},
+      {"text": "Men det er vanskelig å forutsi utviklingen, vi vurderer med gårsdagens briller, og skriften ga også nye muligheter. Kritikken bør tas på alvor uten å avvise teknologien.", "keywords": ["forutsi", "gårsdagens briller", "muligheter", "avvise"]}
+    ],
+    "answer": "Platon var skeptisk til datidens nye teknologi, skriften. Han fryktet at den ville svekke menneskets hukommelse, fordi vi ikke lenger trenger å huske det vi kan skrive ned. Han kalte skriften en pharmakon, et ord som betyr både medisin og gift: den er en medisin mot glemsel, men en gift for hukommelsen. Lignende kritikk rettes mot nyere teknologier. Mange frykter at ChatGPT og lignende verktøy svekker evnen vår til å tenke og skrive selv, og Sherry Turkle mener at sosiale medier forandrer sosiale relasjoner, for eksempel hva vi forstår med vennskap. Kritikken er legitim i den forstand at den peker på at teknologi ikke er nøytral, men endrer evnene og vanene våre, og at den har både gode og dårlige sider. Samtidig er det vanskelig å forutsi den moralske og verdimessige utviklingen, og vi risikerer å vurdere framtiden med gårsdagens briller. Skriften ga oss også muligheter Platon ikke så. Kritikken bør derfor tas på alvor som en påminnelse om tosidigheten, men ikke nødvendigvis føre til at vi avviser teknologien.",
+    "lesson": "Leksjon 5"
+  },
+  {
+    "id": "tek-4",
+    "points": [
+      {"text": "Ja: teknologier kan være utformet slik at de systematisk gir ulemper for bestemte grupper, med eller uten at noen har ment det.", "keywords": ["systematisk", "ulempe", "bestemte grupper", "utform", "ment det"]},
+      {"text": "Langdon Winner spør om en bro kan være rasistisk, med broene mellom New York og Jones Beach som eksempel på rasisme og klassediskriminering.", "keywords": ["winner", "bro", "jones beach", "new york", "klasse"]},
+      {"text": "Diskrimineringen kan bygges inn i selve teknologien, ikke bare ligge i bruken av den, i strid med instrumentalismen.", "keywords": ["bygges inn", "innebygd", "selve teknologien", "bruken", "instrumentalis"]},
+      {"text": "KI kan diskriminere, for eksempel da et system i det amerikanske rettsvesenet ga strengere vurderinger av fargede.", "keywords": ["rettsvesen", "hudfarge", "farged", "skjev", "tay"]},
+      {"text": "Dette viser at teknologi er verdiladet og ikke verdinøytral.", "keywords": ["verdiladet", "ikke nøytral", "ikke verdinøytral"]}
+    ],
+    "answer": "Ja. At en teknologi er diskriminerende, betyr at den er utformet slik at den systematisk gir ulemper for bestemte grupper, med eller uten at noen har ment det. Langdon Winner har spurt om en bro kan være rasistisk, med broene som ble anlagt mellom New York og stranden Jones Beach på 1930-tallet som eksempel. Ifølge Winner er slike broer ikke bare nyttig teknologi, men kan være rasistiske og klassediskriminerende. Poenget er at diskrimineringen kan bygges inn i selve teknologien, og ikke bare ligge i hvordan den brukes. Det er i strid med instrumentalismen, som sier at teknologien er nøytral og at bare bruken kan være god eller dårlig. Også kunstig intelligens kan diskriminere: et KI-system i det amerikanske rettsvesenet ga strengere vurderinger av fargede fordi det feilvurderte systematisk ut fra hudfarge. Eksemplene viser at teknologi er verdiladet, og at vi derfor må vurdere hvordan den utformes, ikke bare hvordan den brukes.",
+    "lesson": "Leksjon 5"
+  },
+  {
+    "id": "tek-5",
+    "points": [
+      {"text": "Et sosioteknisk nettverk er sammenfiltringen av teknologiske løsninger og samfunnsmessige funksjoner, der ny teknologi kobles på andre teknologier, aktører og strukturer.", "keywords": ["sammenfiltr", "nettverk", "aktører", "strukturer"]},
+      {"text": "Det oppstår gjensidig avhengighet mellom oppgavene, teknologiene, aktørene som utvikler og bruker dem, og strukturene som regulerer dem.", "keywords": ["gjensidig", "avhengig", "regul", "vedlikehold"]},
+      {"text": "Bilen inngår i et nettverk av veier, bensinstasjoner, verksteder, regelverk og bosettingsmønstre.", "keywords": ["bil", "veier", "bensinstasjon", "bosetting", "verksted"]},
+      {"text": "Nettverkene reduserer muligheten til å velge, kan skape problemene teknologien løser og gjør politisk styring tungrodd, som ved DAB eller overgang til kollektivtransport.", "keywords": ["velge", "valg", "tungrodd", "dab", "kollektiv"]},
+      {"text": "Instrumentalismen har vansker med å forklare nettverkene, determinismen ligner mer, og det relasjonelle synet fanger dem kanskje best.", "keywords": ["instrumentalis", "determinis", "relasjonel", "begge veier"]}
+    ],
+    "answer": "Et sosioteknisk nettverk er sammenfiltringen av teknologiske løsninger og samfunnsmessige funksjoner. En ny teknologi kobles raskt på et nettverk av andre teknologier, aktører og strukturer, og det oppstår gjensidig avhengighet mellom oppgavene, teknologiene, aktørene som utvikler og bruker dem, og strukturene som regulerer dem. Bilen inngår for eksempel i et nettverk av veier, bensinstasjoner, verksteder, regelverk og bosettingsmønstre. Nettverkene reduserer muligheten til å velge om vi vil bruke en teknologi, og gjør politisk styring tungrodd: å flytte trafikk fra privatbil til kollektivtransport hindres av at boliger, arbeidsplasser og tjenester er bygd rundt bilen. For en instrumentalist, som mener vi fritt velger teknologien, er nettverkene vanskelige å forklare. De ligner mer på det determinismen beskriver, siden de låser oss inne og tvinger oss til å tilpasse oss. Det relasjonelle synet fanger dem kanskje best: nettverkene er skapt av menneskelige valg og prioriteringer, men får en egen tyngde som virker tilbake på oss.",
+    "lesson": "Leksjon 5"
+  },
+  {
+    "id": "tek-6",
+    "points": [
+      {"text": "Diskriminering og skjevheter i data: et KI-system i det amerikanske rettsvesenet ga strengere vurderinger av fargede.", "keywords": ["diskriminer", "skjev", "rettsvesen", "hudfarge", "bias"]},
+      {"text": "Systemer som lærer av brukerne kan bli skadelige, slik chatboten Tay på få timer ble rasistisk og kvinnefiendtlig.", "keywords": ["tay", "chatbot", "rasistisk", "kvinnefiendtlig", "lærte av"]},
+      {"text": "Pålitelighet og sikkerhet: Watson Oncology ble stoppet fordi den foreslo kreftbehandlinger som kunne tatt livet av pasienten.", "keywords": ["watson", "pålitelig", "sikkerhet", "kreft", "pasient"]},
+      {"text": "Det er uklart hvem som har ansvaret når et KI-system gjør feil.", "keywords": ["ansvar", "hvem som", "gjør feil"]},
+      {"text": "Personvern og overvåking, for eksempel KI-briller som kan normalisere overvåking og gi en nedkjølingseffekt.", "keywords": ["personvern", "overvåk", "briller", "nedkjøling"]},
+      {"text": "Bostrom nevner katastrofale feilberegninger i KI som en mulig trussel mot sivilisasjonen.", "keywords": ["bostrom", "katastrof", "feilberegning", "undergang", "sivilisasjon"]}
+    ],
+    "answer": "Kunstig intelligens reiser flere etiske utfordringer. Den første er diskriminering og skjevheter i dataene. Et KI-system i det amerikanske rettsvesenet ga strengere vurderinger av fargede fordi det feilvurderte systematisk ut fra hudfarge. Systemer som lærer av brukerne, kan også ta opp i seg det verste hos dem: Microsofts chatbot Tay ble på få timer rasistisk og kvinnefiendtlig. Den andre er pålitelighet og sikkerhet. IBMs Watson Oncology ble stoppet fordi den foreslo kreftbehandlinger som kunne tatt livet av pasienten. Det reiser også spørsmålet om hvem som har ansvaret når et system gjør feil. Den tredje er personvern og overvåking. KI-briller som kan fotografere uten hender, kan normalisere overvåking og gi en nedkjølingseffekt der folk endrer atferd fordi de kan bli filmet. Til slutt nevner Bostrom katastrofale feilberegninger i KI som en mulig trussel mot sivilisasjonen. Felles for utfordringene er at teknologien ikke er nøytral, og at følgene ikke kan reduseres til individuell bruk.",
+    "lesson": "Leksjon 5"
+  }
+]
